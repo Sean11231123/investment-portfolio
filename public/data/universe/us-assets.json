@@ -2,11 +2,11 @@
   "version": 1,
   "market": "US",
   "source": "nasdaqtrader-symbol-directory",
-  "generatedAt": "2026-11-27T19:11:33.404885Z",
-  "count": 11356,
-  "stockCount": 5583,
+  "generatedAt": "2026-11-30T22:55:21.023278Z",
+  "count": 11354,
+  "stockCount": 5581,
   "etfCount": 5773,
-  "skippedCount": 1955,
+  "skippedCount": 1953,
   "sourceFiles": [
     "nasdaqlisted.txt",
     "otherlisted.txt"
@@ -4203,6 +4203,24 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "AFLG",
       "stooqSymbol": "aflg.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "AFLR",
+      "name": "Aligned Pathway Flourishing ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Aligned Pathway Flourishing ETF"
+      ],
+      "exchange": "NYSEARCA",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "AFLR",
+      "stooqSymbol": "aflr.us",
       "isETF": true,
       "dataQuality": "generated"
     },
@@ -24799,24 +24817,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "BOW",
-      "name": "Bowhead Specialty Holdings Inc. Common Stock",
-      "type": "us_stock",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Bowhead Specialty Holdings Inc. Common Stock"
-      ],
-      "exchange": "NYSE",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "BOW",
-      "stooqSymbol": "bow.us",
-      "isETF": false,
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "BOX",
       "name": "Box, Inc. Class A Common Stock",
       "type": "us_stock",
@@ -43592,14 +43592,14 @@
     },
     {
       "symbol": "CWT",
-      "name": "California Water Service Group Common Stock",
+      "name": "Watermark Utilities Common Stock",
       "type": "us_stock",
       "market": "US",
       "currency": "USD",
       "unitLabel": "股",
       "priceSource": "us_static",
       "aliases": [
-        "California Water Service Group Common Stock"
+        "Watermark Utilities Common Stock"
       ],
       "exchange": "NYSE",
       "source": "nasdaqtrader-symbol-directory",
@@ -51688,24 +51688,6 @@
       "sourceSymbol": "DUTY",
       "stooqSymbol": "duty.us",
       "isETF": true,
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "DV",
-      "name": "DoubleVerify Holdings, Inc. Common Stock",
-      "type": "us_stock",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "DoubleVerify Holdings, Inc. Common Stock"
-      ],
-      "exchange": "NYSE",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "DV",
-      "stooqSymbol": "dv.us",
-      "isETF": false,
       "dataQuality": "generated"
     },
     {
@@ -60422,14 +60404,14 @@
     },
     {
       "symbol": "EVRL",
-      "name": "Everli Global Holdings - Class A Ordinary Shares",
+      "name": "Everli Global Holdings - Class A Common Stock",
       "type": "us_stock",
       "market": "US",
       "currency": "USD",
       "unitLabel": "股",
       "priceSource": "us_static",
       "aliases": [
-        "Everli Global Holdings - Class A Ordinary Shares"
+        "Everli Global Holdings - Class A Common Stock"
       ],
       "exchange": "NASDAQ",
       "source": "nasdaqtrader-symbol-directory",
@@ -123368,14 +123350,14 @@
     },
     {
       "symbol": "NCA",
-      "name": "Nuveen California Municipal Value Fund",
+      "name": "Nuveen California Municipal Income Fund Common Stock",
       "type": "us_stock",
       "market": "US",
       "currency": "USD",
       "unitLabel": "股",
       "priceSource": "us_static",
       "aliases": [
-        "Nuveen California Municipal Value Fund"
+        "Nuveen California Municipal Income Fund Common Stock"
       ],
       "exchange": "NYSE",
       "source": "nasdaqtrader-symbol-directory",
@@ -126194,14 +126176,14 @@
     },
     {
       "symbol": "NNY",
-      "name": "Nuveen New York Municipal Value Fund Common Stock",
+      "name": "Nuveen New York Municipal Income Fund Common Stock",
       "type": "us_stock",
       "market": "US",
       "currency": "USD",
       "unitLabel": "股",
       "priceSource": "us_static",
       "aliases": [
-        "Nuveen New York Municipal Value Fund Common Stock"
+        "Nuveen New York Municipal Income Fund Common Stock"
       ],
       "exchange": "NYSE",
       "source": "nasdaqtrader-symbol-directory",
@@ -136363,24 +136345,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "PBK",
-      "name": "PowerBank Corporation - Common Stock",
-      "type": "us_stock",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "PowerBank Corporation"
-      ],
-      "exchange": "NASDAQ",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "PBK",
-      "stooqSymbol": "pbk.us",
-      "isETF": false,
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "PBL",
       "name": "PGIM Portfolio Ballast ETF",
       "type": "us_etf",
@@ -141922,6 +141886,24 @@
       "sourceSymbol": "POWA",
       "stooqSymbol": "powa.us",
       "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "POWB",
+      "name": "PowerBank Corporation - Common Stock",
+      "type": "us_stock",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "PowerBank Corporation"
+      ],
+      "exchange": "NASDAQ",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "POWB",
+      "stooqSymbol": "powb.us",
+      "isETF": false,
       "dataQuality": "generated"
     },
     {
@@ -166833,24 +166815,6 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "SOUX",
       "stooqSymbol": "soux.us",
-      "isETF": true,
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "SOVF",
-      "name": "Sovereign's Capital Flourish Fund",
-      "type": "us_etf",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Sovereign's Capital Flourish Fund"
-      ],
-      "exchange": "NYSEARCA",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "SOVF",
-      "stooqSymbol": "sovf.us",
       "isETF": true,
       "dataQuality": "generated"
     },
