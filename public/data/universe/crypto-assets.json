@@ -2,11 +2,11 @@
   "version": 1,
   "market": "CRYPTO",
   "source": "binance-exchangeinfo-coingecko-list",
-  "generatedAt": "2026-11-26T19:37:50.310174Z",
-  "count": 520,
-  "binanceCount": 520,
-  "coingeckoMatchedCount": 350,
-  "ambiguousCount": 164,
+  "generatedAt": "2026-11-30T23:25:29.752727Z",
+  "count": 521,
+  "binanceCount": 521,
+  "coingeckoMatchedCount": 349,
+  "ambiguousCount": 165,
   "skippedCount": 3236,
   "assets": [
     {
@@ -7719,20 +7719,19 @@
     },
     {
       "symbol": "STX",
-      "name": "Stacks",
+      "name": "STX",
       "type": "crypto",
       "market": "CRYPTO",
       "currency": "USDT",
       "unitLabel": "顆",
-      "priceSource": "coingecko",
+      "priceSource": "manual",
       "aliases": [
-        "Stacks"
+        "STX"
       ],
       "exchange": "BINANCE",
       "source": "binance-exchangeinfo",
       "sourceSymbol": "STXUSDT",
       "binanceSymbol": "STXUSDT",
-      "coingeckoId": "blockstack",
       "dataQuality": "generated"
     },
     {
@@ -8176,6 +8175,23 @@
       "source": "binance-exchangeinfo",
       "sourceSymbol": "TSTUSDT",
       "binanceSymbol": "TSTUSDT",
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "TTWOB",
+      "name": "TTWOB",
+      "type": "crypto",
+      "market": "CRYPTO",
+      "currency": "USDT",
+      "unitLabel": "顆",
+      "priceSource": "manual",
+      "aliases": [
+        "TTWOB"
+      ],
+      "exchange": "BINANCE",
+      "source": "binance-exchangeinfo",
+      "sourceSymbol": "TTWOBUSDT",
+      "binanceSymbol": "TTWOBUSDT",
       "dataQuality": "generated"
     },
     {
