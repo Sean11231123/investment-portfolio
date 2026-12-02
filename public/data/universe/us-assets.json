@@ -2,11 +2,11 @@
   "version": 1,
   "market": "US",
   "source": "nasdaqtrader-symbol-directory",
-  "generatedAt": "2026-11-30T22:55:21.023278Z",
-  "count": 11354,
-  "stockCount": 5581,
-  "etfCount": 5773,
-  "skippedCount": 1953,
+  "generatedAt": "2026-12-02T07:17:27.016184Z",
+  "count": 11353,
+  "stockCount": 5575,
+  "etfCount": 5778,
+  "skippedCount": 1951,
   "sourceFiles": [
     "nasdaqlisted.txt",
     "otherlisted.txt"
@@ -3789,24 +3789,6 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "AERT",
       "stooqSymbol": "aert.us",
-      "isETF": false,
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "AES",
-      "name": "The AES Corporation Common Stock",
-      "type": "us_stock",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "The AES Corporation Common Stock"
-      ],
-      "exchange": "NYSE",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "AES",
-      "stooqSymbol": "aes.us",
       "isETF": false,
       "dataQuality": "generated"
     },
@@ -39451,6 +39433,24 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "CPQL",
+      "name": "Counterpoint Quantitative Large Equity ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Counterpoint Quantitative Large Equity ETF"
+      ],
+      "exchange": "NYSEARCA",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "CPQL",
+      "stooqSymbol": "cpql.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "CPRA",
       "name": "Calamos Russell 2000 Structured Alt Protection ETF - April",
       "type": "us_etf",
@@ -48127,6 +48127,24 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "DINK",
+      "name": "Roundhill S&P 500 Defensive Income ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Roundhill S&P 500 Defensive Income ETF"
+      ],
+      "exchange": "BATS",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "DINK",
+      "stooqSymbol": "dink.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "DINO",
       "name": "HF Sinclair Corporation Common Stock",
       "type": "us_stock",
@@ -50247,6 +50265,24 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "DRES",
       "stooqSymbol": "dres.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "DRFT",
+      "name": "The Sector Rotation Long/Short ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "The Sector Rotation Long/Short ETF"
+      ],
+      "exchange": "NYSEARCA",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "DRFT",
+      "stooqSymbol": "drft.us",
       "isETF": true,
       "dataQuality": "generated"
     },
@@ -67442,14 +67478,14 @@
     },
     {
       "symbol": "FLQL",
-      "name": "Franklin U.S. Large Cap Multifactor Index ETF",
+      "name": "Franklin Core U.S. Enhanced Equity ETF",
       "type": "us_etf",
       "market": "US",
       "currency": "USD",
       "unitLabel": "股",
       "priceSource": "us_static",
       "aliases": [
-        "Franklin U.S. Large Cap Multifactor Index ETF"
+        "Franklin Core U.S. Enhanced Equity ETF"
       ],
       "exchange": "BATS",
       "source": "nasdaqtrader-symbol-directory",
@@ -79645,6 +79681,24 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "GSEF",
+      "name": "GuideStone Funds Equity Index ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "GuideStone Funds Equity Index ETF"
+      ],
+      "exchange": "NYSEARCA",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "GSEF",
+      "stooqSymbol": "gsef.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "GSEP",
       "name": "FT Vest U.S. Equity Moderate Buffer ETF - September",
       "type": "us_etf",
@@ -79713,6 +79767,24 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "GSG",
       "stooqSymbol": "gsg.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "GSGF",
+      "name": "GuideStone Funds Growth Equity Index ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "GuideStone Funds Growth Equity Index ETF"
+      ],
+      "exchange": "NYSEARCA",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "GSGF",
+      "stooqSymbol": "gsgf.us",
       "isETF": true,
       "dataQuality": "generated"
     },
@@ -80113,6 +80185,24 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "GSVF",
+      "name": "GuideStone Funds Value Equity Index ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "GuideStone Funds Value Equity Index ETF"
+      ],
+      "exchange": "NYSEARCA",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "GSVF",
+      "stooqSymbol": "gsvf.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "GSWO",
       "name": "Goldman Sachs ActiveBeta World Equity ETF",
       "type": "us_etf",
@@ -80127,6 +80217,24 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "GSWO",
       "stooqSymbol": "gswo.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "GSXF",
+      "name": "GuideStone Funds International Equity Index ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "GuideStone Funds International Equity Index ETF"
+      ],
+      "exchange": "NYSEARCA",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "GSXF",
+      "stooqSymbol": "gsxf.us",
       "isETF": true,
       "dataQuality": "generated"
     },
@@ -83223,24 +83331,6 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "HFSI",
       "stooqSymbol": "hfsi.us",
-      "isETF": true,
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "HFSP",
-      "name": "TradersAI Large Cap Equity & Cash ETF",
-      "type": "us_etf",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "TradersAI Large Cap Equity & Cash ETF"
-      ],
-      "exchange": "NASDAQ",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "HFSP",
-      "stooqSymbol": "hfsp.us",
       "isETF": true,
       "dataQuality": "generated"
     },
@@ -87493,24 +87583,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "HZO",
-      "name": "MarineMax, Inc. (FL) Common Stock",
-      "type": "us_stock",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "MarineMax, Inc. (FL) Common Stock"
-      ],
-      "exchange": "NYSE",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "HZO",
-      "stooqSymbol": "hzo.us",
-      "isETF": false,
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "IA",
       "name": "Innovative Solutions and Support, Inc. - Common Stock",
       "type": "us_stock",
@@ -88750,24 +88822,6 @@
       "sourceSymbol": "IBM",
       "stooqSymbol": "ibm.us",
       "isETF": false,
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "IBMO",
-      "name": "iShares iBonds Dec 2026 Term Muni Bond ETF",
-      "type": "us_etf",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "iShares iBonds Dec 2026 Term Muni Bond ETF"
-      ],
-      "exchange": "BATS",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "IBMO",
-      "stooqSymbol": "ibmo.us",
-      "isETF": true,
       "dataQuality": "generated"
     },
     {
@@ -100526,14 +100580,14 @@
     },
     {
       "symbol": "JPMB",
-      "name": "JPMorgan USD Emerging Markets Sovereign Bond ETF",
+      "name": "JPMorgan Active USD Emerging Markets Bond ETF",
       "type": "us_etf",
       "market": "US",
       "currency": "USD",
       "unitLabel": "股",
       "priceSource": "us_static",
       "aliases": [
-        "JPMorgan USD Emerging Markets Sovereign Bond ETF"
+        "JPMorgan Active USD Emerging Markets Bond ETF"
       ],
       "exchange": "NYSEARCA",
       "source": "nasdaqtrader-symbol-directory",
@@ -124771,24 +124825,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "NG",
-      "name": "Novagold Resources Inc.",
-      "type": "us_stock",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Novagold Resources Inc."
-      ],
-      "exchange": "NYSEAMERICAN",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "NG",
-      "stooqSymbol": "ng.us",
-      "isETF": false,
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "NGEN",
       "name": "NervGen Pharma Corp. - Common stock",
       "type": "us_stock",
@@ -133070,14 +133106,14 @@
     },
     {
       "symbol": "OPHI",
-      "name": "CollPlant Biotechnologies Ltd. - Ordinary Shares",
+      "name": "OptiPhi Computing Ltd. - Ordinary Shares",
       "type": "us_stock",
       "market": "US",
       "currency": "USD",
       "unitLabel": "股",
       "priceSource": "us_static",
       "aliases": [
-        "CollPlant Biotechnologies Ltd. - Ordinary Shares"
+        "OptiPhi Computing Ltd. - Ordinary Shares"
       ],
       "exchange": "NASDAQ",
       "source": "nasdaqtrader-symbol-directory",
@@ -136612,24 +136648,6 @@
       "sourceSymbol": "PBSE",
       "stooqSymbol": "pbse.us",
       "isETF": true,
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "PBT",
-      "name": "Permian Basin Royalty Trust Common Stock",
-      "type": "us_stock",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Permian Basin Royalty Trust Common Stock"
-      ],
-      "exchange": "NYSE",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "PBT",
-      "stooqSymbol": "pbt.us",
-      "isETF": false,
       "dataQuality": "generated"
     },
     {
@@ -170005,24 +170023,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "SST",
-      "name": "System1, Inc. Class A Common Stock",
-      "type": "us_stock",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "System1, Inc. Class A Common Stock"
-      ],
-      "exchange": "NYSE",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "SST",
-      "stooqSymbol": "sst.us",
-      "isETF": false,
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "SSTK",
       "name": "Shutterstock, Inc. Common Stock",
       "type": "us_stock",
@@ -187840,24 +187840,6 @@
       "sourceSymbol": "VAIE",
       "stooqSymbol": "vaie.us",
       "isETF": true,
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "VAL",
-      "name": "Valaris Limited Common Shares",
-      "type": "us_stock",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Valaris Limited Common Shares"
-      ],
-      "exchange": "NYSE",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "VAL",
-      "stooqSymbol": "val.us",
-      "isETF": false,
       "dataQuality": "generated"
     },
     {
