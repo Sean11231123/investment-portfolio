@@ -2,11 +2,11 @@
   "version": 1,
   "market": "US",
   "source": "nasdaqtrader-symbol-directory",
-  "generatedAt": "2026-12-02T07:17:27.016184Z",
-  "count": 11353,
+  "generatedAt": "2026-12-03T12:03:56.101472Z",
+  "count": 11371,
   "stockCount": 5575,
-  "etfCount": 5778,
-  "skippedCount": 1951,
+  "etfCount": 5796,
+  "skippedCount": 1946,
   "sourceFiles": [
     "nasdaqlisted.txt",
     "otherlisted.txt"
@@ -3451,6 +3451,24 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "AECO",
+      "name": "Wedbush Analog Economy ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Wedbush Analog Economy ETF"
+      ],
+      "exchange": "US",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "AECO",
+      "stooqSymbol": "aeco.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "AEE",
       "name": "Ameren Corporation Common Stock",
       "type": "us_stock",
@@ -4621,6 +4639,24 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "AGII",
+      "name": "REX AI Growth & Income ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "REX AI Growth & Income ETF"
+      ],
+      "exchange": "NASDAQ",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "AGII",
+      "stooqSymbol": "agii.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "AGIO",
       "name": "Agios Pharmaceuticals, Inc. - Common Stock",
       "type": "us_stock",
@@ -4995,6 +5031,24 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "AGX",
       "stooqSymbol": "agx.us",
+      "isETF": false,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "AGXI",
+      "name": "Ace Green Holdings, Inc. - Common stock",
+      "type": "us_stock",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Ace Green Holdings, Inc. - Common stock"
+      ],
+      "exchange": "NASDAQ",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "AGXI",
+      "stooqSymbol": "agxi.us",
       "isETF": false,
       "dataQuality": "generated"
     },
@@ -23846,14 +23900,14 @@
     },
     {
       "symbol": "BN",
-      "name": "Brookfield Corporation Class A Limited Voting Shares",
+      "name": "Brookfield Corporation Ltd. Class A Limited Voting Shares",
       "type": "us_stock",
       "market": "US",
       "currency": "USD",
       "unitLabel": "股",
       "priceSource": "us_static",
       "aliases": [
-        "Brookfield Corporation Class A Limited Voting Shares"
+        "Brookfield Corporation Ltd. Class A Limited Voting Shares"
       ],
       "exchange": "NYSE",
       "source": "nasdaqtrader-symbol-directory",
@@ -24273,24 +24327,6 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "BNS",
       "stooqSymbol": "bns.us",
-      "isETF": false,
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "BNT",
-      "name": "Brookfield Wealth Solutions Ltd. Class A Exchangeable Limited Voting Shares",
-      "type": "us_stock",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Brookfield Wealth Solutions Ltd. Class A Exchangeable Limited Voting Shares"
-      ],
-      "exchange": "NYSE",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "BNT",
-      "stooqSymbol": "bnt.us",
       "isETF": false,
       "dataQuality": "generated"
     },
@@ -33709,6 +33745,24 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "CGII",
+      "name": "REX Crypto Growth & Income ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "REX Crypto Growth & Income ETF"
+      ],
+      "exchange": "NASDAQ",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "CGII",
+      "stooqSymbol": "cgii.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "CGMI",
       "name": "Capital Group Multi-Asset Income ETF",
       "type": "us_etf",
@@ -39433,6 +39487,24 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "CPQI",
+      "name": "Counterpoint Quantitative International Equity ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Counterpoint Quantitative International Equity ETF"
+      ],
+      "exchange": "NYSEARCA",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "CPQI",
+      "stooqSymbol": "cpqi.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "CPQL",
       "name": "Counterpoint Quantitative Large Equity ETF",
       "type": "us_etf",
@@ -40725,24 +40797,6 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "CRMN",
       "stooqSymbol": "crmn.us",
-      "isETF": false,
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "CRMT",
-      "name": "America's Car-Mart, Inc. - Common Stock",
-      "type": "us_stock",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "America's Car-Mart, Inc."
-      ],
-      "exchange": "NASDAQ",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "CRMT",
-      "stooqSymbol": "crmt.us",
       "isETF": false,
       "dataQuality": "generated"
     },
@@ -45586,6 +45640,24 @@
       "sourceSymbol": "DDOG",
       "stooqSymbol": "ddog.us",
       "isETF": false,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "DDRX",
+      "name": "Themes Memory ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Themes Memory ETF"
+      ],
+      "exchange": "BATS",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "DDRX",
+      "stooqSymbol": "ddrx.us",
+      "isETF": true,
       "dataQuality": "generated"
     },
     {
@@ -50755,24 +50827,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "DSGR",
-      "name": "Distribution Solutions Group, Inc. - Common Stock",
-      "type": "us_stock",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Distribution Solutions Group, Inc."
-      ],
-      "exchange": "NASDAQ",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "DSGR",
-      "stooqSymbol": "dsgr.us",
-      "isETF": false,
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "DSGX",
       "name": "The Descartes Systems Group Inc. - Common Stock",
       "type": "us_stock",
@@ -55611,6 +55665,24 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "ELPW",
       "stooqSymbol": "elpw.us",
+      "isETF": false,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "ELRY",
+      "name": "Elroy Air, Inc. - Common Stock",
+      "type": "us_stock",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Elroy Air, Inc."
+      ],
+      "exchange": "NASDAQ",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "ELRY",
+      "stooqSymbol": "elry.us",
       "isETF": false,
       "dataQuality": "generated"
     },
@@ -62923,6 +62995,24 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "FCEX",
+      "name": "Tradr 2X Long FCEL Daily ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Tradr 2X Long FCEL Daily ETF"
+      ],
+      "exchange": "BATS",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "FCEX",
+      "stooqSymbol": "fcex.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "FCF",
       "name": "First Commonwealth Financial Corporation Common Stock",
       "type": "us_stock",
@@ -65908,6 +65998,24 @@
       "sourceSymbol": "FIGX",
       "stooqSymbol": "figx.us",
       "isETF": false,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "FII",
+      "name": "REX FANG & Innovation Growth & Income ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "REX FANG & Innovation Growth & Income ETF"
+      ],
+      "exchange": "NASDAQ",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "FII",
+      "stooqSymbol": "fii.us",
+      "isETF": true,
       "dataQuality": "generated"
     },
     {
@@ -94711,24 +94819,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "IPXG",
-      "name": "Inection Point Acquisition Corp. VII - Class A Ordinary Shares",
-      "type": "us_stock",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Inection Point Acquisition Corp. VII - Class A Ordinary Shares"
-      ],
-      "exchange": "NASDAQ",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "IPXG",
-      "stooqSymbol": "ipxg.us",
-      "isETF": false,
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "IQDF",
       "name": "Northern Trust International Quality Dividend ETF",
       "type": "us_etf",
@@ -99603,6 +99693,24 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "JIDE",
       "stooqSymbol": "jide.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "JIDG",
+      "name": "John Hancock International Dynamic Growth Select ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "John Hancock International Dynamic Growth Select ETF"
+      ],
+      "exchange": "NYSEARCA",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "JIDG",
+      "stooqSymbol": "jidg.us",
       "isETF": true,
       "dataQuality": "generated"
     },
@@ -114349,6 +114457,24 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "MEMT",
+      "name": "Tradr Triple Threat 2X Long Memory Daily ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Tradr Triple Threat 2X Long Memory Daily ETF"
+      ],
+      "exchange": "BATS",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "MEMT",
+      "stooqSymbol": "memt.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "MEMX",
       "name": "Matthews Emerging Markets ex China Active ETF",
       "type": "us_etf",
@@ -116869,6 +116995,24 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "MLRX",
+      "name": "iShares MSCI USA Select Screened ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "iShares MSCI USA Select Screened ETF"
+      ],
+      "exchange": "NYSEARCA",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "MLRX",
+      "stooqSymbol": "mlrx.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "MLSS",
       "name": "Milestone Scientific, Inc. Common Stock",
       "type": "us_stock",
@@ -118990,6 +119134,24 @@
       "sourceSymbol": "MRVL",
       "stooqSymbol": "mrvl.us",
       "isETF": false,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "MRVQ",
+      "name": "Tradr 2X Short MRVL Daily ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Tradr 2X Short MRVL Daily ETF"
+      ],
+      "exchange": "BATS",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "MRVQ",
+      "stooqSymbol": "mrvq.us",
+      "isETF": true,
       "dataQuality": "generated"
     },
     {
@@ -123817,6 +123979,24 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "NDII",
+      "name": "REX Nasdaq-100 Growth & Income ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "REX Nasdaq-100 Growth & Income ETF"
+      ],
+      "exchange": "NASDAQ",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "NDII",
+      "stooqSymbol": "ndii.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "NDIV",
       "name": "Amplify Energy & Natural Resources Covered Call ETF",
       "type": "us_etf",
@@ -124825,6 +125005,24 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "NG",
+      "name": "NovaGold Corp Voting Common Stock",
+      "type": "us_stock",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "NovaGold Corp Voting Common Stock"
+      ],
+      "exchange": "NYSE",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "NG",
+      "stooqSymbol": "ng.us",
+      "isETF": false,
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "NGEN",
       "name": "NervGen Pharma Corp. - Common stock",
       "type": "us_stock",
@@ -125668,6 +125866,24 @@
       "sourceSymbol": "NLSI",
       "stooqSymbol": "nlsi.us",
       "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "NLST",
+      "name": "Netlist, Inc. - Common Stock",
+      "type": "us_stock",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Netlist, Inc."
+      ],
+      "exchange": "NASDAQ",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "NLST",
+      "stooqSymbol": "nlst.us",
+      "isETF": false,
       "dataQuality": "generated"
     },
     {
@@ -128984,14 +129200,14 @@
     },
     {
       "symbol": "NVGS",
-      "name": "Navigator Holdings Ltd. Ordinary Shares (Marshall Islands)",
+      "name": "Navigator Gas plc Ordinary Shares",
       "type": "us_stock",
       "market": "US",
       "currency": "USD",
       "unitLabel": "股",
       "priceSource": "us_static",
       "aliases": [
-        "Navigator Holdings Ltd. Ordinary Shares (Marshall Islands)"
+        "Navigator Gas plc Ordinary Shares"
       ],
       "exchange": "NYSE",
       "source": "nasdaqtrader-symbol-directory",
@@ -130293,6 +130509,24 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "OAIW",
       "stooqSymbol": "oaiw.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "OAKB",
+      "name": "Oakmark Bond Fund: ETF Class Shares",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Oakmark Bond Fund: ETF Class Shares"
+      ],
+      "exchange": "NYSEARCA",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "OAKB",
+      "stooqSymbol": "oakb.us",
       "isETF": true,
       "dataQuality": "generated"
     },
@@ -133300,6 +133534,24 @@
       "sourceSymbol": "OPRX",
       "stooqSymbol": "oprx.us",
       "isETF": false,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "OPTC",
+      "name": "Themes Optical ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Themes Optical ETF"
+      ],
+      "exchange": "BATS",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "OPTC",
+      "stooqSymbol": "optc.us",
+      "isETF": true,
       "dataQuality": "generated"
     },
     {
@@ -136648,6 +136900,24 @@
       "sourceSymbol": "PBSE",
       "stooqSymbol": "pbse.us",
       "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "PBT",
+      "name": "PBT Land and Minerals, Inc. Class A Common Stock",
+      "type": "us_stock",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "PBT Land and Minerals, Inc. Class A Common Stock"
+      ],
+      "exchange": "NYSE",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "PBT",
+      "stooqSymbol": "pbt.us",
+      "isETF": false,
       "dataQuality": "generated"
     },
     {
@@ -144139,24 +144409,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "PSNL",
-      "name": "Personalis, Inc. - Common Stock",
-      "type": "us_stock",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Personalis, Inc."
-      ],
-      "exchange": "NASDAQ",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "PSNL",
-      "stooqSymbol": "psnl.us",
-      "isETF": false,
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "PSNY",
       "name": "Polestar Automotive Holding UK Limited - Class A ADS",
       "type": "us_stock",
@@ -148909,6 +149161,24 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "QUAT",
+      "name": "Tradr Triple Threat 2X Long Quantum Daily ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Tradr Triple Threat 2X Long Quantum Daily ETF"
+      ],
+      "exchange": "BATS",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "QUAT",
+      "stooqSymbol": "quat.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "QUBT",
       "name": "Quantum Computing Inc. - Common Stock",
       "type": "us_stock",
@@ -149554,6 +149824,24 @@
       "sourceSymbol": "RACK",
       "stooqSymbol": "rack.us",
       "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "RACV",
+      "name": "Research Alliance Corporation V - Ordinary Shares",
+      "type": "us_stock",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Research Alliance Corporation V - Ordinary Shares"
+      ],
+      "exchange": "NASDAQ",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "RACV",
+      "stooqSymbol": "racv.us",
+      "isETF": false,
       "dataQuality": "generated"
     },
     {
@@ -163687,24 +163975,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "SLE",
-      "name": "Super League Enterprise, Inc. - Common Stock",
-      "type": "us_stock",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Super League Enterprise, Inc."
-      ],
-      "exchange": "NASDAQ",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "SLE",
-      "stooqSymbol": "sle.us",
-      "isETF": false,
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "SLF",
       "name": "Sun Life Financial Inc. Common Stock",
       "type": "us_stock",
@@ -167049,6 +167319,24 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "SPAQ",
       "stooqSymbol": "spaq.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "SPAT",
+      "name": "Tradr Triple Threat 2X Long Space Daily ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Tradr Triple Threat 2X Long Space Daily ETF"
+      ],
+      "exchange": "BATS",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "SPAT",
+      "stooqSymbol": "spat.us",
       "isETF": true,
       "dataQuality": "generated"
     },
@@ -171571,6 +171859,24 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "SUPA",
+      "name": "Superplanet, Inc. - Common Stock",
+      "type": "us_stock",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Superplanet, Inc."
+      ],
+      "exchange": "NASDAQ",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "SUPA",
+      "stooqSymbol": "supa.us",
+      "isETF": false,
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "SUPN",
       "name": "Supernus, Inc. - Common Stock",
       "type": "us_stock",
@@ -174754,24 +175060,6 @@
       "sourceSymbol": "TECB",
       "stooqSymbol": "tecb.us",
       "isETF": true,
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "TECH",
-      "name": "Bio-Techne Corp - Common Stock",
-      "type": "us_stock",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Bio-Techne Corp"
-      ],
-      "exchange": "NASDAQ",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "TECH",
-      "stooqSymbol": "tech.us",
-      "isETF": false,
       "dataQuality": "generated"
     },
     {
@@ -190453,6 +190741,24 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "VLOX",
+      "name": "Tradr 2X Long VLO Daily ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Tradr 2X Long VLO Daily ETF"
+      ],
+      "exchange": "BATS",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "VLOX",
+      "stooqSymbol": "vlox.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "VLT",
       "name": "Invesco High Income Trust II",
       "type": "us_stock",
@@ -201141,6 +201447,24 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "XVAD",
       "stooqSymbol": "xvad.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "XVAI",
+      "name": "FT Vest ANT & Target Income ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "FT Vest ANT & Target Income ETF"
+      ],
+      "exchange": "BATS",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "XVAI",
+      "stooqSymbol": "xvai.us",
       "isETF": true,
       "dataQuality": "generated"
     },
