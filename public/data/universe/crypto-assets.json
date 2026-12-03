@@ -2,12 +2,12 @@
   "version": 1,
   "market": "CRYPTO",
   "source": "binance-exchangeinfo-coingecko-list",
-  "generatedAt": "2026-12-02T08:02:27.724905Z",
-  "count": 524,
-  "binanceCount": 524,
-  "coingeckoMatchedCount": 349,
-  "ambiguousCount": 165,
-  "skippedCount": 3236,
+  "generatedAt": "2026-12-03T12:37:19.855631Z",
+  "count": 525,
+  "binanceCount": 525,
+  "coingeckoMatchedCount": 353,
+  "ambiguousCount": 166,
+  "skippedCount": 3238,
   "assets": [
     {
       "symbol": "0G",
@@ -5204,19 +5204,20 @@
     },
     {
       "symbol": "MINIMAXB",
-      "name": "MINIMAXB",
+      "name": "Minimax (bStocks Tokenized Stock)",
       "type": "crypto",
       "market": "CRYPTO",
       "currency": "USDT",
       "unitLabel": "顆",
-      "priceSource": "manual",
+      "priceSource": "coingecko",
       "aliases": [
-        "MINIMAXB"
+        "Minimax (bStocks Tokenized Stock)"
       ],
       "exchange": "BINANCE",
       "source": "binance-exchangeinfo",
       "sourceSymbol": "MINIMAXBUSDT",
       "binanceSymbol": "MINIMAXBUSDT",
+      "coingeckoId": "minimax-bstocks-tokenized-stock",
       "dataQuality": "generated"
     },
     {
@@ -5270,6 +5271,23 @@
       "sourceSymbol": "MMTUSDT",
       "binanceSymbol": "MMTUSDT",
       "coingeckoId": "momentum-3",
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "MON",
+      "name": "MON",
+      "type": "crypto",
+      "market": "CRYPTO",
+      "currency": "USDT",
+      "unitLabel": "顆",
+      "priceSource": "manual",
+      "aliases": [
+        "MON"
+      ],
+      "exchange": "BINANCE",
+      "source": "binance-exchangeinfo",
+      "sourceSymbol": "MONUSDT",
+      "binanceSymbol": "MONUSDT",
       "dataQuality": "generated"
     },
     {
@@ -7895,19 +7913,20 @@
     },
     {
       "symbol": "TENCENTB",
-      "name": "TENCENTB",
+      "name": "Tencent (bStocks Tokenized Stock)",
       "type": "crypto",
       "market": "CRYPTO",
       "currency": "USDT",
       "unitLabel": "顆",
-      "priceSource": "manual",
+      "priceSource": "coingecko",
       "aliases": [
-        "TENCENTB"
+        "Tencent (bStocks Tokenized Stock)"
       ],
       "exchange": "BINANCE",
       "source": "binance-exchangeinfo",
       "sourceSymbol": "TENCENTBUSDT",
       "binanceSymbol": "TENCENTBUSDT",
+      "coingeckoId": "tencent-bstocks-tokenized-stock",
       "dataQuality": "generated"
     },
     {
@@ -8213,19 +8232,20 @@
     },
     {
       "symbol": "TTWOB",
-      "name": "TTWOB",
+      "name": "Take-Two Interactive Software (bStocks Tokenized Stock)",
       "type": "crypto",
       "market": "CRYPTO",
       "currency": "USDT",
       "unitLabel": "顆",
-      "priceSource": "manual",
+      "priceSource": "coingecko",
       "aliases": [
-        "TTWOB"
+        "Take-Two Interactive Software (bStocks Tokenized Stock)"
       ],
       "exchange": "BINANCE",
       "source": "binance-exchangeinfo",
       "sourceSymbol": "TTWOBUSDT",
       "binanceSymbol": "TTWOBUSDT",
+      "coingeckoId": "take-two-interactive-software-bstocks-tokenized-stock",
       "dataQuality": "generated"
     },
     {
@@ -9126,19 +9146,20 @@
     },
     {
       "symbol": "ZHIPUB",
-      "name": "ZHIPUB",
+      "name": "Z.AI (bStocks Tokenized Stock)",
       "type": "crypto",
       "market": "CRYPTO",
       "currency": "USDT",
       "unitLabel": "顆",
-      "priceSource": "manual",
+      "priceSource": "coingecko",
       "aliases": [
-        "ZHIPUB"
+        "Z.AI (bStocks Tokenized Stock)"
       ],
       "exchange": "BINANCE",
       "source": "binance-exchangeinfo",
       "sourceSymbol": "ZHIPUBUSDT",
       "binanceSymbol": "ZHIPUBUSDT",
+      "coingeckoId": "z-ai-bstocks-tokenized-stock",
       "dataQuality": "generated"
     },
     {
