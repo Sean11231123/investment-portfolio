@@ -2,11 +2,11 @@
   "version": 1,
   "market": "US",
   "source": "nasdaqtrader-symbol-directory",
-  "generatedAt": "2026-12-03T12:03:56.101472Z",
-  "count": 11371,
-  "stockCount": 5575,
-  "etfCount": 5796,
-  "skippedCount": 1946,
+  "generatedAt": "2026-12-04T18:24:38.491389Z",
+  "count": 11373,
+  "stockCount": 5574,
+  "etfCount": 5799,
+  "skippedCount": 1942,
   "sourceFiles": [
     "nasdaqlisted.txt",
     "otherlisted.txt"
@@ -31711,24 +31711,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "CCHH",
-      "name": "CCH Holdings Ltd - Class A Ordinary Shares",
-      "type": "us_stock",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "CCH Holdings Ltd - Class A Ordinary Shares"
-      ],
-      "exchange": "NASDAQ",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "CCHH",
-      "stooqSymbol": "cchh.us",
-      "isETF": false,
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "CCHP",
       "name": "Global X China Semiconductor ETF",
       "type": "us_etf",
@@ -39271,24 +39253,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "CPHY",
-      "name": "F/m Compoundr High Yield Bond ETF",
-      "type": "us_etf",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "F/m Compoundr High Yield Bond ETF"
-      ],
-      "exchange": "NASDAQ",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "CPHY",
-      "stooqSymbol": "cphy.us",
-      "isETF": true,
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "CPII",
       "name": "American Beacon Ionic Inflation Protection ETF",
       "type": "us_etf",
@@ -39375,6 +39339,24 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "CPLS",
       "stooqSymbol": "cpls.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "CPMN",
+      "name": "WisdomTree Efficient Copper Plus Copper Miners Fund",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "WisdomTree Efficient Copper Plus Copper Miners Fund"
+      ],
+      "exchange": "BATS",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "CPMN",
+      "stooqSymbol": "cpmn.us",
       "isETF": true,
       "dataQuality": "generated"
     },
@@ -54896,14 +54878,14 @@
     },
     {
       "symbol": "EHGO",
-      "name": "Eshallgo Inc. - Class A Ordinary Shares",
+      "name": "Eshallgo International Inc - Class A Ordinary Shares",
       "type": "us_stock",
       "market": "US",
       "currency": "USD",
       "unitLabel": "股",
       "priceSource": "us_static",
       "aliases": [
-        "Eshallgo Inc. - Class A Ordinary Shares"
+        "Eshallgo International Inc - Class A Ordinary Shares"
       ],
       "exchange": "NASDAQ",
       "source": "nasdaqtrader-symbol-directory",
@@ -64018,6 +64000,24 @@
       "sourceSymbol": "FDV",
       "stooqSymbol": "fdv.us",
       "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "FDVS",
+      "name": "Foodverse Holding Limited - Class A Ordinary Shares",
+      "type": "us_stock",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Foodverse Holding Limited - Class A Ordinary Shares"
+      ],
+      "exchange": "NASDAQ",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "FDVS",
+      "stooqSymbol": "fdvs.us",
+      "isETF": false,
       "dataQuality": "generated"
     },
     {
@@ -78745,24 +78745,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "GPMT",
-      "name": "Granite Point Mortgage Trust Inc. Common Stock",
-      "type": "us_stock",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Granite Point Mortgage Trust Inc. Common Stock"
-      ],
-      "exchange": "NYSE",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "GPMT",
-      "stooqSymbol": "gpmt.us",
-      "isETF": false,
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "GPN",
       "name": "Global Payments Inc. Common Stock",
       "type": "us_stock",
@@ -87615,6 +87597,24 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "HYTR",
       "stooqSymbol": "hytr.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "HYUG",
+      "name": "Leverage Shares Hyundai Group ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Leverage Shares Hyundai Group ETF"
+      ],
+      "exchange": "BATS",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "HYUG",
+      "stooqSymbol": "hyug.us",
       "isETF": true,
       "dataQuality": "generated"
     },
@@ -127831,6 +127831,24 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "NTH",
+      "name": "Nth Cycle Holdings, Inc. Common Stock",
+      "type": "us_stock",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Nth Cycle Holdings, Inc. Common Stock"
+      ],
+      "exchange": "NYSE",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "NTH",
+      "stooqSymbol": "nth.us",
+      "isETF": false,
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "NTHI",
       "name": "NeOnc Technologies Holdings, Inc. - Common Stock",
       "type": "us_stock",
@@ -138537,6 +138555,24 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "PFDE",
       "stooqSymbol": "pfde.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "PFDM",
+      "name": "Pathfinder Disciplined Midcap Equity ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Pathfinder Disciplined Midcap Equity ETF"
+      ],
+      "exchange": "NASDAQ",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "PFDM",
+      "stooqSymbol": "pfdm.us",
       "isETF": true,
       "dataQuality": "generated"
     },
@@ -157657,6 +157693,24 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "SAMU",
+      "name": "Leverage Shares Samsung Group ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Leverage Shares Samsung Group ETF"
+      ],
+      "exchange": "BATS",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "SAMU",
+      "stooqSymbol": "samu.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "SAN",
       "name": "Banco Santander, S.A. Sponsored ADR (Spain)",
       "type": "us_stock",
@@ -162931,24 +162985,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "SITC",
-      "name": "SITE Centers Corp. Common Stock",
-      "type": "us_stock",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "SITE Centers Corp. Common Stock"
-      ],
-      "exchange": "NYSE",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "SITC",
-      "stooqSymbol": "sitc.us",
-      "isETF": false,
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "SITE",
       "name": "SiteOne Landscape Supply, Inc. Common Stock",
       "type": "us_stock",
@@ -163431,6 +163467,24 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "SKF",
       "stooqSymbol": "skf.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "SKHH",
+      "name": "Leverage Shares SK Group ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Leverage Shares SK Group ETF"
+      ],
+      "exchange": "BATS",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "SKHH",
+      "stooqSymbol": "skhh.us",
       "isETF": true,
       "dataQuality": "generated"
     },
@@ -176575,24 +176629,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "THNR",
-      "name": "Amplify Weight Loss Drug & Treatment ETF",
-      "type": "us_etf",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Amplify Weight Loss Drug & Treatment ETF"
-      ],
-      "exchange": "NYSEARCA",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "THNR",
-      "stooqSymbol": "thnr.us",
-      "isETF": true,
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "THO",
       "name": "Thor Industries, Inc. Common Stock",
       "type": "us_stock",
@@ -184311,24 +184347,6 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "UDEC",
       "stooqSymbol": "udec.us",
-      "isETF": true,
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "UDI",
-      "name": "USCF Dividend Income Fund",
-      "type": "us_etf",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "USCF Dividend Income Fund"
-      ],
-      "exchange": "NYSEARCA",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "UDI",
-      "stooqSymbol": "udi.us",
       "isETF": true,
       "dataQuality": "generated"
     },
@@ -200458,6 +200476,24 @@
       "sourceSymbol": "XPRO",
       "stooqSymbol": "xpro.us",
       "isETF": false,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "XPU",
+      "name": "KICK CPU Index ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "KICK CPU Index ETF"
+      ],
+      "exchange": "NASDAQ",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "XPU",
+      "stooqSymbol": "xpu.us",
+      "isETF": true,
       "dataQuality": "generated"
     },
     {
