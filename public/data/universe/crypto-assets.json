@@ -2,11 +2,11 @@
   "version": 1,
   "market": "CRYPTO",
   "source": "binance-exchangeinfo-coingecko-list",
-  "generatedAt": "2026-12-03T12:37:19.855631Z",
+  "generatedAt": "2026-12-04T19:06:38.635047Z",
   "count": 525,
   "binanceCount": 525,
-  "coingeckoMatchedCount": 353,
-  "ambiguousCount": 166,
+  "coingeckoMatchedCount": 352,
+  "ambiguousCount": 167,
   "skippedCount": 3238,
   "assets": [
     {
@@ -7931,20 +7931,19 @@
     },
     {
       "symbol": "TFUEL",
-      "name": "Theta Fuel",
+      "name": "TFUEL",
       "type": "crypto",
       "market": "CRYPTO",
       "currency": "USDT",
       "unitLabel": "顆",
-      "priceSource": "coingecko",
+      "priceSource": "manual",
       "aliases": [
-        "Theta Fuel"
+        "TFUEL"
       ],
       "exchange": "BINANCE",
       "source": "binance-exchangeinfo",
       "sourceSymbol": "TFUELUSDT",
       "binanceSymbol": "TFUELUSDT",
-      "coingeckoId": "theta-fuel",
       "dataQuality": "generated"
     },
     {
