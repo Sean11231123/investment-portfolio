@@ -2,11 +2,11 @@
   "version": 1,
   "market": "CRYPTO",
   "source": "binance-exchangeinfo-coingecko-list",
-  "generatedAt": "2026-12-04T19:06:38.635047Z",
+  "generatedAt": "2026-12-06T18:43:55.441837Z",
   "count": 525,
   "binanceCount": 525,
-  "coingeckoMatchedCount": 352,
-  "ambiguousCount": 167,
+  "coingeckoMatchedCount": 353,
+  "ambiguousCount": 166,
   "skippedCount": 3238,
   "assets": [
     {
@@ -3105,19 +3105,20 @@
     },
     {
       "symbol": "FF",
-      "name": "FF",
+      "name": "Falcon Finance",
       "type": "crypto",
       "market": "CRYPTO",
       "currency": "USDT",
       "unitLabel": "顆",
-      "priceSource": "manual",
+      "priceSource": "coingecko",
       "aliases": [
-        "FF"
+        "Falcon Finance"
       ],
       "exchange": "BINANCE",
       "source": "binance-exchangeinfo",
       "sourceSymbol": "FFUSDT",
       "binanceSymbol": "FFUSDT",
+      "coingeckoId": "falcon-finance-ff",
       "dataQuality": "generated"
     },
     {
