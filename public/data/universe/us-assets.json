@@ -2,11 +2,11 @@
   "version": 1,
   "market": "US",
   "source": "nasdaqtrader-symbol-directory",
-  "generatedAt": "2026-12-04T18:24:38.491389Z",
-  "count": 11373,
-  "stockCount": 5574,
+  "generatedAt": "2026-12-07T23:20:05.676316Z",
+  "count": 11372,
+  "stockCount": 5573,
   "etfCount": 5799,
-  "skippedCount": 1942,
+  "skippedCount": 1935,
   "sourceFiles": [
     "nasdaqlisted.txt",
     "otherlisted.txt"
@@ -5247,24 +5247,6 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "AHRT",
       "stooqSymbol": "ahrt.us",
-      "isETF": false,
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "AHT",
-      "name": "Ashford Hospitality Trust Inc Common Stock",
-      "type": "us_stock",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Ashford Hospitality Trust Inc Common Stock"
-      ],
-      "exchange": "NYSE",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "AHT",
-      "stooqSymbol": "aht.us",
       "isETF": false,
       "dataQuality": "generated"
     },
@@ -71311,24 +71293,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "FTHM",
-      "name": "Fathom Holdings Inc. - Common Stock",
-      "type": "us_stock",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Fathom Holdings Inc."
-      ],
-      "exchange": "NASDAQ",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "FTHM",
-      "stooqSymbol": "fthm.us",
-      "isETF": false,
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "FTHY",
       "name": "First Trust High Yield Opportunities 2027 Term Fund Common Stock",
       "type": "us_stock",
@@ -99248,14 +99212,14 @@
     },
     {
       "symbol": "JGH",
-      "name": "Nuveen Global High Income Fund Common Shares of Beneficial Interest",
+      "name": "Nuveen Global Credit Income Fund Common Shares of Beneficial Interest",
       "type": "us_stock",
       "market": "US",
       "currency": "USD",
       "unitLabel": "股",
       "priceSource": "us_static",
       "aliases": [
-        "Nuveen Global High Income Fund Common Shares of Beneficial Interest"
+        "Nuveen Global Credit Income Fund Common Shares of Beneficial Interest"
       ],
       "exchange": "NYSE",
       "source": "nasdaqtrader-symbol-directory",
@@ -122558,14 +122522,14 @@
     },
     {
       "symbol": "NAD",
-      "name": "Nuveen Quality Municipal Income Fund Common Stock",
+      "name": "Nuveen Municipal Income Fund Shares of Beneficial Interest",
       "type": "us_stock",
       "market": "US",
       "currency": "USD",
       "unitLabel": "股",
       "priceSource": "us_static",
       "aliases": [
-        "Nuveen Quality Municipal Income Fund Common Stock"
+        "Nuveen Municipal Income Fund Shares of Beneficial Interest"
       ],
       "exchange": "NYSE",
       "source": "nasdaqtrader-symbol-directory",
@@ -124124,14 +124088,14 @@
     },
     {
       "symbol": "NEA",
-      "name": "Nuveen AMT-Free Quality Municipal Income Fund Common Shares of Beneficial Interest Par Value $.01",
+      "name": "Nuveen AMT-Free Municipal Income Fund Common Shares of Beneficial Interest",
       "type": "us_stock",
       "market": "US",
       "currency": "USD",
       "unitLabel": "股",
       "priceSource": "us_static",
       "aliases": [
-        "Nuveen AMT-Free Quality Municipal Income Fund Common Shares of Beneficial Interest Par Value $.01"
+        "Nuveen AMT-Free Municipal Income Fund Common Shares of Beneficial Interest"
       ],
       "exchange": "NYSE",
       "source": "nasdaqtrader-symbol-directory",
@@ -126086,14 +126050,14 @@
     },
     {
       "symbol": "NMI",
-      "name": "Nuveen Municipal Income Fund, Inc. Common Stock",
+      "name": "Nuveen Municipal High Income Fund, Inc. Common Stock",
       "type": "us_stock",
       "market": "US",
       "currency": "USD",
       "unitLabel": "股",
       "priceSource": "us_static",
       "aliases": [
-        "Nuveen Municipal Income Fund, Inc. Common Stock"
+        "Nuveen Municipal High Income Fund, Inc. Common Stock"
       ],
       "exchange": "NYSE",
       "source": "nasdaqtrader-symbol-directory",
@@ -126896,14 +126860,14 @@
     },
     {
       "symbol": "NPCT",
-      "name": "Nuveen Core Plus Impact Fund Common Shares of Beneficial Interest",
+      "name": "Nuveen Credit and Impact Bond Fund Common Shares of Beneficial Interest",
       "type": "us_stock",
       "market": "US",
       "currency": "USD",
       "unitLabel": "股",
       "priceSource": "us_static",
       "aliases": [
-        "Nuveen Core Plus Impact Fund Common Shares of Beneficial Interest"
+        "Nuveen Credit and Impact Bond Fund Common Shares of Beneficial Interest"
       ],
       "exchange": "NYSE",
       "source": "nasdaqtrader-symbol-directory",
@@ -133516,6 +133480,24 @@
       "sourceSymbol": "OPPJ",
       "stooqSymbol": "oppj.us",
       "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "OPRA",
+      "name": "Opera Limited - Ordinary Shares",
+      "type": "us_stock",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Opera Limited - Ordinary Shares"
+      ],
+      "exchange": "NASDAQ",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "OPRA",
+      "stooqSymbol": "opra.us",
+      "isETF": false,
       "dataQuality": "generated"
     },
     {
@@ -176161,24 +176143,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "TGL",
-      "name": "Treasure Global Inc. - Common Stock",
-      "type": "us_stock",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Treasure Global Inc."
-      ],
-      "exchange": "NASDAQ",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "TGL",
-      "stooqSymbol": "tgl.us",
-      "isETF": false,
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "TGLB",
       "name": "T. Rowe Price Global Equity ETF",
       "type": "us_etf",
@@ -181450,6 +181414,24 @@
       "sourceSymbol": "TSES",
       "stooqSymbol": "tses.us",
       "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "TSGB",
+      "name": "Treasure Global Inc. - Common Stock",
+      "type": "us_stock",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Treasure Global Inc."
+      ],
+      "exchange": "NASDAQ",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "TSGB",
+      "stooqSymbol": "tsgb.us",
+      "isETF": false,
       "dataQuality": "generated"
     },
     {
