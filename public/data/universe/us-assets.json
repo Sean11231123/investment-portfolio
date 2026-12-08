@@ -2,11 +2,11 @@
   "version": 1,
   "market": "US",
   "source": "nasdaqtrader-symbol-directory",
-  "generatedAt": "2026-12-07T23:20:05.676316Z",
-  "count": 11372,
-  "stockCount": 5573,
-  "etfCount": 5799,
-  "skippedCount": 1935,
+  "generatedAt": "2026-12-08T21:35:13.197645Z",
+  "count": 11378,
+  "stockCount": 5572,
+  "etfCount": 5806,
+  "skippedCount": 1934,
   "sourceFiles": [
     "nasdaqlisted.txt",
     "otherlisted.txt"
@@ -4132,24 +4132,6 @@
       "sourceSymbol": "AFIX",
       "stooqSymbol": "afix.us",
       "isETF": true,
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "AFJK",
-      "name": "Aimei Health Technology Co., Ltd - Ordinary Share",
-      "type": "us_stock",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Aimei Health Technology Co., Ltd - Ordinary Share"
-      ],
-      "exchange": "NASDAQ",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "AFJK",
-      "stooqSymbol": "afjk.us",
-      "isETF": false,
       "dataQuality": "generated"
     },
     {
@@ -20278,24 +20260,6 @@
       "sourceSymbol": "BFLB",
       "stooqSymbol": "bflb.us",
       "isETF": true,
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "BFLR",
-      "name": "BlueFlare, Inc. - Common Stock",
-      "type": "us_stock",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "BlueFlare, Inc."
-      ],
-      "exchange": "NASDAQ",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "BFLR",
-      "stooqSymbol": "bflr.us",
-      "isETF": false,
       "dataQuality": "generated"
     },
     {
@@ -61681,6 +61645,24 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "EZAI",
+      "name": "AlphaDroid NextGen Defensive Momentum ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "AlphaDroid NextGen Defensive Momentum ETF"
+      ],
+      "exchange": "NASDAQ",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "EZAI",
+      "stooqSymbol": "ezai.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "EZBC",
       "name": "Franklin Templeton Digital Holdings Trust Shares of Franklin Bitcoin ETF",
       "type": "us_etf",
@@ -61839,6 +61821,24 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "EZRO",
       "stooqSymbol": "ezro.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "EZSX",
+      "name": "AlphaDroid Sweet 16 Stocks & Defensive Asset Rotation ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "AlphaDroid Sweet 16 Stocks & Defensive Asset Rotation ETF"
+      ],
+      "exchange": "NASDAQ",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "EZSX",
+      "stooqSymbol": "ezsx.us",
       "isETF": true,
       "dataQuality": "generated"
     },
@@ -83209,6 +83209,24 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "HFA",
+      "name": "NAA Allocation ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "NAA Allocation ETF"
+      ],
+      "exchange": "BATS",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "HFA",
+      "stooqSymbol": "hfa.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "HFBL",
       "name": "Home Federal Bancorp, Inc. of Louisiana - Common Stock",
       "type": "us_stock",
@@ -98401,24 +98419,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "JBDI",
-      "name": "JBDI Holdings Limited - Class A Ordinary Shares",
-      "type": "us_stock",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "JBDI Holdings Limited - Class A Ordinary Shares"
-      ],
-      "exchange": "NASDAQ",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "JBDI",
-      "stooqSymbol": "jbdi.us",
-      "isETF": false,
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "JBGS",
       "name": "JBG SMITH Properties Common Shares",
       "type": "us_stock",
@@ -104702,14 +104702,14 @@
     },
     {
       "symbol": "KRSA",
-      "name": "Korsana Biosciences, Inc. - Common Stock",
+      "name": "Korsana Biosciences, Inc. - Ordinary Shares",
       "type": "us_stock",
       "market": "US",
       "currency": "USD",
       "unitLabel": "股",
       "priceSource": "us_static",
       "aliases": [
-        "Korsana Biosciences, Inc."
+        "Korsana Biosciences, Inc. - Ordinary Shares"
       ],
       "exchange": "NASDAQ",
       "source": "nasdaqtrader-symbol-directory",
@@ -132529,24 +132529,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "OMH",
-      "name": "Ohmyhome Limited - Class A Ordinary Shares",
-      "type": "us_stock",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Ohmyhome Limited - Class A Ordinary Shares"
-      ],
-      "exchange": "NASDAQ",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "OMH",
-      "stooqSymbol": "omh.us",
-      "isETF": false,
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "OMSE",
       "name": "OMS Energy Technologies Inc. - Ordinary Shares",
       "type": "us_stock",
@@ -132561,6 +132543,24 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "OMSE",
       "stooqSymbol": "omse.us",
+      "isETF": false,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "OMSW",
+      "name": "Ohmyswift Limited - Class A Ordinary Shares",
+      "type": "us_stock",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Ohmyswift Limited - Class A Ordinary Shares"
+      ],
+      "exchange": "NASDAQ",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "OMSW",
+      "stooqSymbol": "omsw.us",
       "isETF": false,
       "dataQuality": "generated"
     },
@@ -153247,6 +153247,24 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "RITR",
+      "name": "Reitar Logtech Holdings Limited - Class A Ordinary Shares",
+      "type": "us_stock",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Reitar Logtech Holdings Limited - Class A Ordinary Shares"
+      ],
+      "exchange": "NASDAQ",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "RITR",
+      "stooqSymbol": "ritr.us",
+      "isETF": false,
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "RIV",
       "name": "RiverNorth Opportunities Fund, Inc. Common Stock",
       "type": "us_stock",
@@ -158611,6 +158629,24 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "SCFL",
+      "name": "Sterling Capital Large Cap Value Focused Factor ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Sterling Capital Large Cap Value Focused Factor ETF"
+      ],
+      "exchange": "BATS",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "SCFL",
+      "stooqSymbol": "scfl.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "SCHA",
       "name": "Schwab U.S. Small-Cap ETF",
       "type": "us_etf",
@@ -159259,6 +159295,24 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "SCNC",
+      "name": "Sterling Capital North Carolina Intermediate Tax-Free ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Sterling Capital North Carolina Intermediate Tax-Free ETF"
+      ],
+      "exchange": "BATS",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "SCNC",
+      "stooqSymbol": "scnc.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "SCNM",
       "name": "Sterling Capital National Municipal Bond ETF",
       "type": "us_etf",
@@ -159439,6 +159493,24 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "SCSV",
+      "name": "Sterling Capital Small Cap Value ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Sterling Capital Small Cap Value ETF"
+      ],
+      "exchange": "BATS",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "SCSV",
+      "stooqSymbol": "scsv.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "SCTX",
       "name": "Scribe Therapeutics Inc. - Common Stock",
       "type": "us_stock",
@@ -159489,6 +159561,24 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "SCUS",
       "stooqSymbol": "scus.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "SCVA",
+      "name": "Sterling Capital Virginia Intermediate Tax-Free ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Sterling Capital Virginia Intermediate Tax-Free ETF"
+      ],
+      "exchange": "BATS",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "SCVA",
+      "stooqSymbol": "scva.us",
       "isETF": true,
       "dataQuality": "generated"
     },
@@ -204687,6 +204777,24 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "ZYME",
       "stooqSymbol": "zyme.us",
+      "isETF": false,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "ZYMX",
+      "name": "JBDI Holdings Limited - Class A Ordinary Shares",
+      "type": "us_stock",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "JBDI Holdings Limited - Class A Ordinary Shares"
+      ],
+      "exchange": "NASDAQ",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "ZYMX",
+      "stooqSymbol": "zymx.us",
       "isETF": false,
       "dataQuality": "generated"
     },
