@@ -7,526 +7,526 @@
   "sourceType": "invesco_json",
   "sourceNote": "Automated US ETF component data generated from issuer downloadable holdings. If update fails, the previous valid JSON remains.",
   "sourceUrl": "https://dng-api.invesco.com/cache/v1/accounts/en_US/shareclasses/QQQ/holdings/fund?idType=ticker&interval=monthly&productType=ETF",
-  "asOfDate": "2026-12-04",
-  "lastUpdated": "2026-12-08T08:04:59Z",
+  "asOfDate": "2026-12-07",
+  "lastUpdated": "2026-12-09T07:34:12Z",
   "dataQuality": "official",
   "componentCount": 103,
-  "totalWeight": 1.00127357,
+  "totalWeight": 1.00135423,
   "components": [
     {
       "symbol": "AAPL",
       "name": "Apple Inc",
-      "weight": 0.0865509
-    },
-    {
-      "symbol": "NVDA",
-      "name": "NVIDIA Corp",
-      "weight": 0.05746369
+      "weight": 0.08889845
     },
     {
       "symbol": "MSFT",
       "name": "Microsoft Corp",
-      "weight": 0.05741959
+      "weight": 0.05948104
+    },
+    {
+      "symbol": "NVDA",
+      "name": "NVIDIA Corp",
+      "weight": 0.05508109
     },
     {
       "symbol": "AMZN",
       "name": "Amazon.com Inc",
-      "weight": 0.04707321
+      "weight": 0.04799241
     },
     {
       "symbol": "MU",
       "name": "Micron Technology Inc",
-      "weight": 0.03887081
-    },
-    {
-      "symbol": "TSLA",
-      "name": "Tesla Inc",
-      "weight": 0.03698969
-    },
-    {
-      "symbol": "AMD",
-      "name": "Advanced Micro Devices Inc",
-      "weight": 0.03486212
+      "weight": 0.03685409
     },
     {
       "symbol": "META",
       "name": "Meta Platforms Inc",
-      "weight": 0.03190236
+      "weight": 0.03372162
     },
     {
-      "symbol": "WMT",
-      "name": "Walmart Inc",
-      "weight": 0.02918144
+      "symbol": "TSLA",
+      "name": "Tesla Inc",
+      "weight": 0.03370825
+    },
+    {
+      "symbol": "AMD",
+      "name": "Advanced Micro Devices Inc",
+      "weight": 0.03367624
     },
     {
       "symbol": "GOOGL",
       "name": "Alphabet Inc Class A",
-      "weight": 0.02871494
+      "weight": 0.02945469
     },
     {
-      "symbol": "SPCX",
-      "name": "Space Exploration Technologies Corp",
-      "weight": 0.02680694
+      "symbol": "WMT",
+      "name": "Walmart Inc",
+      "weight": 0.02942164
     },
     {
       "symbol": "GOOG",
       "name": "Alphabet Inc Class C",
-      "weight": 0.02670133
+      "weight": 0.02737983
+    },
+    {
+      "symbol": "SPCX",
+      "name": "Space Exploration Technologies Corp",
+      "weight": 0.02646467
     },
     {
       "symbol": "AVGO",
       "name": "Broadcom Inc",
-      "weight": 0.02587448
+      "weight": 0.02572611
     },
     {
       "symbol": "COST",
       "name": "Costco Wholesale Corp",
-      "weight": 0.02319796
+      "weight": 0.02340514
     },
     {
       "symbol": "CSCO",
       "name": "Cisco Systems Inc",
-      "weight": 0.02042237
+      "weight": 0.02098461
     },
     {
       "symbol": "PLTR",
       "name": "Palantir Technologies Inc",
-      "weight": 0.01937689
+      "weight": 0.01965813
     },
     {
       "symbol": "PANW",
       "name": "Palo Alto Networks Inc",
-      "weight": 0.01800154
+      "weight": 0.01785005
     },
     {
       "symbol": "INTC",
       "name": "Intel Corp",
-      "weight": 0.01455326
-    },
-    {
-      "symbol": "CRWD",
-      "name": "Crowdstrike Holdings Inc",
-      "weight": 0.0129564
+      "weight": 0.01406875
     },
     {
       "symbol": "AMGN",
       "name": "Amgen Inc",
-      "weight": 0.01248522
+      "weight": 0.01258609
+    },
+    {
+      "symbol": "CRWD",
+      "name": "Crowdstrike Holdings Inc",
+      "weight": 0.01209501
     },
     {
       "symbol": "TXN",
       "name": "Texas Instruments Inc",
-      "weight": 0.01219905
+      "weight": 0.0120549
     },
     {
       "symbol": "AMAT",
       "name": "Applied Materials Inc",
-      "weight": 0.0121011
-    },
-    {
-      "symbol": "LRCX",
-      "name": "Lam Research Corp",
-      "weight": 0.01165875
-    },
-    {
-      "symbol": "LIN",
-      "name": "Linde PLC",
-      "weight": 0.01157653
+      "weight": 0.01193744
     },
     {
       "symbol": "NFLX",
       "name": "Netflix Inc",
-      "weight": 0.01142823
+      "weight": 0.01181799
+    },
+    {
+      "symbol": "LIN",
+      "name": "Linde PLC",
+      "weight": 0.01161858
+    },
+    {
+      "symbol": "LRCX",
+      "name": "Lam Research Corp",
+      "weight": 0.01148595
     },
     {
       "symbol": "GILD",
       "name": "Gilead Sciences Inc",
-      "weight": 0.01026697
+      "weight": 0.01034344
     },
     {
       "symbol": "PEP",
       "name": "PepsiCo Inc",
-      "weight": 0.00902267
+      "weight": 0.00913857
     },
     {
       "symbol": "KLAC",
       "name": "KLA Corp",
-      "weight": 0.00900809
+      "weight": 0.00881347
     },
     {
       "symbol": "TMUS",
       "name": "T-Mobile US Inc",
-      "weight": 0.00859882
+      "weight": 0.00877778
     },
     {
       "symbol": "SHOP",
       "name": "Shopify Inc",
-      "weight": 0.00810489
-    },
-    {
-      "symbol": "QCOM",
-      "name": "QUALCOMM Inc",
-      "weight": 0.008098
+      "weight": 0.00855036
     },
     {
       "symbol": "ADI",
       "name": "Analog Devices Inc",
-      "weight": 0.00803027
+      "weight": 0.00793647
+    },
+    {
+      "symbol": "QCOM",
+      "name": "QUALCOMM Inc",
+      "weight": 0.0079272
     },
     {
       "symbol": "ISRG",
       "name": "Intuitive Surgical Inc",
-      "weight": 0.00705085
+      "weight": 0.00712857
     },
     {
       "symbol": "VRTX",
       "name": "Vertex Pharmaceuticals Inc",
-      "weight": 0.00656697
+      "weight": 0.00666005
     },
     {
       "symbol": "MRVL",
       "name": "Marvell Technology Inc",
-      "weight": 0.0063057
-    },
-    {
-      "symbol": "FTNT",
-      "name": "Fortinet Inc",
-      "weight": 0.00619091
+      "weight": 0.00619078
     },
     {
       "symbol": "ADP",
       "name": "Automatic Data Processing Inc",
-      "weight": 0.00601872
-    },
-    {
-      "symbol": "SBUX",
-      "name": "Starbucks Corp",
-      "weight": 0.00590201
+      "weight": 0.00612801
     },
     {
       "symbol": "ASML",
       "name": "ASML Holding NV",
-      "weight": 0.00588938
+      "weight": 0.00603315
     },
     {
-      "symbol": "STX",
-      "name": "Seagate Technology Holdings PLC",
-      "weight": 0.00582694
+      "symbol": "SBUX",
+      "name": "Starbucks Corp",
+      "weight": 0.00599269
     },
     {
-      "symbol": "SNDK",
-      "name": "Sandisk Corp",
-      "weight": 0.00568117
+      "symbol": "FTNT",
+      "name": "Fortinet Inc",
+      "weight": 0.00594538
     },
     {
       "symbol": "APP",
       "name": "AppLovin Corp",
-      "weight": 0.00558423
+      "weight": 0.00569947
     },
     {
-      "symbol": "WDC",
-      "name": "Western Digital Corp",
-      "weight": 0.00538994
+      "symbol": "STX",
+      "name": "Seagate Technology Holdings PLC",
+      "weight": 0.00555828
     },
     {
       "symbol": "BKNG",
       "name": "Booking Holdings Inc",
-      "weight": 0.00535294
+      "weight": 0.0053762
     },
     {
       "symbol": "MAR",
       "name": "Marriott International Inc/MD",
-      "weight": 0.00523078
+      "weight": 0.00535255
+    },
+    {
+      "symbol": "WDC",
+      "name": "Western Digital Corp",
+      "weight": 0.00518763
+    },
+    {
+      "symbol": "SNDK",
+      "name": "Sandisk Corp",
+      "weight": 0.00511977
     },
     {
       "symbol": "REGN",
       "name": "Regeneron Pharmaceuticals Inc",
-      "weight": 0.00487768
+      "weight": 0.00503824
     },
     {
       "symbol": "MRNA",
       "name": "Moderna Inc",
-      "weight": 0.00478772
+      "weight": 0.00496407
     },
     {
       "symbol": "CSX",
       "name": "CSX Corp",
-      "weight": 0.00460382
-    },
-    {
-      "symbol": "CTAS",
-      "name": "Cintas Corp",
-      "weight": 0.00422237
-    },
-    {
-      "symbol": "MNST",
-      "name": "Monster Beverage Corp",
-      "weight": 0.00418049
-    },
-    {
-      "symbol": "CEG",
-      "name": "Constellation Energy Corp",
-      "weight": 0.00416023
-    },
-    {
-      "symbol": "ADBE",
-      "name": "Adobe Inc",
-      "weight": 0.00411325
+      "weight": 0.00461956
     },
     {
       "symbol": "CMCSA",
       "name": "Comcast Corp",
-      "weight": 0.00409619
+      "weight": 0.00428499
+    },
+    {
+      "symbol": "MNST",
+      "name": "Monster Beverage Corp",
+      "weight": 0.00425353
+    },
+    {
+      "symbol": "CTAS",
+      "name": "Cintas Corp",
+      "weight": 0.00424928
+    },
+    {
+      "symbol": "CEG",
+      "name": "Constellation Energy Corp",
+      "weight": 0.00414701
+    },
+    {
+      "symbol": "ADBE",
+      "name": "Adobe Inc",
+      "weight": 0.00411084
     },
     {
       "symbol": "MDLZ",
       "name": "Mondelez International Inc",
-      "weight": 0.00401947
+      "weight": 0.0040781
     },
     {
       "symbol": "CDNS",
       "name": "Cadence Design Systems Inc",
-      "weight": 0.00381464
-    },
-    {
-      "symbol": "SNPS",
-      "name": "Synopsys Inc",
-      "weight": 0.00368709
+      "weight": 0.00384498
     },
     {
       "symbol": "ABNB",
       "name": "Airbnb Inc",
-      "weight": 0.00358379
+      "weight": 0.00371829
+    },
+    {
+      "symbol": "SNPS",
+      "name": "Synopsys Inc",
+      "weight": 0.00368779
     },
     {
       "symbol": "INTU",
       "name": "Intuit Inc",
-      "weight": 0.00358215
-    },
-    {
-      "symbol": "MELI",
-      "name": "MercadoLibre Inc",
-      "weight": 0.00355051
-    },
-    {
-      "symbol": "HON",
-      "name": "Honeywell International Inc",
-      "weight": 0.00349178
+      "weight": 0.00360361
     },
     {
       "symbol": "ORLY",
       "name": "O'Reilly Automotive Inc",
-      "weight": 0.00348738
+      "weight": 0.00359383
     },
     {
-      "symbol": "AEP",
-      "name": "American Electric Power Co Inc",
-      "weight": 0.00336651
-    },
-    {
-      "symbol": "ARM",
-      "name": "ARM Holdings PLC",
-      "weight": 0.00333177
+      "symbol": "MELI",
+      "name": "MercadoLibre Inc",
+      "weight": 0.0035789
     },
     {
       "symbol": "DASH",
       "name": "DoorDash Inc",
-      "weight": 0.0033189
+      "weight": 0.00355502
+    },
+    {
+      "symbol": "HON",
+      "name": "Honeywell International Inc",
+      "weight": 0.00351161
+    },
+    {
+      "symbol": "AEP",
+      "name": "American Electric Power Co Inc",
+      "weight": 0.00338785
+    },
+    {
+      "symbol": "ARM",
+      "name": "ARM Holdings PLC",
+      "weight": 0.00322874
     },
     {
       "symbol": "NXPI",
       "name": "NXP Semiconductors NV",
-      "weight": 0.00320617
+      "weight": 0.00313382
     },
     {
       "symbol": "MPWR",
       "name": "Monolithic Power Systems Inc",
-      "weight": 0.00311663
+      "weight": 0.00309156
     },
     {
       "symbol": "ROST",
       "name": "Ross Stores Inc",
-      "weight": 0.00311333
-    },
-    {
-      "symbol": "DDOG",
-      "name": "Datadog Inc",
-      "weight": 0.00295727
+      "weight": 0.00303743
     },
     {
       "symbol": "FAST",
       "name": "Fastenal Co",
-      "weight": 0.00295113
+      "weight": 0.0029288
     },
     {
       "symbol": "PCAR",
       "name": "PACCAR Inc",
-      "weight": 0.00283273
+      "weight": 0.00282319
     },
     {
-      "symbol": "IDXX",
-      "name": "IDEXX Laboratories Inc",
-      "weight": 0.00268887
+      "symbol": "DDOG",
+      "name": "Datadog Inc",
+      "weight": 0.0028145
     },
     {
       "symbol": "PDD",
       "name": "PDD Holdings Inc",
-      "weight": 0.00265397
+      "weight": 0.00278603
+    },
+    {
+      "symbol": "IDXX",
+      "name": "IDEXX Laboratories Inc",
+      "weight": 0.00272343
     },
     {
       "symbol": "CCEP",
       "name": "Coca-Cola Europacific Partners PLC",
-      "weight": 0.002492
+      "weight": 0.00255842
     },
     {
       "symbol": "HONA",
       "name": "Honeywell Aerospace Inc",
-      "weight": 0.00247339
-    },
-    {
-      "symbol": "LITE",
-      "name": "Lumentum Holdings Inc",
-      "weight": 0.0024537
+      "weight": 0.0024909
     },
     {
       "symbol": "XEL",
       "name": "Xcel Energy Inc",
-      "weight": 0.00241749
+      "weight": 0.00243201
     },
     {
       "symbol": "FANG",
       "name": "Diamondback Energy Inc",
-      "weight": 0.00241739
+      "weight": 0.00242781
     },
     {
       "symbol": "ADSK",
       "name": "Autodesk Inc",
-      "weight": 0.00239271
+      "weight": 0.00239183
     },
     {
       "symbol": "PYPL",
       "name": "PayPal Holdings Inc",
-      "weight": 0.00233451
+      "weight": 0.00238682
+    },
+    {
+      "symbol": "LITE",
+      "name": "Lumentum Holdings Inc",
+      "weight": 0.00238395
     },
     {
       "symbol": "ROP",
       "name": "Roper Technologies Inc",
-      "weight": 0.00230606
-    },
-    {
-      "symbol": "BKR",
-      "name": "Baker Hughes Co",
-      "weight": 0.00229826
+      "weight": 0.00233045
     },
     {
       "symbol": "EXC",
       "name": "Exelon Corp",
-      "weight": 0.00226628
+      "weight": 0.00230396
+    },
+    {
+      "symbol": "BKR",
+      "name": "Baker Hughes Co",
+      "weight": 0.00227759
     },
     {
       "symbol": "KDP",
       "name": "Keurig Dr Pepper Inc",
-      "weight": 0.00226489
+      "weight": 0.00227754
     },
     {
       "symbol": "FER",
       "name": "Ferrovial NV",
-      "weight": 0.00214124
+      "weight": 0.00216572
     },
     {
       "symbol": "TTWO",
       "name": "Take-Two Interactive Software Inc",
-      "weight": 0.00205679
+      "weight": 0.00208772
     },
     {
       "symbol": "TRI",
       "name": "Thomson Reuters Corp",
-      "weight": 0.0019785
+      "weight": 0.00200429
     },
     {
       "symbol": "PAYX",
       "name": "Paychex Inc",
-      "weight": 0.00195796
+      "weight": 0.00198408
     },
     {
       "symbol": "GEHC",
       "name": "GE HealthCare Technologies Inc",
-      "weight": 0.00179796
+      "weight": 0.00183123
     },
     {
       "symbol": "ODFL",
       "name": "Old Dominion Freight Line Inc",
-      "weight": 0.00178849
+      "weight": 0.00176218
     },
     {
       "symbol": "TER",
       "name": "Teradyne Inc",
-      "weight": 0.00174456
-    },
-    {
-      "symbol": "ALAB",
-      "name": "Astera Labs Inc",
-      "weight": 0.00165418
-    },
-    {
-      "symbol": "MCHP",
-      "name": "Microchip Technology Inc",
-      "weight": 0.00161813
+      "weight": 0.00166975
     },
     {
       "symbol": "WDAY",
       "name": "Workday Inc",
-      "weight": 0.00160991
+      "weight": 0.00161461
+    },
+    {
+      "symbol": "MCHP",
+      "name": "Microchip Technology Inc",
+      "weight": 0.00159431
     },
     {
       "symbol": "RKLB",
       "name": "Rocket Lab Corp",
-      "weight": 0.00158476
+      "weight": 0.00156954
     },
     {
       "symbol": "NQZ6",
       "name": "CME E-Mini NASDAQ 100 Index Future",
-      "weight": 0.00148969
+      "weight": 0.0015629
+    },
+    {
+      "symbol": "ALAB",
+      "name": "Astera Labs Inc",
+      "weight": 0.00155787
     },
     {
       "symbol": "AXON",
       "name": "Axon Enterprise Inc",
-      "weight": 0.00141211
+      "weight": 0.00148763
     },
     {
       "symbol": "DXCM",
       "name": "Dexcom Inc",
-      "weight": 0.00129542
+      "weight": 0.00138425
     },
     {
       "symbol": "CPRT",
       "name": "Copart Inc",
-      "weight": 0.00124375
-    },
-    {
-      "symbol": "NBIS",
-      "name": "Nebius Group NV",
-      "weight": 0.00114786
+      "weight": 0.0012746
     },
     {
       "symbol": "ALNY",
       "name": "Alnylam Pharmaceuticals Inc",
-      "weight": 0.00111953
+      "weight": 0.00114354
     },
     {
       "symbol": "MSTR",
       "name": "Strategy Inc",
-      "weight": 0.00111155
+      "weight": 0.00114173
     },
     {
       "symbol": "USD",
       "name": "CASH &amp; EQUIVALENTS",
-      "weight": 0.0010778
+      "weight": 0.00110448
+    },
+    {
+      "symbol": "NBIS",
+      "name": "Nebius Group NV",
+      "weight": 0.00107573
     },
     {
       "symbol": "CRWV",
       "name": "CoreWeave Inc",
-      "weight": 0.00104181
+      "weight": 0.0009992
     }
   ]
 }
