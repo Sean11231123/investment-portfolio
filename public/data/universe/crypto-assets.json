@@ -2,9 +2,9 @@
   "version": 1,
   "market": "CRYPTO",
   "source": "binance-exchangeinfo-coingecko-list",
-  "generatedAt": "2026-12-06T18:43:55.441837Z",
-  "count": 525,
-  "binanceCount": 525,
+  "generatedAt": "2026-12-10T00:54:28.076951Z",
+  "count": 528,
+  "binanceCount": 528,
   "coingeckoMatchedCount": 353,
   "ambiguousCount": 166,
   "skippedCount": 3238,
@@ -2163,6 +2163,23 @@
       "source": "binance-exchangeinfo",
       "sourceSymbol": "COOKIEUSDT",
       "binanceSymbol": "COOKIEUSDT",
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "COSTB",
+      "name": "COSTB",
+      "type": "crypto",
+      "market": "CRYPTO",
+      "currency": "USDT",
+      "unitLabel": "顆",
+      "priceSource": "manual",
+      "aliases": [
+        "COSTB"
+      ],
+      "exchange": "BINANCE",
+      "source": "binance-exchangeinfo",
+      "sourceSymbol": "COSTBUSDT",
+      "binanceSymbol": "COSTBUSDT",
       "dataQuality": "generated"
     },
     {
@@ -8883,6 +8900,23 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "XIAOMIB",
+      "name": "XIAOMIB",
+      "type": "crypto",
+      "market": "CRYPTO",
+      "currency": "USDT",
+      "unitLabel": "顆",
+      "priceSource": "manual",
+      "aliases": [
+        "XIAOMIB"
+      ],
+      "exchange": "BINANCE",
+      "source": "binance-exchangeinfo",
+      "sourceSymbol": "XIAOMIBUSDT",
+      "binanceSymbol": "XIAOMIBUSDT",
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "XLM",
       "name": "Stellar",
       "type": "crypto",
@@ -9160,6 +9194,23 @@
       "sourceSymbol": "ZHIPUBUSDT",
       "binanceSymbol": "ZHIPUBUSDT",
       "coingeckoId": "z-ai-bstocks-tokenized-stock",
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "ZHONGJIB",
+      "name": "ZHONGJIB",
+      "type": "crypto",
+      "market": "CRYPTO",
+      "currency": "USDT",
+      "unitLabel": "顆",
+      "priceSource": "manual",
+      "aliases": [
+        "ZHONGJIB"
+      ],
+      "exchange": "BINANCE",
+      "source": "binance-exchangeinfo",
+      "sourceSymbol": "ZHONGJIBUSDT",
+      "binanceSymbol": "ZHONGJIBUSDT",
       "dataQuality": "generated"
     },
     {
