@@ -2,11 +2,11 @@
   "version": 1,
   "market": "US",
   "source": "nasdaqtrader-symbol-directory",
-  "generatedAt": "2026-12-08T21:35:13.197645Z",
-  "count": 11378,
+  "generatedAt": "2026-12-10T00:22:17.559428Z",
+  "count": 11381,
   "stockCount": 5572,
-  "etfCount": 5806,
-  "skippedCount": 1934,
+  "etfCount": 5809,
+  "skippedCount": 1933,
   "sourceFiles": [
     "nasdaqlisted.txt",
     "otherlisted.txt"
@@ -13081,24 +13081,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "ASPC",
-      "name": "A SPAC III Acquisition Corp. - Class A Ordinary Shares",
-      "type": "us_stock",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "A SPAC III Acquisition Corp. - Class A Ordinary Shares"
-      ],
-      "exchange": "NASDAQ",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "ASPC",
-      "stooqSymbol": "aspc.us",
-      "isETF": false,
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "ASPE",
       "name": "Aspen Neuroscience, Inc. - Common Stock",
       "type": "us_stock",
@@ -20983,6 +20965,24 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "BHAI",
+      "name": "BHAV Acquisition Corp II - Class A Ordinary Shares",
+      "type": "us_stock",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "BHAV Acquisition Corp II - Class A Ordinary Shares"
+      ],
+      "exchange": "NASDAQ",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "BHAI",
+      "stooqSymbol": "bhai.us",
+      "isETF": false,
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "BHAV",
       "name": "BHAV Acquisition Corp - Class A Ordinary Shares",
       "type": "us_stock",
@@ -23054,14 +23054,14 @@
     },
     {
       "symbol": "BLNK",
-      "name": "Blink Charging Co. - Common Stock",
+      "name": "Blink Energy Co. - Common Stock",
       "type": "us_stock",
       "market": "US",
       "currency": "USD",
       "unitLabel": "股",
       "priceSource": "us_static",
       "aliases": [
-        "Blink Charging Co."
+        "Blink Energy Co."
       ],
       "exchange": "NASDAQ",
       "source": "nasdaqtrader-symbol-directory",
@@ -29569,6 +29569,24 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "CAGQ",
+      "name": "Calamos Nasdaq Autocallable Growth ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Calamos Nasdaq Autocallable Growth ETF"
+      ],
+      "exchange": "NASDAQ",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "CAGQ",
+      "stooqSymbol": "cagq.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "CAH",
       "name": "Cardinal Health, Inc. Common Stock",
       "type": "us_stock",
@@ -31798,6 +31816,24 @@
       "sourceSymbol": "CCLD",
       "stooqSymbol": "ccld.us",
       "isETF": false,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "CCLO",
+      "name": "Carbon Collective Long Horizon Core Equity ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Carbon Collective Long Horizon Core Equity ETF"
+      ],
+      "exchange": "NASDAQ",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "CCLO",
+      "stooqSymbol": "cclo.us",
+      "isETF": true,
       "dataQuality": "generated"
     },
     {
@@ -75775,6 +75811,24 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "GICP",
+      "name": "Guggenheim Core Plus Bond ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Guggenheim Core Plus Bond ETF"
+      ],
+      "exchange": "NYSEARCA",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "GICP",
+      "stooqSymbol": "gicp.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "GIEQ",
       "name": "Goldman Sachs Data Enhanced International Equity ETF",
       "type": "us_etf",
@@ -98347,24 +98401,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "JATT",
-      "name": "JATT II Acquisition Corp - Ordinary Shares",
-      "type": "us_stock",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "JATT II Acquisition Corp - Ordinary Shares"
-      ],
-      "exchange": "NASDAQ",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "JATT",
-      "stooqSymbol": "jatt.us",
-      "isETF": false,
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "JAVA",
       "name": "JPMorgan Active Value ETF",
       "type": "us_etf",
@@ -105561,24 +105597,6 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "L",
       "stooqSymbol": "l.us",
-      "isETF": false,
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "LAB",
-      "name": "Standard BioTools Inc. - Common Stock",
-      "type": "us_stock",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Standard BioTools Inc."
-      ],
-      "exchange": "NASDAQ",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "LAB",
-      "stooqSymbol": "lab.us",
       "isETF": false,
       "dataQuality": "generated"
     },
@@ -178141,6 +178159,24 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "TLWR",
+      "name": "Talawar Tx Inc. - Common stock",
+      "type": "us_stock",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Talawar Tx Inc. - Common stock"
+      ],
+      "exchange": "NASDAQ",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "TLWR",
+      "stooqSymbol": "tlwr.us",
+      "isETF": false,
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "TLYS",
       "name": "Tilly's, Inc. Common Stock",
       "type": "us_stock",
@@ -180496,6 +180532,24 @@
       "sourceSymbol": "TRLL",
       "stooqSymbol": "trll.us",
       "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "TRLN",
+      "name": "Treeline Biosciences, Inc. - Common Stock",
+      "type": "us_stock",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Treeline Biosciences, Inc."
+      ],
+      "exchange": "NASDAQ",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "TRLN",
+      "stooqSymbol": "trln.us",
+      "isETF": false,
       "dataQuality": "generated"
     },
     {
