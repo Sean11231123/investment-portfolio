@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-09T23:39:01.993Z",
+  "generatedAt": "2026-12-11T01:56:03.921Z",
   "source": "BLS+DGBAS",
   "sourceName": "BLS and data.gov.tw / DGBAS static macro sources",
   "sourceUrl": "https://api.bls.gov/publicAPI/v2/timeseries/data/; https://apiservice.mol.gov.tw/OdService/download/A17030000J-000016-xC8",
@@ -13,23 +13,17 @@
       "name": "US CPI",
       "source": "BLS",
       "sourceSeriesId": "CUSR0000SA0",
-      "period": "2026-10",
-      "level": 337.476,
-      "mom": 0.003503,
-      "yoy": null,
+      "period": "2026-11",
+      "level": 337.196,
+      "mom": -0.00083,
+      "yoy": 0.037325,
       "unit": "index",
       "changeUnit": "decimal_return",
       "frequency": "monthly",
       "calculation": "index_change",
       "note": "Seasonally adjusted CPI-U all items index.",
-      "status": "partial",
+      "status": "ok",
       "history": [
-        {
-          "period": "2024-10",
-          "level": 315.631,
-          "mom": 0.002856,
-          "yoy": 0.025788
-        },
         {
           "period": "2024-11",
           "level": 316.528,
@@ -167,6 +161,12 @@
           "level": 337.476,
           "mom": 0.003503,
           "yoy": null
+        },
+        {
+          "period": "2026-11",
+          "level": 337.196,
+          "mom": -0.00083,
+          "yoy": 0.037325
         }
       ]
     },
@@ -176,23 +176,17 @@
       "name": "US Core CPI",
       "source": "BLS",
       "sourceSeriesId": "CUSR0000SA0L1E",
-      "period": "2026-10",
-      "level": 339.9,
-      "mom": 0.002963,
-      "yoy": null,
+      "period": "2026-11",
+      "level": 340.732,
+      "mom": 0.002448,
+      "yoy": 0.029268,
       "unit": "index",
       "changeUnit": "decimal_return",
       "frequency": "monthly",
       "calculation": "index_change",
       "note": "Seasonally adjusted CPI-U all items less food and energy index.",
-      "status": "partial",
+      "status": "ok",
       "history": [
-        {
-          "period": "2024-10",
-          "level": 321.731,
-          "mom": 0.003115,
-          "yoy": 0.032987
-        },
         {
           "period": "2024-11",
           "level": 322.657,
@@ -330,6 +324,12 @@
           "level": 339.9,
           "mom": 0.002963,
           "yoy": null
+        },
+        {
+          "period": "2026-11",
+          "level": 340.732,
+          "mom": 0.002448,
+          "yoy": 0.029268
         }
       ]
     },
