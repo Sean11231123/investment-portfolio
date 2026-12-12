@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-11T01:56:00.928Z",
+  "generatedAt": "2026-12-12T01:47:28.815Z",
   "source": "SITCA",
   "sourceUrl": "https://www.sitca.org.tw/MemberK0000/F/03/nav.csv",
   "market": "TW",
   "segment": "domestic_fund",
-  "count": 2101,
+  "count": 2102,
   "assets": [
     {
       "symbol": "TW_FUND_00512527_TWD_AH22_00957B",
@@ -30989,29 +30989,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "TW_FUND_20089404_TWD_AA2_T3227Y",
-      "name": "野村泰國基金",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DFO04",
-      "fundCode": "DFO04",
-      "fundTaxId": "20089404",
-      "issuer": "野村投信",
-      "fundTypeCode": "AA2",
-      "beneficiaryCertificateCode": "T3227Y",
-      "aliases": [
-        "野村投信",
-        "20089404"
-      ],
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "TW_FUND_21758780A_TWD_AG_T3214A",
       "name": "野村全球不動產證券化基金累積型新臺幣計價",
       "type": "taiwan_fund",
@@ -32894,6 +32871,52 @@
       "aliases": [
         "聯邦投信",
         "00684464"
+      ],
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "TW_FUND_00740260A_TWD_AK11_T3354A",
+      "name": "聯邦台灣精彩50ETF連結基金-A(累積)",
+      "type": "taiwan_fund",
+      "market": "TW",
+      "currency": "TWD",
+      "unitLabel": "單位",
+      "priceSource": "fund_nav_tw",
+      "exchange": "SITCA",
+      "marketSegment": "fund",
+      "source": "sitca-nav",
+      "sourceSymbol": "DDO36",
+      "fundCode": "DDO36",
+      "fundTaxId": "00740260A",
+      "issuer": "聯邦投信",
+      "fundTypeCode": "AK11",
+      "beneficiaryCertificateCode": "T3354A",
+      "aliases": [
+        "聯邦投信",
+        "00740260A"
+      ],
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "TW_FUND_00740260B_TWD_AK11_T3354B",
+      "name": "聯邦台灣精彩50ETF連結基金-B(配息)",
+      "type": "taiwan_fund",
+      "market": "TW",
+      "currency": "TWD",
+      "unitLabel": "單位",
+      "priceSource": "fund_nav_tw",
+      "exchange": "SITCA",
+      "marketSegment": "fund",
+      "source": "sitca-nav",
+      "sourceSymbol": "DDO37",
+      "fundCode": "DDO37",
+      "fundTaxId": "00740260B",
+      "issuer": "聯邦投信",
+      "fundTypeCode": "AK11",
+      "beneficiaryCertificateCode": "T3354B",
+      "aliases": [
+        "聯邦投信",
+        "00740260B"
       ],
       "dataQuality": "generated"
     },
