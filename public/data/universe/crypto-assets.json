@@ -2,10 +2,10 @@
   "version": 1,
   "market": "CRYPTO",
   "source": "binance-exchangeinfo-coingecko-list",
-  "generatedAt": "2026-12-11T03:32:12.787184Z",
-  "count": 527,
-  "binanceCount": 527,
-  "coingeckoMatchedCount": 352,
+  "generatedAt": "2026-12-12T03:23:42.134169Z",
+  "count": 529,
+  "binanceCount": 529,
+  "coingeckoMatchedCount": 357,
   "ambiguousCount": 166,
   "skippedCount": 3239,
   "assets": [
@@ -2167,19 +2167,20 @@
     },
     {
       "symbol": "COSTB",
-      "name": "COSTB",
+      "name": "Costco (bStocks Tokenized Stock)",
       "type": "crypto",
       "market": "CRYPTO",
       "currency": "USDT",
       "unitLabel": "顆",
-      "priceSource": "manual",
+      "priceSource": "coingecko",
       "aliases": [
-        "COSTB"
+        "Costco (bStocks Tokenized Stock)"
       ],
       "exchange": "BINANCE",
       "source": "binance-exchangeinfo",
       "sourceSymbol": "COSTBUSDT",
       "binanceSymbol": "COSTBUSDT",
+      "coingeckoId": "costco-bstocks-tokenized-stock",
       "dataQuality": "generated"
     },
     {
@@ -2409,6 +2410,24 @@
       "source": "binance-exchangeinfo",
       "sourceSymbol": "CYBERUSDT",
       "binanceSymbol": "CYBERUSDT",
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "CYPHB",
+      "name": "Cypherpunk Technologies (bStocks Tokenized Stock)",
+      "type": "crypto",
+      "market": "CRYPTO",
+      "currency": "USDT",
+      "unitLabel": "顆",
+      "priceSource": "coingecko",
+      "aliases": [
+        "Cypherpunk Technologies (bStocks Tokenized Stock)"
+      ],
+      "exchange": "BINANCE",
+      "source": "binance-exchangeinfo",
+      "sourceSymbol": "CYPHBUSDT",
+      "binanceSymbol": "CYPHBUSDT",
+      "coingeckoId": "cypherpunk-technologies-bstocks-tokenized-stock",
       "dataQuality": "generated"
     },
     {
@@ -6353,6 +6372,24 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "PREDICT",
+      "name": "Predict.fun",
+      "type": "crypto",
+      "market": "CRYPTO",
+      "currency": "USDT",
+      "unitLabel": "顆",
+      "priceSource": "coingecko",
+      "aliases": [
+        "Predict.fun"
+      ],
+      "exchange": "BINANCE",
+      "source": "binance-exchangeinfo",
+      "sourceSymbol": "PREDICTUSDT",
+      "binanceSymbol": "PREDICTUSDT",
+      "coingeckoId": "predict-fun",
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "PROM",
       "name": "Prom",
       "type": "crypto",
@@ -8883,19 +8920,20 @@
     },
     {
       "symbol": "XIAOMIB",
-      "name": "XIAOMIB",
+      "name": "Xiaomi (bStocks Tokenized Stock)",
       "type": "crypto",
       "market": "CRYPTO",
       "currency": "USDT",
       "unitLabel": "顆",
-      "priceSource": "manual",
+      "priceSource": "coingecko",
       "aliases": [
-        "XIAOMIB"
+        "Xiaomi (bStocks Tokenized Stock)"
       ],
       "exchange": "BINANCE",
       "source": "binance-exchangeinfo",
       "sourceSymbol": "XIAOMIBUSDT",
       "binanceSymbol": "XIAOMIBUSDT",
+      "coingeckoId": "xiaomi-bstocks-tokenized-stock",
       "dataQuality": "generated"
     },
     {
@@ -9180,19 +9218,20 @@
     },
     {
       "symbol": "ZHONGJIB",
-      "name": "ZHONGJIB",
+      "name": "Zhongji Innolight (bStocks Tokenized Stock)",
       "type": "crypto",
       "market": "CRYPTO",
       "currency": "USDT",
       "unitLabel": "顆",
-      "priceSource": "manual",
+      "priceSource": "coingecko",
       "aliases": [
-        "ZHONGJIB"
+        "Zhongji Innolight (bStocks Tokenized Stock)"
       ],
       "exchange": "BINANCE",
       "source": "binance-exchangeinfo",
       "sourceSymbol": "ZHONGJIBUSDT",
       "binanceSymbol": "ZHONGJIBUSDT",
+      "coingeckoId": "zhongji-innolight-bstocks-tokenized-stock",
       "dataQuality": "generated"
     },
     {
