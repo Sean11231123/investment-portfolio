@@ -2,10 +2,10 @@
   "version": 1,
   "market": "US",
   "source": "nasdaqtrader-symbol-directory",
-  "generatedAt": "2026-12-11T02:54:22.923409Z",
-  "count": 11397,
+  "generatedAt": "2026-12-12T02:53:32.053439Z",
+  "count": 11399,
   "stockCount": 5568,
-  "etfCount": 5829,
+  "etfCount": 5831,
   "skippedCount": 1931,
   "sourceFiles": [
     "nasdaqlisted.txt",
@@ -48379,6 +48379,24 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "DIRT",
+      "name": "Northern Trust Rare Earth & Critical Metals ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Northern Trust Rare Earth & Critical Metals ETF"
+      ],
+      "exchange": "NASDAQ",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "DIRT",
+      "stooqSymbol": "dirt.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "DIS",
       "name": "Walt Disney Company (The) Common Stock",
       "type": "us_stock",
@@ -81406,6 +81424,24 @@
       "sourceSymbol": "GWRS",
       "stooqSymbol": "gwrs.us",
       "isETF": false,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "GWTT",
+      "name": "Northern Trust US Gigawatt ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Northern Trust US Gigawatt ETF"
+      ],
+      "exchange": "NASDAQ",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "GWTT",
+      "stooqSymbol": "gwtt.us",
+      "isETF": true,
       "dataQuality": "generated"
     },
     {
