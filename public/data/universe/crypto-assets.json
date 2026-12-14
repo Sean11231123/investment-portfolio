@@ -2,11 +2,11 @@
   "version": 1,
   "market": "CRYPTO",
   "source": "binance-exchangeinfo-coingecko-list",
-  "generatedAt": "2026-12-12T03:23:42.134169Z",
+  "generatedAt": "2026-12-14T01:55:48.649362Z",
   "count": 529,
   "binanceCount": 529,
-  "coingeckoMatchedCount": 357,
-  "ambiguousCount": 166,
+  "coingeckoMatchedCount": 358,
+  "ambiguousCount": 165,
   "skippedCount": 3239,
   "assets": [
     {
@@ -4432,19 +4432,20 @@
     },
     {
       "symbol": "KAIA",
-      "name": "KAIA",
+      "name": "Kaia",
       "type": "crypto",
       "market": "CRYPTO",
       "currency": "USDT",
       "unitLabel": "顆",
-      "priceSource": "manual",
+      "priceSource": "coingecko",
       "aliases": [
-        "KAIA"
+        "Kaia"
       ],
       "exchange": "BINANCE",
       "source": "binance-exchangeinfo",
       "sourceSymbol": "KAIAUSDT",
       "binanceSymbol": "KAIAUSDT",
+      "coingeckoId": "kaia",
       "dataQuality": "generated"
     },
     {
