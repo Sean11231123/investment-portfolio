@@ -2,11 +2,11 @@
   "version": 1,
   "market": "US",
   "source": "nasdaqtrader-symbol-directory",
-  "generatedAt": "2026-12-12T02:53:32.053439Z",
-  "count": 11399,
-  "stockCount": 5568,
-  "etfCount": 5831,
-  "skippedCount": 1931,
+  "generatedAt": "2026-12-15T07:05:38.045429Z",
+  "count": 11384,
+  "stockCount": 5566,
+  "etfCount": 5818,
+  "skippedCount": 1926,
   "sourceFiles": [
     "nasdaqlisted.txt",
     "otherlisted.txt"
@@ -675,6 +675,24 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "AARD",
       "stooqSymbol": "aard.us",
+      "isETF": false,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "AASE",
+      "name": "Agassi Sports Entertainment Corp. - Common stock",
+      "type": "us_stock",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Agassi Sports Entertainment Corp. - Common stock"
+      ],
+      "exchange": "NASDAQ",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "AASE",
+      "stooqSymbol": "aase.us",
       "isETF": false,
       "dataQuality": "generated"
     },
@@ -11677,24 +11695,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "ARKB",
-      "name": "ARK 21Shares Bitcoin ETF",
-      "type": "us_etf",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "ARK 21Shares Bitcoin ETF"
-      ],
-      "exchange": "BATS",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "ARKB",
-      "stooqSymbol": "arkb.us",
-      "isETF": true,
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "ARKD",
       "name": "ARK DIET Q1 Buffer ETF",
       "type": "us_etf",
@@ -15457,6 +15457,24 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "AVRX",
+      "name": "Avere Therapeutics, Inc. - Common Stock",
+      "type": "us_stock",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Avere Therapeutics, Inc."
+      ],
+      "exchange": "NASDAQ",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "AVRX",
+      "stooqSymbol": "avrx.us",
+      "isETF": false,
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "AVRY",
       "name": "Avory Foundational ETF",
       "type": "us_etf",
@@ -18445,24 +18463,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "BBYY",
-      "name": "GraniteShares YieldBOOST BABA ETF",
-      "type": "us_etf",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "GraniteShares YieldBOOST BABA ETF"
-      ],
-      "exchange": "NASDAQ",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "BBYY",
-      "stooqSymbol": "bbyy.us",
-      "isETF": true,
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "BC",
       "name": "Brunswick Corporation Common Stock",
       "type": "us_stock",
@@ -21393,6 +21393,24 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "BIDG",
       "stooqSymbol": "bidg.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "BIEQ",
+      "name": "BNY Mellon Active International Equity ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "BNY Mellon Active International Equity ETF"
+      ],
+      "exchange": "BATS",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "BIEQ",
+      "stooqSymbol": "bieq.us",
       "isETF": true,
       "dataQuality": "generated"
     },
@@ -26707,6 +26725,24 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "BSML",
+      "name": "BNY Mellon Small Cap ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "BNY Mellon Small Cap ETF"
+      ],
+      "exchange": "NASDAQ",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "BSML",
+      "stooqSymbol": "bsml.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "BSMQ",
       "name": "Invesco BulletShares 2026 Municipal Bond ETF",
       "type": "us_etf",
@@ -28373,7 +28409,7 @@
       "aliases": [
         "Strive Enhanced Income Short Maturity ETF"
       ],
-      "exchange": "NYSE",
+      "exchange": "NYSEARCA",
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "BUXX",
       "stooqSymbol": "buxx.us",
@@ -43753,24 +43789,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "CWY",
-      "name": "GraniteShares YieldBOOST CRWV ETF",
-      "type": "us_etf",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "GraniteShares YieldBOOST CRWV ETF"
-      ],
-      "exchange": "NASDAQ",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "CWY",
-      "stooqSymbol": "cwy.us",
-      "isETF": true,
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "CX",
       "name": "Cemex, S.A.B. de C.V. Sponsored ADR",
       "type": "us_stock",
@@ -50603,29 +50621,11 @@
       "aliases": [
         "Strive U.S. Energy ETF"
       ],
-      "exchange": "NYSE",
+      "exchange": "NYSEARCA",
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "DRLL",
       "stooqSymbol": "drll.us",
       "isETF": true,
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "DRMA",
-      "name": "Dermata Therapeutics, Inc. - Common Stock",
-      "type": "us_stock",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Dermata Therapeutics, Inc."
-      ],
-      "exchange": "NASDAQ",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "DRMA",
-      "stooqSymbol": "drma.us",
-      "isETF": false,
       "dataQuality": "generated"
     },
     {
@@ -62779,6 +62779,24 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "FBLL",
+      "name": "Football Manager SPAC Inc. - Class A ordinary shares",
+      "type": "us_stock",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Football Manager SPAC Inc. - Class A ordinary shares"
+      ],
+      "exchange": "NASDAQ",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "FBLL",
+      "stooqSymbol": "fbll.us",
+      "isETF": false,
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "FBNC",
       "name": "First Bancorp - Common Stock",
       "type": "us_stock",
@@ -62974,24 +62992,6 @@
       "sourceSymbol": "FBYD",
       "stooqSymbol": "fbyd.us",
       "isETF": false,
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "FBYY",
-      "name": "GraniteShares YieldBOOST META ETF",
-      "type": "us_etf",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "GraniteShares YieldBOOST META ETF"
-      ],
-      "exchange": "NASDAQ",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "FBYY",
-      "stooqSymbol": "fbyy.us",
-      "isETF": true,
       "dataQuality": "generated"
     },
     {
@@ -66361,24 +66361,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "FINY",
-      "name": "GraniteShares YieldBOOST Financials ETF",
-      "type": "us_etf",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "GraniteShares YieldBOOST Financials ETF"
-      ],
-      "exchange": "NASDAQ",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "FINY",
-      "stooqSymbol": "finy.us",
-      "isETF": true,
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "FIP",
       "name": "FTAI Infrastructure Inc. - Common Stock",
       "type": "us_stock",
@@ -66717,24 +66699,6 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "FIXX",
       "stooqSymbol": "fixx.us",
-      "isETF": true,
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "FIYY",
-      "name": "GraniteShares YieldBOOST 20Y Treasuries ETF",
-      "type": "us_etf",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "GraniteShares YieldBOOST 20Y Treasuries ETF"
-      ],
-      "exchange": "NASDAQ",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "FIYY",
-      "stooqSymbol": "fiyy.us",
       "isETF": true,
       "dataQuality": "generated"
     },
@@ -68679,6 +68643,24 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "FMNB",
       "stooqSymbol": "fmnb.us",
+      "isETF": false,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "FMND",
+      "name": "Formind Group Inc. - Class A Ordinary Shares",
+      "type": "us_stock",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Formind Group Inc. - Class A Ordinary Shares"
+      ],
+      "exchange": "NASDAQ",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "FMND",
+      "stooqSymbol": "fmnd.us",
       "isETF": false,
       "dataQuality": "generated"
     },
@@ -72059,7 +72041,7 @@
       "aliases": [
         "Strive Natural Resources and Security ETF"
       ],
-      "exchange": "NYSE",
+      "exchange": "NYSEARCA",
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "FTWO",
       "stooqSymbol": "ftwo.us",
@@ -72225,24 +72207,6 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "FUL",
       "stooqSymbol": "ful.us",
-      "isETF": false,
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "FULC",
-      "name": "Fulcrum Therapeutics, Inc. - Common Stock",
-      "type": "us_stock",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Fulcrum Therapeutics, Inc."
-      ],
-      "exchange": "NASDAQ",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "FULC",
-      "stooqSymbol": "fulc.us",
       "isETF": false,
       "dataQuality": "generated"
     },
@@ -73647,6 +73611,24 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "GASZ",
       "stooqSymbol": "gasz.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "GATR",
+      "name": "Gator Capital Long/Short ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Gator Capital Long/Short ETF"
+      ],
+      "exchange": "NYSEARCA",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "GATR",
+      "stooqSymbol": "gatr.us",
       "isETF": true,
       "dataQuality": "generated"
     },
@@ -84811,24 +84793,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "HMYY",
-      "name": "GraniteShares YieldBoost HIMS ETF",
-      "type": "us_etf",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "GraniteShares YieldBoost HIMS ETF"
-      ],
-      "exchange": "NASDAQ",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "HMYY",
-      "stooqSymbol": "hmyy.us",
-      "isETF": true,
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "HNDL",
       "name": "Strategy Shares Nasdaq 7HANDL Index ETF",
       "type": "us_etf",
@@ -85599,24 +85563,6 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "HQDG",
       "stooqSymbol": "hqdg.us",
-      "isETF": true,
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "HQGO",
-      "name": "Hartford US Quality Growth ETF",
-      "type": "us_etf",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Hartford US Quality Growth ETF"
-      ],
-      "exchange": "NASDAQ",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "HQGO",
-      "stooqSymbol": "hqgo.us",
       "isETF": true,
       "dataQuality": "generated"
     },
@@ -98257,24 +98203,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "JACS",
-      "name": "Jackson Acquisition Company II Class A Ordinary Shares",
-      "type": "us_stock",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Jackson Acquisition Company II Class A Ordinary Shares"
-      ],
-      "exchange": "NYSE",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "JACS",
-      "stooqSymbol": "jacs.us",
-      "isETF": false,
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "JADB",
       "name": "Aptus January Deep Buffer ETF",
       "type": "us_etf",
@@ -98668,6 +98596,24 @@
       "sourceSymbol": "JAZZ",
       "stooqSymbol": "jazz.us",
       "isETF": false,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "JBAI",
+      "name": "Bitwise Janus Henderson AI Infrastructure Credit ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Bitwise Janus Henderson AI Infrastructure Credit ETF"
+      ],
+      "exchange": "NYSEARCA",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "JBAI",
+      "stooqSymbol": "jbai.us",
+      "isETF": true,
       "dataQuality": "generated"
     },
     {
@@ -113647,24 +113593,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "MCHU",
-      "name": "Tradr 2X Long MCHP Daily ETF",
-      "type": "us_etf",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Tradr 2X Long MCHP Daily ETF"
-      ],
-      "exchange": "BATS",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "MCHU",
-      "stooqSymbol": "mchu.us",
-      "isETF": true,
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "MCHX",
       "name": "Marchex, Inc. - Class B Common Stock",
       "type": "us_stock",
@@ -118993,24 +118921,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "MRAX",
-      "name": "Tradr 2X Long MRAM Daily ETF",
-      "type": "us_etf",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Tradr 2X Long MRAM Daily ETF"
-      ],
-      "exchange": "BATS",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "MRAX",
-      "stooqSymbol": "mrax.us",
-      "isETF": true,
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "MRBK",
       "name": "Meridian Corporation - Common Stock",
       "type": "us_stock",
@@ -120988,24 +120898,6 @@
       "sourceSymbol": "MTX",
       "stooqSymbol": "mtx.us",
       "isETF": false,
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "MTYY",
-      "name": "GraniteShares YieldBOOST MSTR ETF",
-      "type": "us_etf",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "GraniteShares YieldBOOST MSTR ETF"
-      ],
-      "exchange": "NASDAQ",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "MTYY",
-      "stooqSymbol": "mtyy.us",
-      "isETF": true,
       "dataQuality": "generated"
     },
     {
@@ -130333,24 +130225,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "NXTC",
-      "name": "NextCure, Inc. - Common Stock",
-      "type": "us_stock",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "NextCure, Inc."
-      ],
-      "exchange": "NASDAQ",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "NXTC",
-      "stooqSymbol": "nxtc.us",
-      "isETF": false,
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "NXTE",
       "name": "AXS Green Alpha ETF",
       "type": "us_etf",
@@ -132094,24 +131968,6 @@
       "sourceSymbol": "OGIG",
       "stooqSymbol": "ogig.us",
       "isETF": true,
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "OGN",
-      "name": "Organon & Co. Common Stock",
-      "type": "us_stock",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Organon & Co. Common Stock"
-      ],
-      "exchange": "NYSE",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "OGN",
-      "stooqSymbol": "ogn.us",
-      "isETF": false,
       "dataQuality": "generated"
     },
     {
@@ -157279,24 +157135,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "RYET",
-      "name": "Ruanyun Edai Technology Inc. - Class A Ordinary Shares",
-      "type": "us_stock",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Ruanyun Edai Technology Inc. - Class A Ordinary Shares"
-      ],
-      "exchange": "NASDAQ",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "RYET",
-      "stooqSymbol": "ryet.us",
-      "isETF": false,
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "RYLD",
       "name": "Global X Russell 2000 Covered Call ETF",
       "type": "us_etf",
@@ -162509,7 +162347,7 @@
       "aliases": [
         "Strive U.S. Semiconductor ETF"
       ],
-      "exchange": "NYSE",
+      "exchange": "NYSEARCA",
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "SHOC",
       "stooqSymbol": "shoc.us",
@@ -164763,6 +164601,24 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "SLSR",
       "stooqSymbol": "slsr.us",
+      "isETF": false,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "SLTE",
+      "name": "Slate Medicines, Inc. - Common Stock",
+      "type": "us_stock",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Slate Medicines, Inc."
+      ],
+      "exchange": "NASDAQ",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "SLTE",
+      "stooqSymbol": "slte.us",
       "isETF": false,
       "dataQuality": "generated"
     },
@@ -171031,24 +170887,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "STEM",
-      "name": "Stem, Inc. Class A Common Stock",
-      "type": "us_stock",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Stem, Inc. Class A Common Stock"
-      ],
-      "exchange": "NYSE",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "STEM",
-      "stooqSymbol": "stem.us",
-      "isETF": false,
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "STEN",
       "name": "iShares Large Cap 10% Target Buffer Sep ETF",
       "type": "us_etf",
@@ -171869,7 +171707,7 @@
       "aliases": [
         "Strive 1000 Dividend Growth ETF"
       ],
-      "exchange": "NYSE",
+      "exchange": "NYSEARCA",
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "STXD",
       "stooqSymbol": "stxd.us",
@@ -171887,7 +171725,7 @@
       "aliases": [
         "Strive Emerging Markets Ex-China ETF"
       ],
-      "exchange": "NYSE",
+      "exchange": "NYSEARCA",
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "STXE",
       "stooqSymbol": "stxe.us",
@@ -171905,7 +171743,7 @@
       "aliases": [
         "Strive 500 ETF"
       ],
-      "exchange": "NYSE",
+      "exchange": "NYSEARCA",
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "STXF",
       "stooqSymbol": "stxf.us",
@@ -171923,7 +171761,7 @@
       "aliases": [
         "Strive 1000 Growth ETF"
       ],
-      "exchange": "NYSE",
+      "exchange": "NYSEARCA",
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "STXG",
       "stooqSymbol": "stxg.us",
@@ -171941,7 +171779,7 @@
       "aliases": [
         "Strive Small-Cap ETF"
       ],
-      "exchange": "NYSE",
+      "exchange": "NYSEARCA",
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "STXK",
       "stooqSymbol": "stxk.us",
@@ -171995,7 +171833,7 @@
       "aliases": [
         "Strive Total Return Bond ETF"
       ],
-      "exchange": "NYSE",
+      "exchange": "NYSEARCA",
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "STXT",
       "stooqSymbol": "stxt.us",
@@ -172031,7 +171869,7 @@
       "aliases": [
         "Strive 1000 Value ETF"
       ],
-      "exchange": "NYSE",
+      "exchange": "NYSEARCA",
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "STXV",
       "stooqSymbol": "stxv.us",
@@ -173498,14 +173336,14 @@
     },
     {
       "symbol": "TACK",
-      "name": "Fairlead Tactical Sector ETF",
+      "name": "Amplify Fairlead Tactical Sector ETF",
       "type": "us_etf",
       "market": "US",
       "currency": "USD",
       "unitLabel": "股",
       "priceSource": "us_static",
       "aliases": [
-        "Fairlead Tactical Sector ETF"
+        "Amplify Fairlead Tactical Sector ETF"
       ],
       "exchange": "NYSEARCA",
       "source": "nasdaqtrader-symbol-directory",
@@ -174339,6 +174177,24 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "TBIL",
       "stooqSymbol": "tbil.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "TBIT",
+      "name": "21shares Bitcoin ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "21shares Bitcoin ETF"
+      ],
+      "exchange": "BATS",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "TBIT",
+      "stooqSymbol": "tbit.us",
       "isETF": true,
       "dataQuality": "generated"
     },
@@ -175582,24 +175438,6 @@
       "sourceSymbol": "TECX",
       "stooqSymbol": "tecx.us",
       "isETF": false,
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "TECY",
-      "name": "GraniteShares YieldBOOST Technology ETF",
-      "type": "us_etf",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "GraniteShares YieldBOOST Technology ETF"
-      ],
-      "exchange": "NASDAQ",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "TECY",
-      "stooqSymbol": "tecy.us",
-      "isETF": true,
       "dataQuality": "generated"
     },
     {
@@ -179091,24 +178929,6 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "TMVE",
       "stooqSymbol": "tmve.us",
-      "isETF": true,
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "TMYY",
-      "name": "GraniteShares YieldBOOST TSM ETF",
-      "type": "us_etf",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "GraniteShares YieldBOOST TSM ETF"
-      ],
-      "exchange": "NASDAQ",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "TMYY",
-      "stooqSymbol": "tmyy.us",
       "isETF": true,
       "dataQuality": "generated"
     },
@@ -185665,24 +185485,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "UMCU",
-      "name": "Tradr 2X Long UMC Daily ETF",
-      "type": "us_etf",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Tradr 2X Long UMC Daily ETF"
-      ],
-      "exchange": "BATS",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "UMCU",
-      "stooqSymbol": "umcu.us",
-      "isETF": true,
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "UMCX",
       "name": "Corgi UMC 2x Daily ETF",
       "type": "us_etf",
@@ -191296,24 +191098,6 @@
       "sourceSymbol": "VMAR",
       "stooqSymbol": "vmar.us",
       "isETF": false,
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "VMAX",
-      "name": "Hartford US Value ETF",
-      "type": "us_etf",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Hartford US Value ETF"
-      ],
-      "exchange": "BATS",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "VMAX",
-      "stooqSymbol": "vmax.us",
-      "isETF": true,
       "dataQuality": "generated"
     },
     {
@@ -198841,24 +198625,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "XEY",
-      "name": "GraniteShares YieldBOOST Ether ETF",
-      "type": "us_etf",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "GraniteShares YieldBOOST Ether ETF"
-      ],
-      "exchange": "NASDAQ",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "XEY",
-      "stooqSymbol": "xey.us",
-      "isETF": true,
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "XFEB",
       "name": "FT Vest U.S. Equity Enhance & Moderate Buffer ETF - February",
       "type": "us_etf",
@@ -202585,24 +202351,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "YBST",
-      "name": "GraniteShares YieldBoost Single Stock Universe ETF",
-      "type": "us_etf",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "GraniteShares YieldBoost Single Stock Universe ETF"
-      ],
-      "exchange": "NASDAQ",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "YBST",
-      "stooqSymbol": "ybst.us",
-      "isETF": true,
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "YBTC",
       "name": "Roundhill Bitcoin Covered Call Strategy ETF",
       "type": "us_etf",
@@ -202617,24 +202365,6 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "YBTC",
       "stooqSymbol": "ybtc.us",
-      "isETF": true,
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "YBTY",
-      "name": "GraniteShares YieldBoost TopYielders ETF",
-      "type": "us_etf",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "GraniteShares YieldBoost TopYielders ETF"
-      ],
-      "exchange": "NASDAQ",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "YBTY",
-      "stooqSymbol": "ybty.us",
       "isETF": true,
       "dataQuality": "generated"
     },
