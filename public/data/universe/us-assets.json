@@ -2,10 +2,10 @@
   "version": 1,
   "market": "US",
   "source": "nasdaqtrader-symbol-directory",
-  "generatedAt": "2026-12-15T07:05:38.045429Z",
-  "count": 11384,
+  "generatedAt": "2026-12-16T04:32:58.654289Z",
+  "count": 11399,
   "stockCount": 5566,
-  "etfCount": 5818,
+  "etfCount": 5833,
   "skippedCount": 1926,
   "sourceFiles": [
     "nasdaqlisted.txt",
@@ -48127,6 +48127,24 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "DI",
+      "name": "Corgi Bloomberg 500 Dividend ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Corgi Bloomberg 500 Dividend ETF"
+      ],
+      "exchange": "BATS",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "DI",
+      "stooqSymbol": "di.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "DIA",
       "name": "State Street SPDR Dow Jones Industrial Average ETF Trust",
       "type": "us_etf",
@@ -58459,6 +58477,24 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "EQW",
+      "name": "Corgi Bloomberg 500 Equal Weight ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Corgi Bloomberg 500 Equal Weight ETF"
+      ],
+      "exchange": "BATS",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "EQW",
+      "stooqSymbol": "eqw.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "EQWL",
       "name": "Invesco S&P 100 Equal Weight ETF",
       "type": "us_etf",
@@ -66541,6 +66577,24 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "FIV",
+      "name": "Corgi Bloomberg 500 ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Corgi Bloomberg 500 ETF"
+      ],
+      "exchange": "BATS",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "FIV",
+      "stooqSymbol": "fiv.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "FIVA",
       "name": "Fidelity International Value Factor ETF",
       "type": "us_etf",
@@ -66577,6 +66631,24 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "FIVG",
+      "name": "Corgi Bloomberg 500 Growth ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Corgi Bloomberg 500 Growth ETF"
+      ],
+      "exchange": "BATS",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "FIVG",
+      "stooqSymbol": "fivg.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "FIVN",
       "name": "Five9, Inc. - Common Stock",
       "type": "us_stock",
@@ -66592,6 +66664,24 @@
       "sourceSymbol": "FIVN",
       "stooqSymbol": "fivn.us",
       "isETF": false,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "FIVV",
+      "name": "Corgi Bloomberg 500 Value ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Corgi Bloomberg 500 Value ETF"
+      ],
+      "exchange": "BATS",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "FIVV",
+      "stooqSymbol": "fivv.us",
+      "isETF": true,
       "dataQuality": "generated"
     },
     {
@@ -88411,24 +88501,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "IBDR",
-      "name": "iShares iBonds Dec 2026 Term Corporate ETF",
-      "type": "us_etf",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "iShares iBonds Dec 2026 Term Corporate ETF"
-      ],
-      "exchange": "NYSEARCA",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "IBDR",
-      "stooqSymbol": "ibdr.us",
-      "isETF": true,
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "IBDS",
       "name": "iShares iBonds Dec 2027 Term Corporate ETF",
       "type": "us_etf",
@@ -88731,24 +88803,6 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "IBGM",
       "stooqSymbol": "ibgm.us",
-      "isETF": true,
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "IBHF",
-      "name": "iShares iBonds 2026 Term High Yield and Income ETF",
-      "type": "us_etf",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "iShares iBonds 2026 Term High Yield and Income ETF"
-      ],
-      "exchange": "BATS",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "IBHF",
-      "stooqSymbol": "ibhf.us",
       "isETF": true,
       "dataQuality": "generated"
     },
@@ -89470,24 +89524,6 @@
       "sourceSymbol": "IBTA",
       "stooqSymbol": "ibta.us",
       "isETF": false,
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "IBTG",
-      "name": "iShares iBonds Dec 2026 Term Treasury ETF",
-      "type": "us_etf",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "iShares iBonds Dec 2026 Term Treasury ETF"
-      ],
-      "exchange": "NASDAQ",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "IBTG",
-      "stooqSymbol": "ibtg.us",
-      "isETF": true,
       "dataQuality": "generated"
     },
     {
@@ -95917,6 +95953,24 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "ISEM",
+      "name": "IncomeQ Semiconductor Premium Income ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "IncomeQ Semiconductor Premium Income ETF"
+      ],
+      "exchange": "BATS",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "ISEM",
+      "stooqSymbol": "isem.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "ISEP",
       "name": "Innovator International Developed Power Buffer ETF September",
       "type": "us_etf",
@@ -98789,7 +98843,7 @@
       "aliases": [
         "JPMorgan Active Bond ETF"
       ],
-      "exchange": "NYSE",
+      "exchange": "NYSEARCA",
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "JBND",
       "stooqSymbol": "jbnd.us",
@@ -102811,6 +102865,24 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "KEI",
+      "name": "Kayne Energy Equity ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Kayne Energy Equity ETF"
+      ],
+      "exchange": "NYSEARCA",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "KEI",
+      "stooqSymbol": "kei.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "KELYA",
       "name": "Kelly Services, Inc. - Class A Common Stock",
       "type": "us_stock",
@@ -103239,6 +103311,24 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "KGLD",
       "stooqSymbol": "kgld.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "KGRD",
+      "name": "Kayne Power Equity ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Kayne Power Equity ETF"
+      ],
+      "exchange": "NYSEARCA",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "KGRD",
+      "stooqSymbol": "kgrd.us",
       "isETF": true,
       "dataQuality": "generated"
     },
@@ -104679,24 +104769,6 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "KR",
       "stooqSymbol": "kr.us",
-      "isETF": false,
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "KRAQ",
-      "name": "KRAKacquisition Corp - Class A Ordinary Shares",
-      "type": "us_stock",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "KRAKacquisition Corp - Class A Ordinary Shares"
-      ],
-      "exchange": "NASDAQ",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "KRAQ",
-      "stooqSymbol": "kraq.us",
       "isETF": false,
       "dataQuality": "generated"
     },
@@ -109291,6 +109363,24 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "LO",
+      "name": "Corgi Bloomberg U.S. Low Volatility ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Corgi Bloomberg U.S. Low Volatility ETF"
+      ],
+      "exchange": "BATS",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "LO",
+      "stooqSymbol": "lo.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "LOAN",
       "name": "Manhattan Bridge Capital, Inc - Common Stock",
       "type": "us_stock",
@@ -113356,6 +113446,24 @@
       "sourceSymbol": "MC",
       "stooqSymbol": "mc.us",
       "isETF": false,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "MCA",
+      "name": "Corgi Bloomberg U.S. Mid Cap ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Corgi Bloomberg U.S. Mid Cap ETF"
+      ],
+      "exchange": "BATS",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "MCA",
+      "stooqSymbol": "mca.us",
+      "isETF": true,
       "dataQuality": "generated"
     },
     {
@@ -118273,6 +118381,24 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "MOME",
+      "name": "Corgi Bloomberg U.S. Momentum ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Corgi Bloomberg U.S. Momentum ETF"
+      ],
+      "exchange": "BATS",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "MOME",
+      "stooqSymbol": "mome.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "MOO",
       "name": "VanEck Agribusiness ETF",
       "type": "us_etf",
@@ -121078,6 +121204,24 @@
       "sourceSymbol": "MUJ",
       "stooqSymbol": "muj.us",
       "isETF": false,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "MUL",
+      "name": "Corgi Bloomberg U.S. Multifactor ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Corgi Bloomberg U.S. Multifactor ETF"
+      ],
+      "exchange": "BATS",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "MUL",
+      "stooqSymbol": "mul.us",
+      "isETF": true,
       "dataQuality": "generated"
     },
     {
@@ -127867,6 +128011,24 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "NTAQ",
+      "name": "KRAKacquisition Corp - Class A Ordinary Shares",
+      "type": "us_stock",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "KRAKacquisition Corp - Class A Ordinary Shares"
+      ],
+      "exchange": "NASDAQ",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "NTAQ",
+      "stooqSymbol": "ntaq.us",
+      "isETF": false,
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "NTB",
       "name": "Bank of N.T. Butterfield & Son Limited (The) Voting Ordinary Shares",
       "type": "us_stock",
@@ -133282,6 +133444,24 @@
       "sourceSymbol": "OOMA",
       "stooqSymbol": "ooma.us",
       "isETF": false,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "OOOO",
+      "name": "Corgi Bloomberg 3000 ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Corgi Bloomberg 3000 ETF"
+      ],
+      "exchange": "BATS",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "OOOO",
+      "stooqSymbol": "oooo.us",
+      "isETF": true,
       "dataQuality": "generated"
     },
     {
@@ -149305,6 +149485,24 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "QU",
+      "name": "Corgi Bloomberg U.S. Quality ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Corgi Bloomberg U.S. Quality ETF"
+      ],
+      "exchange": "BATS",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "QU",
+      "stooqSymbol": "qu.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "QUA",
       "name": "Corgi QBTS 2x Daily ETF",
       "type": "us_etf",
@@ -161740,6 +161938,24 @@
       "sourceSymbol": "SGI",
       "stooqSymbol": "sgi.us",
       "isETF": false,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "SGIV",
+      "name": "Significance Capital Enhanced Alpha ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Significance Capital Enhanced Alpha ETF"
+      ],
+      "exchange": "BATS",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "SGIV",
+      "stooqSymbol": "sgiv.us",
+      "isETF": true,
       "dataQuality": "generated"
     },
     {
@@ -179419,6 +179635,24 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "TOOO",
+      "name": "Corgi Bloomberg 2000 ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Corgi Bloomberg 2000 ETF"
+      ],
+      "exchange": "BATS",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "TOOO",
+      "stooqSymbol": "tooo.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "TOP",
       "name": "TOP Financial Group Limited - Class A Ordinary Shares",
       "type": "us_stock",
@@ -196141,6 +196375,24 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "WNTN",
+      "name": "Winton Managed Futures ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Winton Managed Futures ETF"
+      ],
+      "exchange": "NASDAQ",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "WNTN",
+      "stooqSymbol": "wntn.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "WNTR",
       "name": "YieldMax MSTR Short Option Income Strategy ETF",
       "type": "us_etf",
@@ -197379,6 +197631,24 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "WULX",
       "stooqSymbol": "wulx.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "WUN",
+      "name": "Corgi Bloomberg U.S. 100 ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Corgi Bloomberg U.S. 100 ETF"
+      ],
+      "exchange": "BATS",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "WUN",
+      "stooqSymbol": "wun.us",
       "isETF": true,
       "dataQuality": "generated"
     },
