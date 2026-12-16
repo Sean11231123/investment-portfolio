@@ -2,11 +2,11 @@
   "version": 1,
   "market": "US",
   "source": "nasdaqtrader-symbol-directory",
-  "generatedAt": "2026-12-16T04:32:58.654289Z",
-  "count": 11399,
-  "stockCount": 5566,
-  "etfCount": 5833,
-  "skippedCount": 1926,
+  "generatedAt": "2026-12-16T19:39:32.767771Z",
+  "count": 11408,
+  "stockCount": 5567,
+  "etfCount": 5841,
+  "skippedCount": 1927,
   "sourceFiles": [
     "nasdaqlisted.txt",
     "otherlisted.txt"
@@ -297,6 +297,24 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "AAEQ",
       "stooqSymbol": "aaeq.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "AAIB",
+      "name": "Direxion AAPL Defined Income Boost ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Direxion AAPL Defined Income Boost ETF"
+      ],
+      "exchange": "BATS",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "AAIB",
+      "stooqSymbol": "aaib.us",
       "isETF": true,
       "dataQuality": "generated"
     },
@@ -8307,6 +8325,24 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "AMHI",
       "stooqSymbol": "amhi.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "AMIB",
+      "name": "Direxion AMZN Defined Income Boost ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Direxion AMZN Defined Income Boost ETF"
+      ],
+      "exchange": "BATS",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "AMIB",
+      "stooqSymbol": "amib.us",
       "isETF": true,
       "dataQuality": "generated"
     },
@@ -19918,6 +19954,24 @@
       "sourceSymbol": "BEPC",
       "stooqSymbol": "bepc.us",
       "isETF": false,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "BERK",
+      "name": "VistaShares Berkshire Select ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "VistaShares Berkshire Select ETF"
+      ],
+      "exchange": "NYSEARCA",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "BERK",
+      "stooqSymbol": "berk.us",
+      "isETF": true,
       "dataQuality": "generated"
     },
     {
@@ -99157,6 +99211,24 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "JDVM",
+      "name": "John Hancock Disciplined Value Mid Cap Select ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "John Hancock Disciplined Value Mid Cap Select ETF"
+      ],
+      "exchange": "NYSEARCA",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "JDVM",
+      "stooqSymbol": "jdvm.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "JDZG",
       "name": "JIADE LIMITED - Class A Ordinary Shares",
       "type": "us_stock",
@@ -108567,6 +108639,24 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "LIQT",
       "stooqSymbol": "liqt.us",
+      "isETF": false,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "LIS",
+      "name": "LIS Technologies Inc. - Common Stock",
+      "type": "us_stock",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "LIS Technologies Inc."
+      ],
+      "exchange": "NASDAQ",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "LIS",
+      "stooqSymbol": "lis.us",
       "isETF": false,
       "dataQuality": "generated"
     },
@@ -119911,6 +120001,24 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "MSIB",
+      "name": "Direxion MSFT Defined Income Boost ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Direxion MSFT Defined Income Boost ETF"
+      ],
+      "exchange": "BATS",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "MSIB",
+      "stooqSymbol": "msib.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "MSIF",
       "name": "MSC Income Fund, Inc. Common Stock",
       "type": "us_stock",
@@ -120754,6 +120862,24 @@
       "sourceSymbol": "MTH",
       "stooqSymbol": "mth.us",
       "isETF": false,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "MTLX",
+      "name": "Direxion Daily Rare Earth & Strategic Metals Bull 2X ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Direxion Daily Rare Earth & Strategic Metals Bull 2X ETF"
+      ],
+      "exchange": "NYSEARCA",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "MTLX",
+      "stooqSymbol": "mtlx.us",
+      "isETF": true,
       "dataQuality": "generated"
     },
     {
@@ -173749,6 +173875,24 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "TAIV",
+      "name": "Transamerica International Equity Active ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Transamerica International Equity Active ETF"
+      ],
+      "exchange": "NYSEARCA",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "TAIV",
+      "stooqSymbol": "taiv.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "TAJX",
       "name": "Corgi India 2x Daily ETF",
       "type": "us_etf",
@@ -198495,6 +198639,24 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "XCHG",
       "stooqSymbol": "xchg.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "XCLO",
+      "name": "PGIM Investment Grade CLO ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "PGIM Investment Grade CLO ETF"
+      ],
+      "exchange": "NYSEARCA",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "XCLO",
+      "stooqSymbol": "xclo.us",
       "isETF": true,
       "dataQuality": "generated"
     },
