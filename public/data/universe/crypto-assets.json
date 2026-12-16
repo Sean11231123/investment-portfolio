@@ -2,12 +2,12 @@
   "version": 1,
   "market": "CRYPTO",
   "source": "binance-exchangeinfo-coingecko-list",
-  "generatedAt": "2026-12-15T07:41:23.602593Z",
-  "count": 529,
-  "binanceCount": 529,
+  "generatedAt": "2026-12-16T19:55:35.300006Z",
+  "count": 531,
+  "binanceCount": 531,
   "coingeckoMatchedCount": 358,
-  "ambiguousCount": 165,
-  "skippedCount": 3241,
+  "ambiguousCount": 164,
+  "skippedCount": 3242,
   "assets": [
     {
       "symbol": "0G",
@@ -1829,6 +1829,23 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "BYDB",
+      "name": "BYDB",
+      "type": "crypto",
+      "market": "CRYPTO",
+      "currency": "USDT",
+      "unitLabel": "顆",
+      "priceSource": "manual",
+      "aliases": [
+        "BYDB"
+      ],
+      "exchange": "BINANCE",
+      "source": "binance-exchangeinfo",
+      "sourceSymbol": "BYDBUSDT",
+      "binanceSymbol": "BYDBUSDT",
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "C98",
       "name": "Coin98",
       "type": "crypto",
@@ -3418,6 +3435,23 @@
       "sourceSymbol": "GEVBUSDT",
       "binanceSymbol": "GEVBUSDT",
       "coingeckoId": "ge-vernova-bstocks-tokenized-stock",
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "GIGADEVB",
+      "name": "GIGADEVB",
+      "type": "crypto",
+      "market": "CRYPTO",
+      "currency": "USDT",
+      "unitLabel": "顆",
+      "priceSource": "manual",
+      "aliases": [
+        "GIGADEVB"
+      ],
+      "exchange": "BINANCE",
+      "source": "binance-exchangeinfo",
+      "sourceSymbol": "GIGADEVBUSDT",
+      "binanceSymbol": "GIGADEVBUSDT",
       "dataQuality": "generated"
     },
     {
@@ -6267,23 +6301,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "PNUT",
-      "name": "PNUT",
-      "type": "crypto",
-      "market": "CRYPTO",
-      "currency": "USDT",
-      "unitLabel": "顆",
-      "priceSource": "manual",
-      "aliases": [
-        "PNUT"
-      ],
-      "exchange": "BINANCE",
-      "source": "binance-exchangeinfo",
-      "sourceSymbol": "PNUTUSDT",
-      "binanceSymbol": "PNUTUSDT",
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "POL",
       "name": "POL",
       "type": "crypto",
@@ -6316,6 +6333,23 @@
       "sourceSymbol": "POLYXUSDT",
       "binanceSymbol": "POLYXUSDT",
       "coingeckoId": "polymesh",
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "POPMARTB",
+      "name": "POPMARTB",
+      "type": "crypto",
+      "market": "CRYPTO",
+      "currency": "USDT",
+      "unitLabel": "顆",
+      "priceSource": "manual",
+      "aliases": [
+        "POPMARTB"
+      ],
+      "exchange": "BINANCE",
+      "source": "binance-exchangeinfo",
+      "sourceSymbol": "POPMARTBUSDT",
+      "binanceSymbol": "POPMARTBUSDT",
       "dataQuality": "generated"
     },
     {
