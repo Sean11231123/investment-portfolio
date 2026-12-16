@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-12T01:47:35.478Z",
+  "generatedAt": "2026-12-16T03:52:27.461Z",
   "source": "BLS+DGBAS",
   "sourceName": "BLS and data.gov.tw / DGBAS static macro sources",
   "sourceUrl": "https://api.bls.gov/publicAPI/v2/timeseries/data/; https://apiservice.mol.gov.tw/OdService/download/A17030000J-000016-xC8",
@@ -339,10 +339,10 @@
       "name": "US PPI Final Demand",
       "source": "BLS",
       "sourceSeriesId": "WPSFD4",
-      "period": "2026-10",
-      "level": 160.254,
-      "mom": 0.003475,
-      "yoy": 0.065242,
+      "period": "2026-11",
+      "level": 159.731,
+      "mom": -0.001251,
+      "yoy": 0.057443,
       "unit": "index",
       "changeUnit": "decimal_return",
       "frequency": "monthly",
@@ -350,12 +350,6 @@
       "note": "Seasonally adjusted Producer Price Index for final demand.",
       "status": "ok",
       "history": [
-        {
-          "period": "2024-11",
-          "level": 146.447,
-          "mom": 0.001046,
-          "yoy": 0.028897
-        },
         {
           "period": "2024-12",
           "level": 147.052,
@@ -472,27 +466,33 @@
         },
         {
           "period": "2026-07",
-          "level": 156.834,
-          "mom": 0.001015,
-          "yoy": 0.048377
+          "level": 156.915,
+          "mom": 0.001532,
+          "yoy": 0.048918
         },
         {
           "period": "2026-08",
-          "level": 157.482,
-          "mom": 0.004132,
-          "yoy": 0.054612
+          "level": 157.55,
+          "mom": 0.004047,
+          "yoy": 0.055067
         },
         {
           "period": "2026-09",
-          "level": 159.699,
-          "mom": 0.014078,
-          "yoy": 0.062924
+          "level": 159.792,
+          "mom": 0.01423,
+          "yoy": 0.063543
         },
         {
           "period": "2026-10",
-          "level": 160.254,
-          "mom": 0.003475,
-          "yoy": 0.065242
+          "level": 159.931,
+          "mom": 0.00087,
+          "yoy": 0.063095
+        },
+        {
+          "period": "2026-11",
+          "level": 159.731,
+          "mom": -0.001251,
+          "yoy": 0.057443
         }
       ]
     },

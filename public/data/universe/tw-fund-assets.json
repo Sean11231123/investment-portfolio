@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-12T01:47:28.815Z",
+  "generatedAt": "2026-12-16T03:52:20.143Z",
   "source": "SITCA",
   "sourceUrl": "https://www.sitca.org.tw/MemberK0000/F/03/nav.csv",
   "market": "TW",
   "segment": "domestic_fund",
-  "count": 2102,
+  "count": 2104,
   "assets": [
     {
       "symbol": "TW_FUND_00512527_TWD_AH22_00957B",
@@ -15832,6 +15832,29 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "TW_FUND_00737928_TWD_AH21_009836",
+      "name": "華南永昌全球娛樂科技優選ETF基金",
+      "type": "taiwan_fund",
+      "market": "TW",
+      "currency": "TWD",
+      "unitLabel": "單位",
+      "priceSource": "fund_nav_tw",
+      "exchange": "SITCA",
+      "marketSegment": "fund",
+      "source": "sitca-nav",
+      "sourceSymbol": "DIE03",
+      "fundCode": "DIE03",
+      "fundTaxId": "00737928",
+      "issuer": "華南永昌投信",
+      "fundTypeCode": "AH21",
+      "beneficiaryCertificateCode": "009836",
+      "aliases": [
+        "華南永昌投信",
+        "00737928"
+      ],
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "TW_FUND_00973762A_TWD_AA1_T1201Y",
       "name": "華南永昌永昌基金",
       "type": "taiwan_fund",
@@ -30985,6 +31008,29 @@
       "aliases": [
         "野村投信",
         "19330754D"
+      ],
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "TW_FUND_20089404_TWD_AA2_T3227Y",
+      "name": "野村泰國基金",
+      "type": "taiwan_fund",
+      "market": "TW",
+      "currency": "TWD",
+      "unitLabel": "單位",
+      "priceSource": "fund_nav_tw",
+      "exchange": "SITCA",
+      "marketSegment": "fund",
+      "source": "sitca-nav",
+      "sourceSymbol": "DFO04",
+      "fundCode": "DFO04",
+      "fundTaxId": "20089404",
+      "issuer": "野村投信",
+      "fundTypeCode": "AA2",
+      "beneficiaryCertificateCode": "T3227Y",
+      "aliases": [
+        "野村投信",
+        "20089404"
       ],
       "dataQuality": "generated"
     },
