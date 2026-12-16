@@ -2,13 +2,13 @@
   "version": 1,
   "market": "TW",
   "source": "twse-isin-listed-and-tpex-otc-securities",
-  "generatedAt": "2026-12-07T22:02:51.223673Z",
-  "count": 2254,
-  "twseCount": 1234,
+  "generatedAt": "2026-12-16T19:03:54.213310Z",
+  "count": 2255,
+  "twseCount": 1235,
   "tpexOtcCount": 1020,
   "tpexOtcSourceCount": 1020,
   "duplicateCount": 0,
-  "metadataEnrichedCount": 2254,
+  "metadataEnrichedCount": 2255,
   "classificationWarningCount": 0,
   "assets": [
     {
@@ -45505,6 +45505,28 @@
       "board": "main",
       "securityType": "stock",
       "classificationSource": "tpex_isin",
+      "classificationConfidence": "high"
+    },
+    {
+      "symbol": "8058",
+      "name": "耐特",
+      "type": "taiwan_stock",
+      "market": "TW",
+      "currency": "TWD",
+      "unitLabel": "股",
+      "priceSource": "twse",
+      "aliases": [
+        "耐特"
+      ],
+      "exchange": "TWSE",
+      "marketSegment": "listed",
+      "source": "twse-isin",
+      "sourceSymbol": "8058",
+      "isETF": false,
+      "dataQuality": "generated",
+      "board": "main",
+      "securityType": "stock",
+      "classificationSource": "twse_isin",
       "classificationConfidence": "high"
     },
     {
