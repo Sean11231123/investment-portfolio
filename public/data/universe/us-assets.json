@@ -2,11 +2,11 @@
   "version": 1,
   "market": "US",
   "source": "nasdaqtrader-symbol-directory",
-  "generatedAt": "2026-12-16T19:39:32.767771Z",
-  "count": 11408,
+  "generatedAt": "2026-12-17T16:05:21.912934Z",
+  "count": 11396,
   "stockCount": 5567,
-  "etfCount": 5841,
-  "skippedCount": 1927,
+  "etfCount": 5829,
+  "skippedCount": 1923,
   "sourceFiles": [
     "nasdaqlisted.txt",
     "otherlisted.txt"
@@ -16717,24 +16717,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "BABW",
-      "name": "Roundhill BABA WeeklyPay ETF",
-      "type": "us_etf",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Roundhill BABA WeeklyPay ETF"
-      ],
-      "exchange": "BATS",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "BABW",
-      "stooqSymbol": "babw.us",
-      "isETF": true,
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "BABX",
       "name": "GraniteShares 2x Long BABA Daily ETF",
       "type": "us_etf",
@@ -25681,24 +25663,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "BRKW",
-      "name": "Roundhill BRKB WeeklyPay ETF",
-      "type": "us_etf",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Roundhill BRKB WeeklyPay ETF"
-      ],
-      "exchange": "BATS",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "BRKW",
-      "stooqSymbol": "brkw.us",
-      "isETF": true,
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "BRLN",
       "name": "iShares Floating Rate Loan Active ETF",
       "type": "us_etf",
@@ -26275,24 +26239,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "BSCQ",
-      "name": "Invesco BulletShares 2026 Corporate Bond ETF",
-      "type": "us_etf",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Invesco BulletShares 2026 Corporate Bond ETF"
-      ],
-      "exchange": "NASDAQ",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "BSCQ",
-      "stooqSymbol": "bscq.us",
-      "isETF": true,
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "BSCR",
       "name": "Invesco BulletShares 2027 Corporate Bond ETF",
       "type": "us_etf",
@@ -26563,24 +26509,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "BSJQ",
-      "name": "Invesco BulletShares 2026 High Yield Corporate Bond ETF",
-      "type": "us_etf",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Invesco BulletShares 2026 High Yield Corporate Bond ETF"
-      ],
-      "exchange": "NASDAQ",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "BSJQ",
-      "stooqSymbol": "bsjq.us",
-      "isETF": true,
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "BSJR",
       "name": "Invesco BulletShares 2027 High Yield Corporate Bond ETF",
       "type": "us_etf",
@@ -26793,24 +26721,6 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "BSML",
       "stooqSymbol": "bsml.us",
-      "isETF": true,
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "BSMQ",
-      "name": "Invesco BulletShares 2026 Municipal Bond ETF",
-      "type": "us_etf",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Invesco BulletShares 2026 Municipal Bond ETF"
-      ],
-      "exchange": "NASDAQ",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "BSMQ",
-      "stooqSymbol": "bsmq.us",
       "isETF": true,
       "dataQuality": "generated"
     },
@@ -29494,24 +29404,6 @@
       "sourceSymbol": "CABR",
       "stooqSymbol": "cabr.us",
       "isETF": false,
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "CABZ",
-      "name": "Roundhill Robotaxi, Autonomous Vehicles & Technology ETF",
-      "type": "us_etf",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Roundhill Robotaxi, Autonomous Vehicles & Technology ETF"
-      ],
-      "exchange": "BATS",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "CABZ",
-      "stooqSymbol": "cabz.us",
-      "isETF": true,
       "dataQuality": "generated"
     },
     {
@@ -36932,14 +36824,14 @@
     },
     {
       "symbol": "CMDY",
-      "name": "iShares Bloomberg Roll Select Commodity Strategy ETF",
+      "name": "iShares Bloomberg Enhanced Roll Yield Commodity Strategy ETF",
       "type": "us_etf",
       "market": "US",
       "currency": "USD",
       "unitLabel": "股",
       "priceSource": "us_static",
       "aliases": [
-        "iShares Bloomberg Roll Select Commodity Strategy ETF"
+        "iShares Bloomberg Enhanced Roll Yield Commodity Strategy ETF"
       ],
       "exchange": "NYSEARCA",
       "source": "nasdaqtrader-symbol-directory",
@@ -39016,24 +38908,6 @@
       "sourceSymbol": "COST",
       "stooqSymbol": "cost.us",
       "isETF": false,
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "COSW",
-      "name": "Roundhill COST WeeklyPay ETF",
-      "type": "us_etf",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Roundhill COST WeeklyPay ETF"
-      ],
-      "exchange": "BATS",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "COSW",
-      "stooqSymbol": "cosw.us",
-      "isETF": true,
       "dataQuality": "generated"
     },
     {
@@ -73273,6 +73147,24 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "FYEG",
+      "name": "Fidelity Yield Enhanced Gold ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Fidelity Yield Enhanced Gold ETF"
+      ],
+      "exchange": "BATS",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "FYEG",
+      "stooqSymbol": "fyeg.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "FYLD",
       "name": "Cambria Foreign Shareholder Yield ETF",
       "type": "us_etf",
@@ -75857,7 +75749,7 @@
       "aliases": [
         "Goldman Sachs MarketBeta Russell 1000 Growth Equity ETF"
       ],
-      "exchange": "NYSEARCA",
+      "exchange": "US",
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "GGUS",
       "stooqSymbol": "ggus.us",
@@ -76995,24 +76887,6 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "GLDU",
       "stooqSymbol": "gldu.us",
-      "isETF": true,
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "GLDW",
-      "name": "Roundhill Gold WeeklyPay ETF",
-      "type": "us_etf",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Roundhill Gold WeeklyPay ETF"
-      ],
-      "exchange": "BATS",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "GLDW",
-      "stooqSymbol": "gldw.us",
       "isETF": true,
       "dataQuality": "generated"
     },
@@ -80609,7 +80483,7 @@
       "aliases": [
         "Goldman Sachs MarketBeta U.S. Equity ETF"
       ],
-      "exchange": "BATS",
+      "exchange": "US",
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "GSUS",
       "stooqSymbol": "gsus.us",
@@ -81491,7 +81365,7 @@
       "aliases": [
         "Goldman Sachs MarketBeta Russell 1000 Value Equity ETF"
       ],
-      "exchange": "NYSEARCA",
+      "exchange": "US",
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "GVUS",
       "stooqSymbol": "gvus.us",
@@ -99391,6 +99265,24 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "JEMP",
+      "name": "JOHCM Emerging Markets ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "JOHCM Emerging Markets ETF"
+      ],
+      "exchange": "NYSE",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "JEMP",
+      "stooqSymbol": "jemp.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "JENA",
       "name": "Jena Acquisition Corporation II Class A Ordinary Shares",
       "type": "us_stock",
@@ -100741,6 +100633,24 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "JOHI",
+      "name": "JOHCM International Opportunities ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "JOHCM International Opportunities ETF"
+      ],
+      "exchange": "NYSE",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "JOHI",
+      "stooqSymbol": "johi.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "JOJO",
       "name": "ATAC Credit Rotation ETF",
       "type": "us_etf",
@@ -101943,6 +101853,24 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "JUSA",
       "stooqSymbol": "jusa.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "JUSE",
+      "name": "JPMorgan U.S. Analyst ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "JPMorgan U.S. Analyst ETF"
+      ],
+      "exchange": "NASDAQ",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "JUSE",
+      "stooqSymbol": "juse.us",
       "isETF": true,
       "dataQuality": "generated"
     },
@@ -112113,24 +112041,6 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "MAGA",
       "stooqSymbol": "maga.us",
-      "isETF": true,
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "MAGC",
-      "name": "Roundhill China Magnificent Seven ETF",
-      "type": "us_etf",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Roundhill China Magnificent Seven ETF"
-      ],
-      "exchange": "BATS",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "MAGC",
-      "stooqSymbol": "magc.us",
       "isETF": true,
       "dataQuality": "generated"
     },
@@ -124807,24 +124717,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "NERD",
-      "name": "Roundhill Video Games ETF",
-      "type": "us_etf",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Roundhill Video Games ETF"
-      ],
-      "exchange": "BATS",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "NERD",
-      "stooqSymbol": "nerd.us",
-      "isETF": true,
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "NERV",
       "name": "Minerva Neurosciences, Inc - Common Stock",
       "type": "us_stock",
@@ -125235,24 +125127,6 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "NFLU",
       "stooqSymbol": "nflu.us",
-      "isETF": true,
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "NFLW",
-      "name": "Roundhill NFLX WeeklyPay ETF",
-      "type": "us_etf",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Roundhill NFLX WeeklyPay ETF"
-      ],
-      "exchange": "BATS",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "NFLW",
-      "stooqSymbol": "nflw.us",
       "isETF": true,
       "dataQuality": "generated"
     },
@@ -173534,14 +173408,14 @@
     },
     {
       "symbol": "SYY",
-      "name": "Sysco Corporation Common Stock",
+      "name": "Sysco Holdings Corporation Common Stock",
       "type": "us_stock",
       "market": "US",
       "currency": "USD",
       "unitLabel": "股",
       "priceSource": "us_static",
       "aliases": [
-        "Sysco Corporation Common Stock"
+        "Sysco Holdings Corporation Common Stock"
       ],
       "exchange": "NYSE",
       "source": "nasdaqtrader-symbol-directory",
@@ -182785,24 +182659,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "TSYW",
-      "name": "Roundhill Treasury Bond WeeklyPay ETF",
-      "type": "us_etf",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Roundhill Treasury Bond WeeklyPay ETF"
-      ],
-      "exchange": "BATS",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "TSYW",
-      "stooqSymbol": "tsyw.us",
-      "isETF": true,
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "TSYX",
       "name": "TSPY Lift ETF",
       "type": "us_etf",
@@ -184585,24 +184441,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "UBEW",
-      "name": "Roundhill UBER WeeklyPay ETF",
-      "type": "us_etf",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Roundhill UBER WeeklyPay ETF"
-      ],
-      "exchange": "BATS",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "UBEW",
-      "stooqSymbol": "ubew.us",
-      "isETF": true,
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "UBIQ",
       "name": "AAM Ubiquitous ETF",
       "type": "us_etf",
@@ -186111,24 +185949,6 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "UNHU",
       "stooqSymbol": "unhu.us",
-      "isETF": true,
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "UNHW",
-      "name": "Roundhill UNH WeeklyPay ETF",
-      "type": "us_etf",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Roundhill UNH WeeklyPay ETF"
-      ],
-      "exchange": "BATS",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "UNHW",
-      "stooqSymbol": "unhw.us",
       "isETF": true,
       "dataQuality": "generated"
     },
@@ -188398,24 +188218,6 @@
       "sourceSymbol": "UWMC",
       "stooqSymbol": "uwmc.us",
       "isETF": false,
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "UX",
-      "name": "Roundhill Uranium ETF",
-      "type": "us_etf",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Roundhill Uranium ETF"
-      ],
-      "exchange": "BATS",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "UX",
-      "stooqSymbol": "ux.us",
-      "isETF": true,
       "dataQuality": "generated"
     },
     {
@@ -194197,6 +193999,24 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "WAGI",
+      "name": "WisdomTree AI Infrastructure Fund",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "WisdomTree AI Infrastructure Fund"
+      ],
+      "exchange": "BATS",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "WAGI",
+      "stooqSymbol": "wagi.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "WAGN",
       "name": "Pabrai Wagons ETF",
       "type": "us_etf",
@@ -195238,24 +195058,6 @@
       "sourceSymbol": "WEC",
       "stooqSymbol": "wec.us",
       "isETF": false,
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "WEED",
-      "name": "Roundhill Cannabis ETF",
-      "type": "us_etf",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Roundhill Cannabis ETF"
-      ],
-      "exchange": "BATS",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "WEED",
-      "stooqSymbol": "weed.us",
-      "isETF": true,
       "dataQuality": "generated"
     },
     {
@@ -198477,24 +198279,6 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "XBOC",
       "stooqSymbol": "xboc.us",
-      "isETF": true,
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "XBOX",
-      "name": "Roundhill Ultra Short Duration No Dividend Target ETF",
-      "type": "us_etf",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Roundhill Ultra Short Duration No Dividend Target ETF"
-      ],
-      "exchange": "BATS",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "XBOX",
-      "stooqSymbol": "xbox.us",
       "isETF": true,
       "dataQuality": "generated"
     },
