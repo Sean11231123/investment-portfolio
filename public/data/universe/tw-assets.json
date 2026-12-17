@@ -2,13 +2,13 @@
   "version": 1,
   "market": "TW",
   "source": "twse-isin-listed-and-tpex-otc-securities",
-  "generatedAt": "2026-12-16T19:03:54.213310Z",
-  "count": 2255,
-  "twseCount": 1235,
-  "tpexOtcCount": 1020,
-  "tpexOtcSourceCount": 1020,
+  "generatedAt": "2026-12-17T15:45:44.861556Z",
+  "count": 2260,
+  "twseCount": 1238,
+  "tpexOtcCount": 1022,
+  "tpexOtcSourceCount": 1022,
   "duplicateCount": 0,
-  "metadataEnrichedCount": 2255,
+  "metadataEnrichedCount": 2260,
   "classificationWarningCount": 0,
   "assets": [
     {
@@ -6318,28 +6318,6 @@
       "marketSegment": "otc",
       "source": "tpex-isin",
       "sourceSymbol": "00985D",
-      "isETF": true,
-      "dataQuality": "generated",
-      "board": "main",
-      "securityType": "etf",
-      "classificationSource": "tpex_isin",
-      "classificationConfidence": "high"
-    },
-    {
-      "symbol": "00986B",
-      "name": "FT金融債10+",
-      "type": "taiwan_etf",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "股",
-      "priceSource": "tpex_otc",
-      "aliases": [
-        "FT金融債10+"
-      ],
-      "exchange": "TPEX",
-      "marketSegment": "otc",
-      "source": "tpex-isin",
-      "sourceSymbol": "00986B",
       "isETF": true,
       "dataQuality": "generated",
       "board": "main",
@@ -28392,6 +28370,28 @@
       "classificationConfidence": "high"
     },
     {
+      "symbol": "4565",
+      "name": "宏偉",
+      "type": "taiwan_stock",
+      "market": "TW",
+      "currency": "TWD",
+      "unitLabel": "股",
+      "priceSource": "tpex_otc",
+      "aliases": [
+        "宏偉"
+      ],
+      "exchange": "TPEX",
+      "marketSegment": "otc",
+      "source": "tpex-isin",
+      "sourceSymbol": "4565",
+      "isETF": false,
+      "dataQuality": "generated",
+      "board": "main",
+      "securityType": "stock",
+      "classificationSource": "tpex_isin",
+      "classificationConfidence": "high"
+    },
+    {
       "symbol": "4566",
       "name": "時碩工業",
       "type": "taiwan_stock",
@@ -44584,6 +44584,28 @@
       "classificationConfidence": "high"
     },
     {
+      "symbol": "7801",
+      "name": "華芸科技",
+      "type": "taiwan_stock",
+      "market": "TW",
+      "currency": "TWD",
+      "unitLabel": "股",
+      "priceSource": "tpex_otc",
+      "aliases": [
+        "華芸科技"
+      ],
+      "exchange": "TPEX",
+      "marketSegment": "otc",
+      "source": "tpex-isin",
+      "sourceSymbol": "7801",
+      "isETF": false,
+      "dataQuality": "generated",
+      "board": "main",
+      "securityType": "stock",
+      "classificationSource": "tpex_isin",
+      "classificationConfidence": "high"
+    },
+    {
       "symbol": "7805",
       "name": "威聯通",
       "type": "taiwan_stock",
@@ -44892,6 +44914,28 @@
       "classificationConfidence": "high"
     },
     {
+      "symbol": "7843",
+      "name": "英柏得",
+      "type": "taiwan_stock",
+      "market": "TW",
+      "currency": "TWD",
+      "unitLabel": "股",
+      "priceSource": "twse",
+      "aliases": [
+        "英柏得"
+      ],
+      "exchange": "TWSE",
+      "marketSegment": "listed",
+      "source": "twse-isin",
+      "sourceSymbol": "7843",
+      "isETF": false,
+      "dataQuality": "generated",
+      "board": "main",
+      "securityType": "stock",
+      "classificationSource": "twse_isin",
+      "classificationConfidence": "high"
+    },
+    {
       "symbol": "7848",
       "name": "騏億鑫",
       "type": "taiwan_stock",
@@ -44958,6 +45002,28 @@
       "classificationConfidence": "high"
     },
     {
+      "symbol": "7861",
+      "name": "貝爾威勒",
+      "type": "taiwan_stock",
+      "market": "TW",
+      "currency": "TWD",
+      "unitLabel": "股",
+      "priceSource": "twse",
+      "aliases": [
+        "貝爾威勒"
+      ],
+      "exchange": "TWSE",
+      "marketSegment": "listed",
+      "source": "twse-isin",
+      "sourceSymbol": "7861",
+      "isETF": false,
+      "dataQuality": "generated",
+      "board": "main",
+      "securityType": "stock",
+      "classificationSource": "twse_isin",
+      "classificationConfidence": "high"
+    },
+    {
       "symbol": "7867",
       "name": "特力屋",
       "type": "taiwan_stock",
@@ -45002,6 +45068,28 @@
       "classificationConfidence": "high"
     },
     {
+      "symbol": "7872",
+      "name": "登豐",
+      "type": "taiwan_stock",
+      "market": "TW",
+      "currency": "TWD",
+      "unitLabel": "股",
+      "priceSource": "tpex_otc",
+      "aliases": [
+        "登豐"
+      ],
+      "exchange": "TPEX",
+      "marketSegment": "otc",
+      "source": "tpex-isin",
+      "sourceSymbol": "7872",
+      "isETF": false,
+      "dataQuality": "generated",
+      "board": "main",
+      "securityType": "stock",
+      "classificationSource": "tpex_isin",
+      "classificationConfidence": "high"
+    },
+    {
       "symbol": "7889",
       "name": "騰勢",
       "type": "taiwan_stock",
@@ -45021,6 +45109,28 @@
       "board": "main",
       "securityType": "stock",
       "classificationSource": "tpex_isin",
+      "classificationConfidence": "high"
+    },
+    {
+      "symbol": "7901",
+      "name": "大大寬頻",
+      "type": "taiwan_stock",
+      "market": "TW",
+      "currency": "TWD",
+      "unitLabel": "股",
+      "priceSource": "twse",
+      "aliases": [
+        "大大寬頻"
+      ],
+      "exchange": "TWSE",
+      "marketSegment": "listed",
+      "source": "twse-isin",
+      "sourceSymbol": "7901",
+      "isETF": false,
+      "dataQuality": "generated",
+      "board": "main",
+      "securityType": "stock",
+      "classificationSource": "twse_isin",
       "classificationConfidence": "high"
     },
     {
