@@ -2,11 +2,11 @@
   "version": 1,
   "market": "US",
   "source": "nasdaqtrader-symbol-directory",
-  "generatedAt": "2026-12-17T16:05:21.912934Z",
+  "generatedAt": "2026-12-18T15:57:40.816872Z",
   "count": 11396,
-  "stockCount": 5567,
-  "etfCount": 5829,
-  "skippedCount": 1923,
+  "stockCount": 5566,
+  "etfCount": 5830,
+  "skippedCount": 1916,
   "sourceFiles": [
     "nasdaqlisted.txt",
     "otherlisted.txt"
@@ -11471,7 +11471,7 @@
       "aliases": [
         "Arrow Reserve Capital Management ETF"
       ],
-      "exchange": "BATS",
+      "exchange": "US",
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "ARCM",
       "stooqSymbol": "arcm.us",
@@ -16393,24 +16393,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "AYTU",
-      "name": "Aytu BioPharma, Inc. - Common Stock",
-      "type": "us_stock",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Aytu BioPharma, Inc."
-      ],
-      "exchange": "NASDAQ",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "AYTU",
-      "stooqSymbol": "aytu.us",
-      "isETF": false,
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "AZ",
       "name": "A2Z Cust2Mate Solutions Corp. - Common Shares",
       "type": "us_stock",
@@ -19828,6 +19810,24 @@
       "sourceSymbol": "BELFB",
       "stooqSymbol": "belfb.us",
       "isETF": false,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "BELW",
+      "name": "Airo Bellwether ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Airo Bellwether ETF"
+      ],
+      "exchange": "NASDAQ",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "BELW",
+      "stooqSymbol": "belw.us",
+      "isETF": true,
       "dataQuality": "generated"
     },
     {
@@ -25862,14 +25862,14 @@
     },
     {
       "symbol": "BRSL",
-      "name": "Brightstar Lottery PLC Trading under the Legal Name to begin at the market open on July 21, 2025. Ordinary Shares",
+      "name": "Brightstar Lottery PLC",
       "type": "us_stock",
       "market": "US",
       "currency": "USD",
       "unitLabel": "股",
       "priceSource": "us_static",
       "aliases": [
-        "Brightstar Lottery PLC Trading under the Legal Name to begin at the market open on July 21, 2025. Ordinary Shares"
+        "Brightstar Lottery PLC"
       ],
       "exchange": "NYSE",
       "source": "nasdaqtrader-symbol-directory",
@@ -65353,6 +65353,24 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "FFM",
+      "name": "Fairmount Biotech Opportunities Corp. - Class A Ordinary Shares",
+      "type": "us_stock",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Fairmount Biotech Opportunities Corp. - Class A Ordinary Shares"
+      ],
+      "exchange": "NASDAQ",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "FFM",
+      "stooqSymbol": "ffm.us",
+      "isETF": false,
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "FFND",
       "name": "One Global ETF",
       "type": "us_etf",
@@ -95449,24 +95467,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "IRDM",
-      "name": "Iridium Communications Inc - Common Stock",
-      "type": "us_stock",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Iridium Communications Inc"
-      ],
-      "exchange": "NASDAQ",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "IRDM",
-      "stooqSymbol": "irdm.us",
-      "isETF": false,
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "IRE",
       "name": "Defiance Daily Target 2X Long IREN ETF",
       "type": "us_etf",
@@ -99212,14 +99212,14 @@
     },
     {
       "symbol": "JEM",
-      "name": "707 Cayman Holdings Limited - Ordinary Shares",
+      "name": "707 Cayman Holdings Limited - Class A Ordinary Shares",
       "type": "us_stock",
       "market": "US",
       "currency": "USD",
       "unitLabel": "股",
       "priceSource": "us_static",
       "aliases": [
-        "707 Cayman Holdings Limited - Ordinary Shares"
+        "707 Cayman Holdings Limited - Class A Ordinary Shares"
       ],
       "exchange": "NASDAQ",
       "source": "nasdaqtrader-symbol-directory",
@@ -106709,7 +106709,7 @@
       "aliases": [
         "Logan Capital Large Cap Growth ETF"
       ],
-      "exchange": "NYSEARCA",
+      "exchange": "NYSE",
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "LCLG",
       "stooqSymbol": "lclg.us",
@@ -134411,7 +134411,7 @@
       "aliases": [
         "Arrow Valtoro ETF"
       ],
-      "exchange": "BATS",
+      "exchange": "US",
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "ORO",
       "stooqSymbol": "oro.us",
@@ -156911,7 +156911,7 @@
       "aliases": [
         "Rainwater Equity ETF"
       ],
-      "exchange": "NYSEARCA",
+      "exchange": "NASDAQ",
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "RW",
       "stooqSymbol": "rw.us",
