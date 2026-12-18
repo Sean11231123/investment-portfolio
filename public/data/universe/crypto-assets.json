@@ -2,10 +2,10 @@
   "version": 1,
   "market": "CRYPTO",
   "source": "binance-exchangeinfo-coingecko-list",
-  "generatedAt": "2026-12-16T19:55:35.300006Z",
+  "generatedAt": "2026-12-18T16:15:58.643039Z",
   "count": 531,
   "binanceCount": 531,
-  "coingeckoMatchedCount": 358,
+  "coingeckoMatchedCount": 361,
   "ambiguousCount": 164,
   "skippedCount": 3242,
   "assets": [
@@ -1830,19 +1830,20 @@
     },
     {
       "symbol": "BYDB",
-      "name": "BYDB",
+      "name": "BYD Company (bStocks Tokenized Stock)",
       "type": "crypto",
       "market": "CRYPTO",
       "currency": "USDT",
       "unitLabel": "顆",
-      "priceSource": "manual",
+      "priceSource": "coingecko",
       "aliases": [
-        "BYDB"
+        "BYD Company (bStocks Tokenized Stock)"
       ],
       "exchange": "BINANCE",
       "source": "binance-exchangeinfo",
       "sourceSymbol": "BYDBUSDT",
       "binanceSymbol": "BYDBUSDT",
+      "coingeckoId": "byd-company-bstocks-tokenized-stock",
       "dataQuality": "generated"
     },
     {
@@ -3439,19 +3440,20 @@
     },
     {
       "symbol": "GIGADEVB",
-      "name": "GIGADEVB",
+      "name": "GigaDevice Semiconductor (bStocks Tokenized Stock)",
       "type": "crypto",
       "market": "CRYPTO",
       "currency": "USDT",
       "unitLabel": "顆",
-      "priceSource": "manual",
+      "priceSource": "coingecko",
       "aliases": [
-        "GIGADEVB"
+        "GigaDevice Semiconductor (bStocks Tokenized Stock)"
       ],
       "exchange": "BINANCE",
       "source": "binance-exchangeinfo",
       "sourceSymbol": "GIGADEVBUSDT",
       "binanceSymbol": "GIGADEVBUSDT",
+      "coingeckoId": "gigadevice-semiconductor-bstocks-tokenized-stock",
       "dataQuality": "generated"
     },
     {
@@ -6337,19 +6339,20 @@
     },
     {
       "symbol": "POPMARTB",
-      "name": "POPMARTB",
+      "name": "Pop Mart International Group (bStocks Tokenized Stock)",
       "type": "crypto",
       "market": "CRYPTO",
       "currency": "USDT",
       "unitLabel": "顆",
-      "priceSource": "manual",
+      "priceSource": "coingecko",
       "aliases": [
-        "POPMARTB"
+        "Pop Mart International Group (bStocks Tokenized Stock)"
       ],
       "exchange": "BINANCE",
       "source": "binance-exchangeinfo",
       "sourceSymbol": "POPMARTBUSDT",
       "binanceSymbol": "POPMARTBUSDT",
+      "coingeckoId": "pop-mart-international-group-bstocks-tokenized-stock",
       "dataQuality": "generated"
     },
     {
