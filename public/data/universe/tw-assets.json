@@ -2,13 +2,13 @@
   "version": 1,
   "market": "TW",
   "source": "twse-isin-listed-and-tpex-otc-securities",
-  "generatedAt": "2026-12-18T15:13:17.398730Z",
-  "count": 2259,
-  "twseCount": 1237,
+  "generatedAt": "2026-12-21T18:06:45.360494Z",
+  "count": 2260,
+  "twseCount": 1238,
   "tpexOtcCount": 1022,
   "tpexOtcSourceCount": 1022,
   "duplicateCount": 0,
-  "metadataEnrichedCount": 2259,
+  "metadataEnrichedCount": 2260,
   "classificationWarningCount": 0,
   "assets": [
     {
@@ -45065,6 +45065,28 @@
       "board": "main",
       "securityType": "stock",
       "classificationSource": "tpex_isin",
+      "classificationConfidence": "high"
+    },
+    {
+      "symbol": "7874",
+      "name": "禾碩康-KY",
+      "type": "taiwan_stock",
+      "market": "TW",
+      "currency": "TWD",
+      "unitLabel": "股",
+      "priceSource": "twse",
+      "aliases": [
+        "禾碩康-KY"
+      ],
+      "exchange": "TWSE",
+      "marketSegment": "listed",
+      "source": "twse-isin",
+      "sourceSymbol": "7874",
+      "isETF": false,
+      "dataQuality": "generated",
+      "board": "main",
+      "securityType": "stock",
+      "classificationSource": "twse_isin",
       "classificationConfidence": "high"
     },
     {
