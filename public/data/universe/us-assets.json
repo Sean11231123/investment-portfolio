@@ -2,10 +2,10 @@
   "version": 1,
   "market": "US",
   "source": "nasdaqtrader-symbol-directory",
-  "generatedAt": "2026-12-18T15:57:40.816872Z",
-  "count": 11396,
-  "stockCount": 5566,
-  "etfCount": 5830,
+  "generatedAt": "2026-12-21T19:29:20.250855Z",
+  "count": 11394,
+  "stockCount": 5563,
+  "etfCount": 5831,
   "skippedCount": 1916,
   "sourceFiles": [
     "nasdaqlisted.txt",
@@ -9319,6 +9319,24 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "ANGG",
+      "name": "SEI Ang Research Enhanced U.S. Large Cap Growth ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "SEI Ang Research Enhanced U.S. Large Cap Growth ETF"
+      ],
+      "exchange": "NASDAQ",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "ANGG",
+      "stooqSymbol": "angg.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "ANGH",
       "name": "Anghami Inc. - Ordinary Shares",
       "type": "us_stock",
@@ -9405,6 +9423,24 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "ANGU",
       "stooqSymbol": "angu.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "ANGV",
+      "name": "SEI Ang Research Enhanced U.S. Large Cap Value ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "SEI Ang Research Enhanced U.S. Large Cap Value ETF"
+      ],
+      "exchange": "NASDAQ",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "ANGV",
+      "stooqSymbol": "angv.us",
       "isETF": true,
       "dataQuality": "generated"
     },
@@ -24656,14 +24692,14 @@
     },
     {
       "symbol": "BOLD",
-      "name": "Boundless Bio, Inc. - Common Stock",
+      "name": "Serapha Bio, Inc. - Common Stock",
       "type": "us_stock",
       "market": "US",
       "currency": "USD",
       "unitLabel": "股",
       "priceSource": "us_static",
       "aliases": [
-        "Boundless Bio, Inc."
+        "Serapha Bio, Inc."
       ],
       "exchange": "NASDAQ",
       "source": "nasdaqtrader-symbol-directory",
@@ -34569,24 +34605,6 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "CHMG",
       "stooqSymbol": "chmg.us",
-      "isETF": false,
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "CHMI",
-      "name": "Cherry Hill Mortgage Investment Corporation Common Stock",
-      "type": "us_stock",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Cherry Hill Mortgage Investment Corporation Common Stock"
-      ],
-      "exchange": "NYSE",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "CHMI",
-      "stooqSymbol": "chmi.us",
       "isETF": false,
       "dataQuality": "generated"
     },
@@ -48686,14 +48704,14 @@
     },
     {
       "symbol": "DIVZ",
-      "name": "Polen Dividend Income ETF",
+      "name": "Pathfinder Quality Dividend ETF",
       "type": "us_etf",
       "market": "US",
       "currency": "USD",
       "unitLabel": "股",
       "priceSource": "us_static",
       "aliases": [
-        "Polen Dividend Income ETF"
+        "Pathfinder Quality Dividend ETF"
       ],
       "exchange": "NYSEARCA",
       "source": "nasdaqtrader-symbol-directory",
@@ -50230,6 +50248,24 @@
       "sourceSymbol": "DPZ",
       "stooqSymbol": "dpz.us",
       "isETF": false,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "DQDE",
+      "name": "FT Vest Nasdaq-100 Dual Directional Buffer ETF - December",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "FT Vest Nasdaq-100 Dual Directional Buffer ETF - December"
+      ],
+      "exchange": "BATS",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "DQDE",
+      "stooqSymbol": "dqde.us",
+      "isETF": true,
       "dataQuality": "generated"
     },
     {
@@ -76765,24 +76801,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "GLCR",
-      "name": "GlacierShares Nasdaq Iceland ETF",
-      "type": "us_etf",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "GlacierShares Nasdaq Iceland ETF"
-      ],
-      "exchange": "NASDAQ",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "GLCR",
-      "stooqSymbol": "glcr.us",
-      "isETF": true,
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "GLD",
       "name": "SPDR Gold Shares",
       "type": "us_etf",
@@ -90626,14 +90644,14 @@
     },
     {
       "symbol": "IDVZ",
-      "name": "Polen International Dividend Income Fund",
+      "name": "Pathfinder International Quality Dividend ETF",
       "type": "us_etf",
       "market": "US",
       "currency": "USD",
       "unitLabel": "股",
       "priceSource": "us_static",
       "aliases": [
-        "Polen International Dividend Income Fund"
+        "Pathfinder International Quality Dividend ETF"
       ],
       "exchange": "BATS",
       "source": "nasdaqtrader-symbol-directory",
@@ -106321,24 +106339,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "LAWR",
-      "name": "Robot Consulting Co., Ltd. - ADS",
-      "type": "us_stock",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Robot Consulting Co., Ltd. - ADS"
-      ],
-      "exchange": "NASDAQ",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "LAWR",
-      "stooqSymbol": "lawr.us",
-      "isETF": false,
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "LAZ",
       "name": "Lazard, Inc. Common Stock",
       "type": "us_stock",
@@ -116923,24 +116923,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "MKTX",
-      "name": "MarketAxess Holdings, Inc. - Common Stock",
-      "type": "us_stock",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "MarketAxess Holdings, Inc."
-      ],
-      "exchange": "NASDAQ",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "MKTX",
-      "stooqSymbol": "mktx.us",
-      "isETF": false,
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "MKZR",
       "name": "MacKenzie Realty Capital, Inc. - Common Stock",
       "type": "us_stock",
@@ -125798,14 +125780,14 @@
     },
     {
       "symbol": "NIVF",
-      "name": "NewGenIvf Group Limited - Class A Ordinary Shares",
+      "name": "NewGen Global Limited - Class A Ordinary Shares",
       "type": "us_stock",
       "market": "US",
       "currency": "USD",
       "unitLabel": "股",
       "priceSource": "us_static",
       "aliases": [
-        "NewGenIvf Group Limited - Class A Ordinary Shares"
+        "NewGen Global Limited - Class A Ordinary Shares"
       ],
       "exchange": "NASDAQ",
       "source": "nasdaqtrader-symbol-directory",
@@ -161150,16 +161132,16 @@
     },
     {
       "symbol": "SEPQ",
-      "name": "STF Tactical Growth & Income ETF",
+      "name": "Shelton Tactical Growth & Income ETF",
       "type": "us_etf",
       "market": "US",
       "currency": "USD",
       "unitLabel": "股",
       "priceSource": "us_static",
       "aliases": [
-        "STF Tactical Growth & Income ETF"
+        "Shelton Tactical Growth & Income ETF"
       ],
-      "exchange": "NASDAQ",
+      "exchange": "NYSEARCA",
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "SEPQ",
       "stooqSymbol": "sepq.us",
@@ -170384,14 +170366,14 @@
     },
     {
       "symbol": "SRV",
-      "name": "NXG Cushing Midstream Energy Fund Common Shares of Beneficial Interest",
+      "name": "NXG Cushing Energy Infrastructure Fund Common Shares of Beneficial Interest",
       "type": "us_stock",
       "market": "US",
       "currency": "USD",
       "unitLabel": "股",
       "priceSource": "us_static",
       "aliases": [
-        "NXG Cushing Midstream Energy Fund Common Shares of Beneficial Interest"
+        "NXG Cushing Energy Infrastructure Fund Common Shares of Beneficial Interest"
       ],
       "exchange": "NYSE",
       "source": "nasdaqtrader-symbol-directory",
@@ -183105,24 +183087,6 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "TUA",
       "stooqSymbol": "tua.us",
-      "isETF": true,
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "TUG",
-      "name": "STF Tactical Growth ETF",
-      "type": "us_etf",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "STF Tactical Growth ETF"
-      ],
-      "exchange": "NASDAQ",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "TUG",
-      "stooqSymbol": "tug.us",
       "isETF": true,
       "dataQuality": "generated"
     },
