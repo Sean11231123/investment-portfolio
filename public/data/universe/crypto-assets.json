@@ -2,11 +2,11 @@
   "version": 1,
   "market": "CRYPTO",
   "source": "binance-exchangeinfo-coingecko-list",
-  "generatedAt": "2026-12-18T16:15:58.643039Z",
+  "generatedAt": "2026-12-21T19:49:37.451410Z",
   "count": 531,
   "binanceCount": 531,
-  "coingeckoMatchedCount": 361,
-  "ambiguousCount": 164,
+  "coingeckoMatchedCount": 362,
+  "ambiguousCount": 163,
   "skippedCount": 3242,
   "assets": [
     {
@@ -1022,19 +1022,20 @@
     },
     {
       "symbol": "AUCTION",
-      "name": "AUCTION",
+      "name": "Bounce",
       "type": "crypto",
       "market": "CRYPTO",
       "currency": "USDT",
       "unitLabel": "顆",
-      "priceSource": "manual",
+      "priceSource": "coingecko",
       "aliases": [
-        "AUCTION"
+        "Bounce"
       ],
       "exchange": "BINANCE",
       "source": "binance-exchangeinfo",
       "sourceSymbol": "AUCTIONUSDT",
       "binanceSymbol": "AUCTIONUSDT",
+      "coingeckoId": "auction",
       "dataQuality": "generated"
     },
     {
