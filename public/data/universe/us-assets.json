@@ -2,11 +2,11 @@
   "version": 1,
   "market": "US",
   "source": "nasdaqtrader-symbol-directory",
-  "generatedAt": "2026-12-21T19:29:20.250855Z",
+  "generatedAt": "2026-12-22T17:15:57.027886Z",
   "count": 11394,
-  "stockCount": 5563,
-  "etfCount": 5831,
-  "skippedCount": 1916,
+  "stockCount": 5562,
+  "etfCount": 5832,
+  "skippedCount": 1915,
   "sourceFiles": [
     "nasdaqlisted.txt",
     "otherlisted.txt"
@@ -729,6 +729,24 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "AAT",
       "stooqSymbol": "aat.us",
+      "isETF": false,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "AATD",
+      "name": "Serapha Bio, Inc. - Common Stock",
+      "type": "us_stock",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Serapha Bio, Inc."
+      ],
+      "exchange": "NASDAQ",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "AATD",
+      "stooqSymbol": "aatd.us",
       "isETF": false,
       "dataQuality": "generated"
     },
@@ -24691,24 +24709,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "BOLD",
-      "name": "Serapha Bio, Inc. - Common Stock",
-      "type": "us_stock",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Serapha Bio, Inc."
-      ],
-      "exchange": "NASDAQ",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "BOLD",
-      "stooqSymbol": "bold.us",
-      "isETF": false,
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "BOLT",
       "name": "Bolt Biotherapeutics, Inc. - Common Stock",
       "type": "us_stock",
@@ -40675,24 +40675,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "CRIS",
-      "name": "Curis, Inc. - Common Stock",
-      "type": "us_stock",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Curis, Inc."
-      ],
-      "exchange": "NASDAQ",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "CRIS",
-      "stooqSymbol": "cris.us",
-      "isETF": false,
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "CRK",
       "name": "Comstock Resources, Inc. Common Stock",
       "type": "us_stock",
@@ -54841,6 +54823,24 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "EGGZ",
+      "name": "NestYield Active Treasury Income ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "NestYield Active Treasury Income ETF"
+      ],
+      "exchange": "NASDAQ",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "EGGZ",
+      "stooqSymbol": "eggz.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "EGHA",
       "name": "EGH Acquisition Corp. - Class A ordinary shares",
       "type": "us_stock",
@@ -57033,6 +57033,24 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "ENGS",
       "stooqSymbol": "engs.us",
+      "isETF": false,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "ENGY",
+      "name": "Expion Energy, Inc. - Common Stock",
+      "type": "us_stock",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Expion Energy, Inc."
+      ],
+      "exchange": "NASDAQ",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "ENGY",
+      "stooqSymbol": "engy.us",
       "isETF": false,
       "dataQuality": "generated"
     },
@@ -82414,24 +82432,6 @@
       "sourceSymbol": "HBIO",
       "stooqSymbol": "hbio.us",
       "isETF": false,
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "HBIT",
-      "name": "Hedgeye Hedged Bitcoin ETF",
-      "type": "us_etf",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Hedgeye Hedged Bitcoin ETF"
-      ],
-      "exchange": "NYSEARCA",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "HBIT",
-      "stooqSymbol": "hbit.us",
-      "isETF": true,
       "dataQuality": "generated"
     },
     {
@@ -137497,24 +137497,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "PCHI",
-      "name": "Polen High Income ETF",
-      "type": "us_etf",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Polen High Income ETF"
-      ],
-      "exchange": "NYSEARCA",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "PCHI",
-      "stooqSymbol": "pchi.us",
-      "isETF": true,
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "PCHX",
       "name": "State Street SPDR Nasdaq MyPaycheck ETF",
       "type": "us_etf",
@@ -179041,6 +179023,24 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "TMSD",
+      "name": "Thornburg Short Municipal Income ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Thornburg Short Municipal Income ETF"
+      ],
+      "exchange": "NYSEARCA",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "TMSD",
+      "stooqSymbol": "tmsd.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "TMSF",
       "name": "T. Rowe Price Multi-Sector Income ETF",
       "type": "us_etf",
@@ -179092,6 +179092,24 @@
       "sourceSymbol": "TMTS",
       "stooqSymbol": "tmts.us",
       "isETF": false,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "TMUN",
+      "name": "Thornburg Municipal Income ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Thornburg Municipal Income ETF"
+      ],
+      "exchange": "NYSEARCA",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "TMUN",
+      "stooqSymbol": "tmun.us",
+      "isETF": true,
       "dataQuality": "generated"
     },
     {
@@ -200817,24 +200835,6 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "XPOF",
       "stooqSymbol": "xpof.us",
-      "isETF": false,
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "XPON",
-      "name": "Expion Energy, Inc. - Common Stock",
-      "type": "us_stock",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Expion Energy, Inc."
-      ],
-      "exchange": "NASDAQ",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "XPON",
-      "stooqSymbol": "xpon.us",
       "isETF": false,
       "dataQuality": "generated"
     },
