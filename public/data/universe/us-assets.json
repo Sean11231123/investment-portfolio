@@ -2,11 +2,11 @@
   "version": 1,
   "market": "US",
   "source": "nasdaqtrader-symbol-directory",
-  "generatedAt": "2026-12-22T17:15:57.027886Z",
-  "count": 11394,
-  "stockCount": 5562,
-  "etfCount": 5832,
-  "skippedCount": 1915,
+  "generatedAt": "2026-12-23T16:52:45.038314Z",
+  "count": 11399,
+  "stockCount": 5561,
+  "etfCount": 5838,
+  "skippedCount": 1914,
   "sourceFiles": [
     "nasdaqlisted.txt",
     "otherlisted.txt"
@@ -35923,24 +35923,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "CLIM",
-      "name": "Climate Global - Climate Resilient REIT Index ETF",
-      "type": "us_etf",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Climate Global - Climate Resilient REIT Index ETF"
-      ],
-      "exchange": "NYSEARCA",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "CLIM",
-      "stooqSymbol": "clim.us",
-      "isETF": true,
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "CLIP",
       "name": "Global X 1-3 Month T-Bill ETF",
       "type": "us_etf",
@@ -41806,24 +41788,6 @@
       "sourceSymbol": "CSRE",
       "stooqSymbol": "csre.us",
       "isETF": true,
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "CSTE",
-      "name": "Caesarstone Ltd. - Ordinary Shares",
-      "type": "us_stock",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Caesarstone Ltd. - Ordinary Shares"
-      ],
-      "exchange": "NASDAQ",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "CSTE",
-      "stooqSymbol": "cste.us",
-      "isETF": false,
       "dataQuality": "generated"
     },
     {
@@ -139658,14 +139622,14 @@
     },
     {
       "symbol": "PHOE",
-      "name": "Phoenix Asia Holdings Limited - Ordinary Shares",
+      "name": "Phoenix Asia Holdings Limited - Class A Ordinary Shares",
       "type": "us_stock",
       "market": "US",
       "currency": "USD",
       "unitLabel": "股",
       "priceSource": "us_static",
       "aliases": [
-        "Phoenix Asia Holdings Limited - Ordinary Shares"
+        "Phoenix Asia Holdings Limited - Class A Ordinary Shares"
       ],
       "exchange": "NASDAQ",
       "source": "nasdaqtrader-symbol-directory",
@@ -142318,6 +142282,24 @@
       "sourceSymbol": "POLE",
       "stooqSymbol": "pole.us",
       "isETF": false,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "POLS",
+      "name": "Quantify Quiver Political Capital ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Quantify Quiver Political Capital ETF"
+      ],
+      "exchange": "NYSEARCA",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "POLS",
+      "stooqSymbol": "pols.us",
+      "isETF": true,
       "dataQuality": "generated"
     },
     {
@@ -148096,6 +148078,42 @@
       "sourceSymbol": "QNC",
       "stooqSymbol": "qnc.us",
       "isETF": false,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "QNDB",
+      "name": "State Street Nasdaq 100 Laddered 10% Buffer ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "State Street Nasdaq 100 Laddered 10% Buffer ETF"
+      ],
+      "exchange": "NASDAQ",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "QNDB",
+      "stooqSymbol": "qndb.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "QNDP",
+      "name": "State Street Nasdaq Equity Premium Yield ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "State Street Nasdaq Equity Premium Yield ETF"
+      ],
+      "exchange": "NASDAQ",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "QNDP",
+      "stooqSymbol": "qndp.us",
+      "isETF": true,
       "dataQuality": "generated"
     },
     {
@@ -163166,14 +163184,14 @@
     },
     {
       "symbol": "SILO",
-      "name": "Silo Pharma, Inc. - Common Stock",
+      "name": "Silo Innovations, Inc. - Common Stock",
       "type": "us_stock",
       "market": "US",
       "currency": "USD",
       "unitLabel": "股",
       "priceSource": "us_static",
       "aliases": [
-        "Silo Pharma, Inc."
+        "Silo Innovations, Inc."
       ],
       "exchange": "NASDAQ",
       "source": "nasdaqtrader-symbol-directory",
@@ -169627,6 +169645,24 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "SPYB",
+      "name": "State Street S&P 500 Laddered 10% Buffer ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "State Street S&P 500 Laddered 10% Buffer ETF"
+      ],
+      "exchange": "NYSEARCA",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "SPYB",
+      "stooqSymbol": "spyb.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "SPYC",
       "name": "Simplify US Equity PLUS Convexity ETF",
       "type": "us_etf",
@@ -169731,6 +169767,24 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "SPYM",
       "stooqSymbol": "spym.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "SPYP",
+      "name": "State Street US Equity Premium Yield ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "State Street US Equity Premium Yield ETF"
+      ],
+      "exchange": "NYSEARCA",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "SPYP",
+      "stooqSymbol": "spyp.us",
       "isETF": true,
       "dataQuality": "generated"
     },
@@ -178897,6 +178951,24 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "TMKR",
+      "name": "TIME Korea Active ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "TIME Korea Active ETF"
+      ],
+      "exchange": "NYSEARCA",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "TMKR",
+      "stooqSymbol": "tmkr.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "TMLP",
       "name": "Tortoise MLP ETF",
       "type": "us_etf",
@@ -179002,6 +179074,24 @@
       "sourceSymbol": "TMQ",
       "stooqSymbol": "tmq.us",
       "isETF": false,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "TMQQ",
+      "name": "TIME Nasdaq Active ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "TIME Nasdaq Active ETF"
+      ],
+      "exchange": "NYSEARCA",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "TMQQ",
+      "stooqSymbol": "tmqq.us",
+      "isETF": true,
       "dataQuality": "generated"
     },
     {
