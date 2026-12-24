@@ -2,11 +2,11 @@
   "version": 1,
   "market": "CRYPTO",
   "source": "binance-exchangeinfo-coingecko-list",
-  "generatedAt": "2026-12-23T17:21:17.759048Z",
+  "generatedAt": "2026-12-24T17:16:45.392011Z",
   "count": 530,
   "binanceCount": 530,
-  "coingeckoMatchedCount": 359,
-  "ambiguousCount": 163,
+  "coingeckoMatchedCount": 363,
+  "ambiguousCount": 162,
   "skippedCount": 3246,
   "assets": [
     {
@@ -4630,19 +4630,20 @@
     },
     {
       "symbol": "KUAISHOUB",
-      "name": "KUAISHOUB",
+      "name": "Kuaishou Technology (bStocks Tokenized Stock)",
       "type": "crypto",
       "market": "CRYPTO",
       "currency": "USDT",
       "unitLabel": "顆",
-      "priceSource": "manual",
+      "priceSource": "coingecko",
       "aliases": [
-        "KUAISHOUB"
+        "Kuaishou Technology (bStocks Tokenized Stock)"
       ],
       "exchange": "BINANCE",
       "source": "binance-exchangeinfo",
       "sourceSymbol": "KUAISHOUBUSDT",
       "binanceSymbol": "KUAISHOUBUSDT",
+      "coingeckoId": "kuaishou-technology-bstocks-tokenized-stock",
       "dataQuality": "generated"
     },
     {
@@ -5120,19 +5121,20 @@
     },
     {
       "symbol": "MEITUANB",
-      "name": "MEITUANB",
+      "name": "Meituan (bStocks Tokenized Stock)",
       "type": "crypto",
       "market": "CRYPTO",
       "currency": "USDT",
       "unitLabel": "顆",
-      "priceSource": "manual",
+      "priceSource": "coingecko",
       "aliases": [
-        "MEITUANB"
+        "Meituan (bStocks Tokenized Stock)"
       ],
       "exchange": "BINANCE",
       "source": "binance-exchangeinfo",
       "sourceSymbol": "MEITUANBUSDT",
       "binanceSymbol": "MEITUANBUSDT",
+      "coingeckoId": "meituan-bstocks-tokenized-stock",
       "dataQuality": "generated"
     },
     {
@@ -5791,19 +5793,20 @@
     },
     {
       "symbol": "NVDLB",
-      "name": "NVDLB",
+      "name": "GraniteShares 2x Long NVDA ETF (bStocks Tokenized Stock)",
       "type": "crypto",
       "market": "CRYPTO",
       "currency": "USDT",
       "unitLabel": "顆",
-      "priceSource": "manual",
+      "priceSource": "coingecko",
       "aliases": [
-        "NVDLB"
+        "GraniteShares 2x Long NVDA ETF (bStocks Tokenized Stock)"
       ],
       "exchange": "BINANCE",
       "source": "binance-exchangeinfo",
       "sourceSymbol": "NVDLBUSDT",
       "binanceSymbol": "NVDLBUSDT",
+      "coingeckoId": "graniteshares-2x-long-nvda-etf-bstocks-tokenized-stock",
       "dataQuality": "generated"
     },
     {
@@ -8874,7 +8877,7 @@
       "market": "CRYPTO",
       "currency": "USDT",
       "unitLabel": "顆",
-      "priceSource": "manual",
+      "priceSource": "coingecko",
       "aliases": [
         "WOO"
       ],
@@ -8882,6 +8885,7 @@
       "source": "binance-exchangeinfo",
       "sourceSymbol": "WOOUSDT",
       "binanceSymbol": "WOOUSDT",
+      "coingeckoId": "woo-network",
       "dataQuality": "generated"
     },
     {
