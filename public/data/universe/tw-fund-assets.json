@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T18:07:15.323Z",
+  "generatedAt": "2026-12-24T15:51:29.818Z",
   "source": "SITCA",
   "sourceUrl": "https://www.sitca.org.tw/MemberK0000/F/03/nav.csv",
   "market": "TW",
   "segment": "domestic_fund",
-  "count": 2101,
+  "count": 2104,
   "assets": [
     {
       "symbol": "TW_FUND_00512527_TWD_AH22_00957B",
@@ -1407,6 +1407,29 @@
       "aliases": [
         "第一金投信",
         "00724938E"
+      ],
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "TW_FUND_00741021_TWD_AH21_009838",
+      "name": "第一金全球加密科技ETF基金",
+      "type": "taiwan_fund",
+      "market": "TW",
+      "currency": "TWD",
+      "unitLabel": "單位",
+      "priceSource": "fund_nav_tw",
+      "exchange": "SITCA",
+      "marketSegment": "fund",
+      "source": "sitca-nav",
+      "sourceSymbol": "DIE08",
+      "fundCode": "DIE08",
+      "fundTaxId": "00741021",
+      "issuer": "第一金投信",
+      "fundTypeCode": "AH21",
+      "beneficiaryCertificateCode": "009838",
+      "aliases": [
+        "第一金投信",
+        "00741021"
       ],
       "dataQuality": "generated"
     },
@@ -3155,6 +3178,29 @@
       "aliases": [
         "滙豐投信",
         "00682557D"
+      ],
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "TW_FUND_00740297_TWD_AL11_00427A",
+      "name": "匯豐PLUS台灣AI動能主動式ETF基金",
+      "type": "taiwan_fund",
+      "market": "TW",
+      "currency": "TWD",
+      "unitLabel": "單位",
+      "priceSource": "fund_nav_tw",
+      "exchange": "SITCA",
+      "marketSegment": "fund",
+      "source": "sitca-nav",
+      "sourceSymbol": "DDA01",
+      "fundCode": "DDA01",
+      "fundTaxId": "00740297",
+      "issuer": "滙豐投信",
+      "fundTypeCode": "AL11",
+      "beneficiaryCertificateCode": "00427A",
+      "aliases": [
+        "滙豐投信",
+        "00740297"
       ],
       "dataQuality": "generated"
     },
@@ -11094,8 +11140,8 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "TW_FUND_77537493_TWD_AA1_T0901Y",
-      "name": "統一統信基金",
+      "symbol": "TW_FUND_77537493A_TWD_AA1_T0901Y",
+      "name": "統一統信基金-A類型",
       "type": "taiwan_fund",
       "market": "TW",
       "currency": "TWD",
@@ -11106,13 +11152,36 @@
       "source": "sitca-nav",
       "sourceSymbol": "DDO09",
       "fundCode": "DDO09",
-      "fundTaxId": "77537493",
+      "fundTaxId": "77537493A",
       "issuer": "統一投信",
       "fundTypeCode": "AA1",
       "beneficiaryCertificateCode": "T0901Y",
       "aliases": [
         "統一投信",
-        "77537493"
+        "77537493A"
+      ],
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "TW_FUND_77537493B_TWD_AA1",
+      "name": "統一統信基金-TISA類型",
+      "type": "taiwan_fund",
+      "market": "TW",
+      "currency": "TWD",
+      "unitLabel": "單位",
+      "priceSource": "fund_nav_tw",
+      "exchange": "SITCA",
+      "marketSegment": "fund",
+      "source": "sitca-nav",
+      "sourceSymbol": "DDO33",
+      "fundCode": "DDO33",
+      "fundTaxId": "77537493B",
+      "issuer": "統一投信",
+      "fundTypeCode": "AA1",
+      "beneficiaryCertificateCode": "",
+      "aliases": [
+        "統一投信",
+        "77537493B"
       ],
       "dataQuality": "generated"
     },
@@ -11159,6 +11228,29 @@
       "aliases": [
         "統一投信",
         "81581724B"
+      ],
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "TW_FUND_81581724C_TWD_AA1",
+      "name": "統一經建基金-TISA類型",
+      "type": "taiwan_fund",
+      "market": "TW",
+      "currency": "TWD",
+      "unitLabel": "單位",
+      "priceSource": "fund_nav_tw",
+      "exchange": "SITCA",
+      "marketSegment": "fund",
+      "source": "sitca-nav",
+      "sourceSymbol": "DDO34",
+      "fundCode": "DDO34",
+      "fundTaxId": "81581724C",
+      "issuer": "統一投信",
+      "fundTypeCode": "AA1",
+      "beneficiaryCertificateCode": "",
+      "aliases": [
+        "統一投信",
+        "81581724C"
       ],
       "dataQuality": "generated"
     },
@@ -24982,29 +25074,6 @@
       "aliases": [
         "復華投信",
         "88399314"
-      ],
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "TW_FUND_93151066_TWD_AC21_T22C7Y",
-      "name": "復華三至八年機動到期A級債券台幣基金",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIO79",
-      "fundCode": "DIO79",
-      "fundTaxId": "93151066",
-      "issuer": "復華投信",
-      "fundTypeCode": "AC21",
-      "beneficiaryCertificateCode": "T22C7Y",
-      "aliases": [
-        "復華投信",
-        "93151066"
       ],
       "dataQuality": "generated"
     },
