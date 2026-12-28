@@ -2,11 +2,11 @@
   "version": 1,
   "market": "US",
   "source": "nasdaqtrader-symbol-directory",
-  "generatedAt": "2026-12-24T16:52:03.026803Z",
+  "generatedAt": "2026-12-28T20:21:35.681510Z",
   "count": 11390,
-  "stockCount": 5558,
-  "etfCount": 5832,
-  "skippedCount": 1914,
+  "stockCount": 5559,
+  "etfCount": 5831,
+  "skippedCount": 1911,
   "sourceFiles": [
     "nasdaqlisted.txt",
     "otherlisted.txt"
@@ -15962,14 +15962,14 @@
     },
     {
       "symbol": "AWP",
-      "name": "abrdn Global Premier Properties Fund Common Shares of Beneficial Interest",
+      "name": "Aberdeen World Property Fund Common Shares of Beneficial Interest",
       "type": "us_stock",
       "market": "US",
       "currency": "USD",
       "unitLabel": "股",
       "priceSource": "us_static",
       "aliases": [
-        "abrdn Global Premier Properties Fund Common Shares of Beneficial Interest"
+        "Aberdeen World Property Fund Common Shares of Beneficial Interest"
       ],
       "exchange": "NYSE",
       "source": "nasdaqtrader-symbol-directory",
@@ -16119,6 +16119,24 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "AXIN",
       "stooqSymbol": "axin.us",
+      "isETF": false,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "AXMVV",
+      "name": "Axiom Solutions International, Inc. - Common Stock When Issued",
+      "type": "us_stock",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Axiom Solutions International, Inc. - Common Stock When Issued"
+      ],
+      "exchange": "NASDAQ",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "AXMVV",
+      "stooqSymbol": "axmvv.us",
       "isETF": false,
       "dataQuality": "generated"
     },
@@ -46111,24 +46129,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "DEEP",
-      "name": "Acquirers Small and Micro Deep Value ETF",
-      "type": "us_etf",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Acquirers Small and Micro Deep Value ETF"
-      ],
-      "exchange": "NYSEARCA",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "DEEP",
-      "stooqSymbol": "deep.us",
-      "isETF": true,
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "DEFR",
       "name": "Aptus Deferred Income ETF",
       "type": "us_etf",
@@ -67239,6 +67239,24 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "FLEX",
       "stooqSymbol": "flex.us",
+      "isETF": false,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "FLEXV",
+      "name": "Flex Ltd. - Ex Distribution When Issued Ordinary Shares",
+      "type": "us_stock",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Flex Ltd. - Ex Distribution When Issued Ordinary Shares"
+      ],
+      "exchange": "NASDAQ",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "FLEXV",
+      "stooqSymbol": "flexv.us",
       "isETF": false,
       "dataQuality": "generated"
     },
@@ -120901,6 +120919,24 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "MTXL",
+      "name": "Eos SENOLYTIX, Inc. - Common Stock",
+      "type": "us_stock",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Eos SENOLYTIX, Inc."
+      ],
+      "exchange": "NASDAQ",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "MTXL",
+      "stooqSymbol": "mtxl.us",
+      "isETF": false,
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "MTZ",
       "name": "MasTec, Inc. Common Stock",
       "type": "us_stock",
@@ -145432,24 +145468,6 @@
       "sourceSymbol": "PUL",
       "stooqSymbol": "pul.us",
       "isETF": true,
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "PULM",
-      "name": "Pulmatrix, Inc. - Common Stock",
-      "type": "us_stock",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Pulmatrix, Inc."
-      ],
-      "exchange": "NASDAQ",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "PULM",
-      "stooqSymbol": "pulm.us",
-      "isETF": false,
       "dataQuality": "generated"
     },
     {
@@ -186241,24 +186259,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "UPLD",
-      "name": "Upland Software, Inc. - Common Stock",
-      "type": "us_stock",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Upland Software, Inc."
-      ],
-      "exchange": "NASDAQ",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "UPLD",
-      "stooqSymbol": "upld.us",
-      "isETF": false,
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "UPLT",
       "name": "ProShares Ultra Platinum K-1 Free ETF",
       "type": "us_etf",
@@ -200984,14 +200984,14 @@
     },
     {
       "symbol": "XRPI",
-      "name": "Volatility Shares Trust XRP ETF",
+      "name": "XRP ETF",
       "type": "us_etf",
       "market": "US",
       "currency": "USD",
       "unitLabel": "股",
       "priceSource": "us_static",
       "aliases": [
-        "Volatility Shares Trust XRP ETF"
+        "XRP ETF"
       ],
       "exchange": "NASDAQ",
       "source": "nasdaqtrader-symbol-directory",
