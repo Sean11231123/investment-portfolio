@@ -2,13 +2,13 @@
   "version": 1,
   "market": "TW",
   "source": "twse-isin-listed-and-tpex-otc-securities",
-  "generatedAt": "2026-12-24T15:51:05.640589Z",
-  "count": 2260,
+  "generatedAt": "2026-12-28T19:19:48.478246Z",
+  "count": 2263,
   "twseCount": 1238,
-  "tpexOtcCount": 1022,
-  "tpexOtcSourceCount": 1022,
+  "tpexOtcCount": 1025,
+  "tpexOtcSourceCount": 1025,
   "duplicateCount": 0,
-  "metadataEnrichedCount": 2260,
+  "metadataEnrichedCount": 2263,
   "classificationWarningCount": 0,
   "assets": [
     {
@@ -39458,6 +39458,28 @@
       "classificationConfidence": "high"
     },
     {
+      "symbol": "6599",
+      "name": "普達系統",
+      "type": "taiwan_stock",
+      "market": "TW",
+      "currency": "TWD",
+      "unitLabel": "股",
+      "priceSource": "tpex_otc",
+      "aliases": [
+        "普達系統"
+      ],
+      "exchange": "TPEX",
+      "marketSegment": "otc",
+      "source": "tpex-isin",
+      "sourceSymbol": "6599",
+      "isETF": false,
+      "dataQuality": "generated",
+      "board": "main",
+      "securityType": "stock",
+      "classificationSource": "tpex_isin",
+      "classificationConfidence": "high"
+    },
+    {
       "symbol": "6603",
       "name": "富強鑫",
       "type": "taiwan_stock",
@@ -44210,6 +44232,28 @@
       "classificationConfidence": "high"
     },
     {
+      "symbol": "7762",
+      "name": "吉晟生",
+      "type": "taiwan_stock",
+      "market": "TW",
+      "currency": "TWD",
+      "unitLabel": "股",
+      "priceSource": "tpex_otc",
+      "aliases": [
+        "吉晟生"
+      ],
+      "exchange": "TPEX",
+      "marketSegment": "otc",
+      "source": "tpex-isin",
+      "sourceSymbol": "7762",
+      "isETF": false,
+      "dataQuality": "generated",
+      "board": "main",
+      "securityType": "stock",
+      "classificationSource": "tpex_isin",
+      "classificationConfidence": "high"
+    },
+    {
       "symbol": "7765",
       "name": "中華資安",
       "type": "taiwan_stock",
@@ -45087,6 +45131,28 @@
       "board": "main",
       "securityType": "stock",
       "classificationSource": "twse_isin",
+      "classificationConfidence": "high"
+    },
+    {
+      "symbol": "7881",
+      "name": "科明",
+      "type": "taiwan_stock",
+      "market": "TW",
+      "currency": "TWD",
+      "unitLabel": "股",
+      "priceSource": "tpex_otc",
+      "aliases": [
+        "科明"
+      ],
+      "exchange": "TPEX",
+      "marketSegment": "otc",
+      "source": "tpex-isin",
+      "sourceSymbol": "7881",
+      "isETF": false,
+      "dataQuality": "generated",
+      "board": "main",
+      "securityType": "stock",
+      "classificationSource": "tpex_isin",
       "classificationConfidence": "high"
     },
     {

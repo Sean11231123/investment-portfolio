@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T15:51:29.818Z",
+  "generatedAt": "2026-12-28T19:20:29.967Z",
   "source": "SITCA",
   "sourceUrl": "https://www.sitca.org.tw/MemberK0000/F/03/nav.csv",
   "market": "TW",
   "segment": "domestic_fund",
-  "count": 2104,
+  "count": 2032,
   "assets": [
     {
       "symbol": "TW_FUND_00512527_TWD_AH22_00957B",
@@ -4769,52 +4769,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "TW_FUND_26203846_TWD_AI2_T0587Y",
-      "name": "元大印尼指數基金",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIO39",
-      "fundCode": "DIO39",
-      "fundTaxId": "26203846",
-      "issuer": "元大投信",
-      "fundTypeCode": "AI2",
-      "beneficiaryCertificateCode": "T0587Y",
-      "aliases": [
-        "元大投信",
-        "26203846"
-      ],
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "TW_FUND_26203851_TWD_AI2_T0585Y",
-      "name": "元大巴西指數基金",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIO37",
-      "fundCode": "DIO37",
-      "fundTaxId": "26203851",
-      "issuer": "元大投信",
-      "fundTypeCode": "AI2",
-      "beneficiaryCertificateCode": "T0585Y",
-      "aliases": [
-        "元大投信",
-        "26203851"
-      ],
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "TW_FUND_26282102_TWD_AH11_006201",
       "name": "元大富櫃50基金",
       "type": "taiwan_fund",
@@ -5064,52 +5018,6 @@
       "aliases": [
         "元大投信",
         "42307684B"
-      ],
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "TW_FUND_42321314A_TWD_AC21_T0598A",
-      "name": "元大新興印尼機會債券基金-新台幣A類型不配息",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIO56",
-      "fundCode": "DIO56",
-      "fundTaxId": "42321314A",
-      "issuer": "元大投信",
-      "fundTypeCode": "AC21",
-      "beneficiaryCertificateCode": "T0598A",
-      "aliases": [
-        "元大投信",
-        "42321314A"
-      ],
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "TW_FUND_42321314B_TWD_AC21_T0598B",
-      "name": "元大新興印尼機會債券基金-新台幣B類型配息",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIO57",
-      "fundCode": "DIO57",
-      "fundTaxId": "42321314B",
-      "issuer": "元大投信",
-      "fundTypeCode": "AC21",
-      "beneficiaryCertificateCode": "T0598B",
-      "aliases": [
-        "元大投信",
-        "42321314B"
       ],
       "dataQuality": "generated"
     },
@@ -7966,29 +7874,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "TW_FUND_25633559_TWD_AA2_T0736Y",
-      "name": "瀚亞巴西基金",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DFO04",
-      "fundCode": "DFO04",
-      "fundTaxId": "25633559",
-      "issuer": "瀚亞投信",
-      "fundTypeCode": "AA2",
-      "beneficiaryCertificateCode": "T0736Y",
-      "aliases": [
-        "瀚亞投信",
-        "25633559"
-      ],
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "TW_FUND_26257384A_TWD_AC23_T0737A",
       "name": "瀚亞全球非投資等級債券基金A類型-新臺幣",
       "type": "taiwan_fund",
@@ -9342,29 +9227,6 @@
       "aliases": [
         "玉山投信",
         "20089122"
-      ],
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "TW_FUND_25674811_TWD_AA2_T0830Y",
-      "name": "玉山拉丁美洲基金",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIO18",
-      "fundCode": "DIO18",
-      "fundTaxId": "25674811",
-      "issuer": "玉山投信",
-      "fundTypeCode": "AA2",
-      "beneficiaryCertificateCode": "T0830Y",
-      "aliases": [
-        "玉山投信",
-        "25674811"
       ],
       "dataQuality": "generated"
     },
@@ -10933,6 +10795,29 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "TW_FUND_42539805G_TWD_AJ2",
+      "name": "統一全球動態多重資產基金-TISA類型",
+      "type": "taiwan_fund",
+      "market": "TW",
+      "currency": "TWD",
+      "unitLabel": "單位",
+      "priceSource": "fund_nav_tw",
+      "exchange": "SITCA",
+      "marketSegment": "fund",
+      "source": "sitca-nav",
+      "sourceSymbol": "DIO41",
+      "fundCode": "DIO41",
+      "fundTaxId": "42539805G",
+      "issuer": "統一投信",
+      "fundTypeCode": "AJ2",
+      "beneficiaryCertificateCode": "",
+      "aliases": [
+        "統一投信",
+        "42539805G"
+      ],
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "TW_FUND_48783925_TWD_AE22_T0920Y",
       "name": "統一全球債券組合基金",
       "type": "taiwan_fund",
@@ -11435,29 +11320,6 @@
       "aliases": [
         "統一投信",
         "97977878"
-      ],
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "TW_FUND_00515854_TWD_AJ1_T2075Y",
-      "name": "富邦台灣優質多重資產基金",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DDO48",
-      "fundCode": "DDO48",
-      "fundTaxId": "00515854",
-      "issuer": "富邦投信",
-      "fundTypeCode": "AJ1",
-      "beneficiaryCertificateCode": "T2075Y",
-      "aliases": [
-        "富邦投信",
-        "00515854"
       ],
       "dataQuality": "generated"
     },
@@ -13049,29 +12911,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "TW_FUND_42529243_TWD_AH21_00709",
-      "name": "富邦富時歐洲ETF基金",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIE22",
-      "fundCode": "DIE22",
-      "fundTaxId": "42529243",
-      "issuer": "富邦投信",
-      "fundTypeCode": "AH21",
-      "beneficiaryCertificateCode": "00709",
-      "aliases": [
-        "富邦投信",
-        "42529243"
-      ],
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "TW_FUND_42546448_TWD_AH21_00717",
       "name": "富邦標普美國特別股ETF基金",
       "type": "taiwan_fund",
@@ -14613,29 +14452,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "TW_FUND_00735920_TWD_AL21_00422A",
-      "name": "摩根收益傘型基金之摩根歐洲鑫收益主動式ETF基金",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIA03",
-      "fundCode": "DIA03",
-      "fundTaxId": "00735920",
-      "issuer": "摩根投信",
-      "fundTypeCode": "AL21",
-      "beneficiaryCertificateCode": "00422A",
-      "aliases": [
-        "摩根投信",
-        "00735920"
-      ],
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "TW_FUND_01032162_TWD_AA1_T1102Y",
       "name": "摩根台灣增長基金",
       "type": "taiwan_fund",
@@ -14816,29 +14632,6 @@
       "aliases": [
         "摩根投信",
         "21704027B"
-      ],
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "TW_FUND_25627402_TWD_AA2_T1134Y",
-      "name": "摩根中國亮點基金",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIO22",
-      "fundCode": "DIO22",
-      "fundTaxId": "25627402",
-      "issuer": "摩根投信",
-      "fundTypeCode": "AA2",
-      "beneficiaryCertificateCode": "T1134Y",
-      "aliases": [
-        "摩根投信",
-        "25627402"
       ],
       "dataQuality": "generated"
     },
@@ -15211,52 +15004,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "TW_FUND_42299565A_TWD_AB2_T1148A",
-      "name": "摩根新興雙利平衡基金-累積型",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIO46",
-      "fundCode": "DIO46",
-      "fundTaxId": "42299565A",
-      "issuer": "摩根投信",
-      "fundTypeCode": "AB2",
-      "beneficiaryCertificateCode": "T1148A",
-      "aliases": [
-        "摩根投信",
-        "42299565A"
-      ],
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "TW_FUND_42299565B_TWD_AB2_T1148B",
-      "name": "摩根新興雙利平衡基金-月配息型",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIO47",
-      "fundCode": "DIO47",
-      "fundTaxId": "42299565B",
-      "issuer": "摩根投信",
-      "fundTypeCode": "AB2",
-      "beneficiaryCertificateCode": "T1148B",
-      "aliases": [
-        "摩根投信",
-        "42299565B"
-      ],
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "TW_FUND_42319892A_TWD_AB2_T1150A",
       "name": "摩根中國雙息平衡基金-累積型",
       "type": "taiwan_fund",
@@ -15483,52 +15230,6 @@
       "aliases": [
         "摩根投信",
         "48974190"
-      ],
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "TW_FUND_73980092A_TWD_AA2_T1110Y",
-      "name": "摩根大歐洲基金-累積型",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DFO03",
-      "fundCode": "DFO03",
-      "fundTaxId": "73980092A",
-      "issuer": "摩根投信",
-      "fundTypeCode": "AA2",
-      "beneficiaryCertificateCode": "T1110Y",
-      "aliases": [
-        "摩根投信",
-        "73980092A"
-      ],
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "TW_FUND_73980092B_TWD_AA2_T1110A",
-      "name": "摩根大歐洲基金-數位型",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DFO04",
-      "fundCode": "DFO04",
-      "fundTaxId": "73980092B",
-      "issuer": "摩根投信",
-      "fundTypeCode": "AA2",
-      "beneficiaryCertificateCode": "T1110A",
-      "aliases": [
-        "摩根投信",
-        "73980092B"
       ],
       "dataQuality": "generated"
     },
@@ -16453,52 +16154,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "TW_FUND_88126031A_TWD_AE22_T1509A",
-      "name": "瑞銀精選債券收益組合基金 (台幣) A 類型 (累積)",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIO55",
-      "fundCode": "DIO55",
-      "fundTaxId": "88126031A",
-      "issuer": "瑞銀投信",
-      "fundTypeCode": "AE22",
-      "beneficiaryCertificateCode": "T1509A",
-      "aliases": [
-        "瑞銀投信",
-        "88126031A"
-      ],
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "TW_FUND_88126031B_TWD_AE22_T1509B",
-      "name": "瑞銀精選債券收益組合基金 (台幣) B 類型 (月配息)",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIO56",
-      "fundCode": "DIO56",
-      "fundTaxId": "88126031B",
-      "issuer": "瑞銀投信",
-      "fundTypeCode": "AE22",
-      "beneficiaryCertificateCode": "T1509B",
-      "aliases": [
-        "瑞銀投信",
-        "88126031B"
-      ],
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "TW_FUND_88170893A_TWD_AC21_T1510A",
       "name": "瑞銀2027年到期優選新興市場債券基金 (台幣) A 類型 (累積)",
       "type": "taiwan_fund",
@@ -16541,75 +16196,6 @@
       "aliases": [
         "瑞銀投信",
         "88170893B"
-      ],
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "TW_FUND_88331455A_TWD_AE23_T1511A",
-      "name": "瑞銀全球永續組合基金(台幣) A 類型 (累積)",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIO72",
-      "fundCode": "DIO72",
-      "fundTaxId": "88331455A",
-      "issuer": "瑞銀投信",
-      "fundTypeCode": "AE23",
-      "beneficiaryCertificateCode": "T1511A",
-      "aliases": [
-        "瑞銀投信",
-        "88331455A"
-      ],
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "TW_FUND_88331455B_TWD_AE23_T1511B",
-      "name": "瑞銀全球永續組合基金(台幣) B 類型 (月配息)",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIO73",
-      "fundCode": "DIO73",
-      "fundTaxId": "88331455B",
-      "issuer": "瑞銀投信",
-      "fundTypeCode": "AE23",
-      "beneficiaryCertificateCode": "T1511B",
-      "aliases": [
-        "瑞銀投信",
-        "88331455B"
-      ],
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "TW_FUND_88331455C_TWD_AE23_T1511C",
-      "name": "瑞銀全球永續組合基金(台幣) NB 類型 (月配息)",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIO74",
-      "fundCode": "DIO74",
-      "fundTaxId": "88331455C",
-      "issuer": "瑞銀投信",
-      "fundTypeCode": "AE23",
-      "beneficiaryCertificateCode": "T1511C",
-      "aliases": [
-        "瑞銀投信",
-        "88331455C"
       ],
       "dataQuality": "generated"
     },
@@ -18726,121 +18312,6 @@
       "aliases": [
         "群益投信",
         "76317128I"
-      ],
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "TW_FUND_76317197A_TWD_AE22_T1671A",
-      "name": "群益全民安穩樂退組合基金A(累積型－新臺幣)",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIOI2",
-      "fundCode": "DIOI2",
-      "fundTaxId": "76317197A",
-      "issuer": "群益投信",
-      "fundTypeCode": "AE22",
-      "beneficiaryCertificateCode": "T1671A",
-      "aliases": [
-        "群益投信",
-        "76317197A"
-      ],
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "TW_FUND_76317197B_TWD_AE22_T1671B",
-      "name": "群益全民安穩樂退組合基金B(月配型－新臺幣)",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIOI3",
-      "fundCode": "DIOI3",
-      "fundTaxId": "76317197B",
-      "issuer": "群益投信",
-      "fundTypeCode": "AE22",
-      "beneficiaryCertificateCode": "T1671B",
-      "aliases": [
-        "群益投信",
-        "76317197B"
-      ],
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "TW_FUND_76317197C_TWD_AE22_T1671C",
-      "name": "群益全民安穩樂退組合基金NB(月配型－新臺幣)",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIOI4",
-      "fundCode": "DIOI4",
-      "fundTaxId": "76317197C",
-      "issuer": "群益投信",
-      "fundTypeCode": "AE22",
-      "beneficiaryCertificateCode": "T1671C",
-      "aliases": [
-        "群益投信",
-        "76317197C"
-      ],
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "TW_FUND_76317197D_TWD_AE22_T1671D",
-      "name": "群益全民安穩樂退組合基金P(累積型－新臺幣)",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIOI5",
-      "fundCode": "DIOI5",
-      "fundTaxId": "76317197D",
-      "issuer": "群益投信",
-      "fundTypeCode": "AE22",
-      "beneficiaryCertificateCode": "T1671D",
-      "aliases": [
-        "群益投信",
-        "76317197D"
-      ],
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "TW_FUND_76317197H_TWD_AE22_T1671H",
-      "name": "群益全民安穩樂退組合基金R(累積型－新臺幣)",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIOM2",
-      "fundCode": "DIOM2",
-      "fundTaxId": "76317197H",
-      "issuer": "群益投信",
-      "fundTypeCode": "AE22",
-      "beneficiaryCertificateCode": "T1671H",
-      "aliases": [
-        "群益投信",
-        "76317197H"
       ],
       "dataQuality": "generated"
     },
@@ -22088,29 +21559,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "TW_FUND_48807089_TWD_AA2_T2107Y",
-      "name": "大都會拉丁美洲基金",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIO05",
-      "fundCode": "DIO05",
-      "fundTaxId": "48807089",
-      "issuer": "大都會投信",
-      "fundTypeCode": "AA2",
-      "beneficiaryCertificateCode": "T2107Y",
-      "aliases": [
-        "大都會投信",
-        "48807089"
-      ],
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "TW_FUND_48873398A_TWD_AC21_T2108A",
       "name": "大都會美國雙核心收益基金-A類型",
       "type": "taiwan_fund",
@@ -23445,29 +22893,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "TW_FUND_00664973_TWD_AL21_00998A",
-      "name": "復華全球金融股票入息主動式ETF基金",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIA01",
-      "fundCode": "DIA01",
-      "fundTaxId": "00664973",
-      "issuer": "復華投信",
-      "fundTypeCode": "AL21",
-      "beneficiaryCertificateCode": "00998A",
-      "aliases": [
-        "復華投信",
-        "00664973"
-      ],
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "TW_FUND_00664988_TWD_AL22_00986D",
       "name": "復華全球金融債券入息主動式ETF基金",
       "type": "taiwan_fund",
@@ -23878,29 +23303,6 @@
       "aliases": [
         "復華投信",
         "25590496A"
-      ],
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "TW_FUND_25620891_TWD_AE23_T2265Y",
-      "name": "復華高益策略組合基金",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIO13",
-      "fundCode": "DIO13",
-      "fundTaxId": "25620891",
-      "issuer": "復華投信",
-      "fundTypeCode": "AE23",
-      "beneficiaryCertificateCode": "T2265Y",
-      "aliases": [
-        "復華投信",
-        "25620891"
       ],
       "dataQuality": "generated"
     },
@@ -24384,29 +23786,6 @@
       "aliases": [
         "復華投信",
         "48733658"
-      ],
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "TW_FUND_48782931_TWD_AE22_T2218Y",
-      "name": "復華全球債券組合基金",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIO05",
-      "fundCode": "DIO05",
-      "fundTaxId": "48782931",
-      "issuer": "復華投信",
-      "fundTypeCode": "AE22",
-      "beneficiaryCertificateCode": "T2218Y",
-      "aliases": [
-        "復華投信",
-        "48782931"
       ],
       "dataQuality": "generated"
     },
@@ -25189,29 +24568,6 @@
       "aliases": [
         "復華投信",
         "99607599"
-      ],
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "TW_FUND_99985163_TWD_AE23_T2215Y",
-      "name": "復華奧林匹克全球組合基金",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIO03",
-      "fundCode": "DIO03",
-      "fundTaxId": "99985163",
-      "issuer": "復華投信",
-      "fundTypeCode": "AE23",
-      "beneficiaryCertificateCode": "T2215Y",
-      "aliases": [
-        "復華投信",
-        "99985163"
       ],
       "dataQuality": "generated"
     },
@@ -28712,52 +28068,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "TW_FUND_75972033A_TWD_AC21_T4408A",
-      "name": "宏利澳洲優選債券收益基金A類型(新臺幣)",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIOP8",
-      "fundCode": "DIOP8",
-      "fundTaxId": "75972033A",
-      "issuer": "宏利投信",
-      "fundTypeCode": "AC21",
-      "beneficiaryCertificateCode": "T4408A",
-      "aliases": [
-        "宏利投信",
-        "75972033A"
-      ],
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "TW_FUND_75972033B_TWD_AC21_T4408B",
-      "name": "宏利澳洲優選債券收益基金B類型(新臺幣)",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIOP9",
-      "fundCode": "DIOP9",
-      "fundTaxId": "75972033B",
-      "issuer": "宏利投信",
-      "fundTypeCode": "AC21",
-      "beneficiaryCertificateCode": "T4408B",
-      "aliases": [
-        "宏利投信",
-        "75972033B"
-      ],
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "TW_FUND_76548280A_TWD_AC21_T2752A",
       "name": "宏利七年階梯到期新興市場債券基金A類型(台幣)",
       "type": "taiwan_fund",
@@ -29448,52 +28758,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "TW_FUND_42523043A_TWD_AE23_T3116A",
-      "name": "貝萊德全方位資產收益組合基金－新台幣累積類型",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIO16",
-      "fundCode": "DIO16",
-      "fundTaxId": "42523043A",
-      "issuer": "貝萊德投信",
-      "fundTypeCode": "AE23",
-      "beneficiaryCertificateCode": "T3116A",
-      "aliases": [
-        "貝萊德投信",
-        "42523043A"
-      ],
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "TW_FUND_42523043B_TWD_AE23_T3116B",
-      "name": "貝萊德全方位資產收益組合基金－新台幣月配類型",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIO17",
-      "fundCode": "DIO17",
-      "fundTaxId": "42523043B",
-      "issuer": "貝萊德投信",
-      "fundTypeCode": "AE23",
-      "beneficiaryCertificateCode": "T3116B",
-      "aliases": [
-        "貝萊德投信",
-        "42523043B"
-      ],
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "TW_FUND_72963308_TWD_AE23_T3117Y",
       "name": "貝萊德享退休系列2030目標日期組合基金",
       "type": "taiwan_fund",
@@ -29582,98 +28846,6 @@
       "aliases": [
         "貝萊德投信",
         "72963320B"
-      ],
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "TW_FUND_88313338A_TWD_AE23_T3120A",
-      "name": "貝萊德環球動態趨勢多元資產組合基金-A累積類型(新臺幣)",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIO25",
-      "fundCode": "DIO25",
-      "fundTaxId": "88313338A",
-      "issuer": "貝萊德投信",
-      "fundTypeCode": "AE23",
-      "beneficiaryCertificateCode": "T3120A",
-      "aliases": [
-        "貝萊德投信",
-        "88313338A"
-      ],
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "TW_FUND_88313338D_TWD_AE23_T3120D",
-      "name": "貝萊德環球動態趨勢多元資產組合基金-A月配類型(新臺幣)",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIO28",
-      "fundCode": "DIO28",
-      "fundTaxId": "88313338D",
-      "issuer": "貝萊德投信",
-      "fundTypeCode": "AE23",
-      "beneficiaryCertificateCode": "T3120D",
-      "aliases": [
-        "貝萊德投信",
-        "88313338D"
-      ],
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "TW_FUND_88313338G_TWD_AE23_T3120G",
-      "name": "貝萊德環球動態趨勢多元資產組合基金-N月配類型(新臺幣)",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIO31",
-      "fundCode": "DIO31",
-      "fundTaxId": "88313338G",
-      "issuer": "貝萊德投信",
-      "fundTypeCode": "AE23",
-      "beneficiaryCertificateCode": "T3120G",
-      "aliases": [
-        "貝萊德投信",
-        "88313338G"
-      ],
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "TW_FUND_88313338J_TWD_AE23_T3120K",
-      "name": "貝萊德環球動態趨勢多元資產組合基金-N累積類型(新臺幣)",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIO38",
-      "fundCode": "DIO38",
-      "fundTaxId": "88313338J",
-      "issuer": "貝萊德投信",
-      "fundTypeCode": "AE23",
-      "beneficiaryCertificateCode": "T3120K",
-      "aliases": [
-        "貝萊德投信",
-        "88313338J"
       ],
       "dataQuality": "generated"
     },
@@ -31123,29 +30295,6 @@
       "aliases": [
         "野村投信",
         "25530596A"
-      ],
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "TW_FUND_25652008_TWD_AA2_T3251Y",
-      "name": "野村巴西基金",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIO26",
-      "fundCode": "DIO26",
-      "fundTaxId": "25652008",
-      "issuer": "野村投信",
-      "fundTypeCode": "AA2",
-      "beneficiaryCertificateCode": "T3251Y",
-      "aliases": [
-        "野村投信",
-        "25652008"
       ],
       "dataQuality": "generated"
     },
@@ -34646,98 +33795,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "TW_FUND_88255082A_TWD_AC21_T3527A",
-      "name": "東方匯理全球投資等級綠色債券基金-A2 累積型(新臺幣)",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIOB4",
-      "fundCode": "DIOB4",
-      "fundTaxId": "88255082A",
-      "issuer": "東方匯理投信",
-      "fundTypeCode": "AC21",
-      "beneficiaryCertificateCode": "T3527A",
-      "aliases": [
-        "東方匯理投信",
-        "88255082A"
-      ],
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "TW_FUND_88255082B_TWD_AC21_T3527B",
-      "name": "東方匯理全球投資等級綠色債券基金-N2 累積型(新臺幣)",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIOB5",
-      "fundCode": "DIOB5",
-      "fundTaxId": "88255082B",
-      "issuer": "東方匯理投信",
-      "fundTypeCode": "AC21",
-      "beneficiaryCertificateCode": "T3527B",
-      "aliases": [
-        "東方匯理投信",
-        "88255082B"
-      ],
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "TW_FUND_88255082C_TWD_AC21_T3527C",
-      "name": "東方匯理全球投資等級綠色債券基金-AD 月配型(新臺幣)",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIOB6",
-      "fundCode": "DIOB6",
-      "fundTaxId": "88255082C",
-      "issuer": "東方匯理投信",
-      "fundTypeCode": "AC21",
-      "beneficiaryCertificateCode": "T3527C",
-      "aliases": [
-        "東方匯理投信",
-        "88255082C"
-      ],
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "TW_FUND_88255082D_TWD_AC21_T3527D",
-      "name": "東方匯理全球投資等級綠色債券基金-ND 月配型(新臺幣)",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIOB7",
-      "fundCode": "DIOB7",
-      "fundTaxId": "88255082D",
-      "issuer": "東方匯理投信",
-      "fundTypeCode": "AC21",
-      "beneficiaryCertificateCode": "T3527D",
-      "aliases": [
-        "東方匯理投信",
-        "88255082D"
-      ],
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "TW_FUND_88331461A_TWD_AJ2_T3529A",
       "name": "東方匯理先進醫療科技多重資產基金-A2 累積型(新臺幣)",
       "type": "taiwan_fund",
@@ -35359,98 +34416,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "TW_FUND_10350645A_TWD_AE22_T3620Y",
-      "name": "安聯四季回報債券組合基金-A類型(累積)-新臺幣",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIO56",
-      "fundCode": "DIO56",
-      "fundTaxId": "10350645A",
-      "issuer": "安聯投信",
-      "fundTypeCode": "AE22",
-      "beneficiaryCertificateCode": "T3620Y",
-      "aliases": [
-        "安聯投信",
-        "10350645A"
-      ],
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "TW_FUND_10350645C_TWD_AE22_T3620C",
-      "name": "安聯四季回報債券組合基金-B類型(月配息)-新臺幣",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIO64",
-      "fundCode": "DIO64",
-      "fundTaxId": "10350645C",
-      "issuer": "安聯投信",
-      "fundTypeCode": "AE22",
-      "beneficiaryCertificateCode": "T3620C",
-      "aliases": [
-        "安聯投信",
-        "10350645C"
-      ],
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "TW_FUND_10350645D_TWD_AE22_T3620D",
-      "name": "安聯四季回報債券組合基金-P類型(累積)-新臺幣",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIO92",
-      "fundCode": "DIO92",
-      "fundTaxId": "10350645D",
-      "issuer": "安聯投信",
-      "fundTypeCode": "AE22",
-      "beneficiaryCertificateCode": "T3620D",
-      "aliases": [
-        "安聯投信",
-        "10350645D"
-      ],
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "TW_FUND_10350645E_TWD_AE22_T3620E",
-      "name": "安聯四季回報債券組合基金-R類型(累積)-新臺幣",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIOE1",
-      "fundCode": "DIOE1",
-      "fundTaxId": "10350645E",
-      "issuer": "安聯投信",
-      "fundTypeCode": "AE22",
-      "beneficiaryCertificateCode": "T3620E",
-      "aliases": [
-        "安聯投信",
-        "10350645E"
-      ],
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "TW_FUND_14693593A_TWD_AA2_T3605Y",
       "name": "安聯全球生技趨勢基金-新臺幣",
       "type": "taiwan_fund",
@@ -35631,75 +34596,6 @@
       "aliases": [
         "安聯投信",
         "25680150"
-      ],
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "TW_FUND_26398976A_TWD_AE22_T3626A",
-      "name": "安聯四季豐收債券組合基金-A類型(累積)-新臺幣",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIO19",
-      "fundCode": "DIO19",
-      "fundTaxId": "26398976A",
-      "issuer": "安聯投信",
-      "fundTypeCode": "AE22",
-      "beneficiaryCertificateCode": "T3626A",
-      "aliases": [
-        "安聯投信",
-        "26398976A"
-      ],
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "TW_FUND_26398976B_TWD_AE22_T3626B",
-      "name": "安聯四季豐收債券組合基金-B類型(月配息)-新臺幣",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIO20",
-      "fundCode": "DIO20",
-      "fundTaxId": "26398976B",
-      "issuer": "安聯投信",
-      "fundTypeCode": "AE22",
-      "beneficiaryCertificateCode": "T3626B",
-      "aliases": [
-        "安聯投信",
-        "26398976B"
-      ],
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "TW_FUND_26398976G_TWD_AE22_T3626G",
-      "name": "安聯四季豐收債券組合基金-N類型(月配息)-新臺幣",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIO72",
-      "fundCode": "DIO72",
-      "fundTaxId": "26398976G",
-      "issuer": "安聯投信",
-      "fundTypeCode": "AE22",
-      "beneficiaryCertificateCode": "T3626G",
-      "aliases": [
-        "安聯投信",
-        "26398976G"
       ],
       "dataQuality": "generated"
     },
@@ -35907,75 +34803,6 @@
       "aliases": [
         "安聯投信",
         "38552137E"
-      ],
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "TW_FUND_38647774A_TWD_AE23_T3629A",
-      "name": "安聯目標收益基金-A類型(累積)-新臺幣",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIO38",
-      "fundCode": "DIO38",
-      "fundTaxId": "38647774A",
-      "issuer": "安聯投信",
-      "fundTypeCode": "AE23",
-      "beneficiaryCertificateCode": "T3629A",
-      "aliases": [
-        "安聯投信",
-        "38647774A"
-      ],
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "TW_FUND_38647774B_TWD_AE23_T3629B",
-      "name": "安聯目標收益基金-B類型(月配息)-新臺幣",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIO39",
-      "fundCode": "DIO39",
-      "fundTaxId": "38647774B",
-      "issuer": "安聯投信",
-      "fundTypeCode": "AE23",
-      "beneficiaryCertificateCode": "T3629B",
-      "aliases": [
-        "安聯投信",
-        "38647774B"
-      ],
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "TW_FUND_38647774G_TWD_AE23_T3629G",
-      "name": "安聯目標收益基金-N類型(月配息)-新臺幣",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIO79",
-      "fundCode": "DIO79",
-      "fundTaxId": "38647774G",
-      "issuer": "安聯投信",
-      "fundTypeCode": "AE23",
-      "beneficiaryCertificateCode": "T3629G",
-      "aliases": [
-        "安聯投信",
-        "38647774G"
       ],
       "dataQuality": "generated"
     },
@@ -36440,144 +35267,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "TW_FUND_88096542A_TWD_AE22_T3638A",
-      "name": "安聯新興債券收益組合基金- A類型(累積)-新臺幣",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIOB2",
-      "fundCode": "DIOB2",
-      "fundTaxId": "88096542A",
-      "issuer": "安聯投信",
-      "fundTypeCode": "AE22",
-      "beneficiaryCertificateCode": "T3638A",
-      "aliases": [
-        "安聯投信",
-        "88096542A"
-      ],
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "TW_FUND_88096542B_TWD_AE22_T3638B",
-      "name": "安聯新興債券收益組合基金- B類型(月配息)-新臺幣",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIOB3",
-      "fundCode": "DIOB3",
-      "fundTaxId": "88096542B",
-      "issuer": "安聯投信",
-      "fundTypeCode": "AE22",
-      "beneficiaryCertificateCode": "T3638B",
-      "aliases": [
-        "安聯投信",
-        "88096542B"
-      ],
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "TW_FUND_88096542C_TWD_AE22_T3638C",
-      "name": "安聯新興債券收益組合基金- N類型(月配息)-新臺幣",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIOB4",
-      "fundCode": "DIOB4",
-      "fundTaxId": "88096542C",
-      "issuer": "安聯投信",
-      "fundTypeCode": "AE22",
-      "beneficiaryCertificateCode": "T3638C",
-      "aliases": [
-        "安聯投信",
-        "88096542C"
-      ],
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "TW_FUND_88096542D_TWD_AE22_T3638D",
-      "name": "安聯新興債券收益組合基金- HA類型(累積)-新臺幣(避險)",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIOB5",
-      "fundCode": "DIOB5",
-      "fundTaxId": "88096542D",
-      "issuer": "安聯投信",
-      "fundTypeCode": "AE22",
-      "beneficiaryCertificateCode": "T3638D",
-      "aliases": [
-        "安聯投信",
-        "88096542D"
-      ],
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "TW_FUND_88096542E_TWD_AE22_T3638E",
-      "name": "安聯新興債券收益組合基金- HB類型(月配息)-新臺幣(避險)",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIOB6",
-      "fundCode": "DIOB6",
-      "fundTaxId": "88096542E",
-      "issuer": "安聯投信",
-      "fundTypeCode": "AE22",
-      "beneficiaryCertificateCode": "T3638E",
-      "aliases": [
-        "安聯投信",
-        "88096542E"
-      ],
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "TW_FUND_88096542F_TWD_AE22_T3638F",
-      "name": "安聯新興債券收益組合基金- HN類型(月配息)-新臺幣(避險)",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIOB7",
-      "fundCode": "DIOB7",
-      "fundTaxId": "88096542F",
-      "issuer": "安聯投信",
-      "fundTypeCode": "AE22",
-      "beneficiaryCertificateCode": "T3638F",
-      "aliases": [
-        "安聯投信",
-        "88096542F"
-      ],
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "TW_FUND_99978472_TWD_AA2_T3610Y",
       "name": "安聯全球新興市場基金",
       "type": "taiwan_fund",
@@ -37038,75 +35727,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "TW_FUND_25681952A_TWD_AE22_T3727Y",
-      "name": "國泰豐益債券組合基金-新台幣A(不配息)",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIO10",
-      "fundCode": "DIO10",
-      "fundTaxId": "25681952A",
-      "issuer": "國泰投信",
-      "fundTypeCode": "AE22",
-      "beneficiaryCertificateCode": "T3727Y",
-      "aliases": [
-        "國泰投信",
-        "25681952A"
-      ],
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "TW_FUND_25681952C_TWD_AE22_T3727A",
-      "name": "國泰豐益債券組合基金-新台幣R(不配息)",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIOD7",
-      "fundCode": "DIOD7",
-      "fundTaxId": "25681952C",
-      "issuer": "國泰投信",
-      "fundTypeCode": "AE22",
-      "beneficiaryCertificateCode": "T3727A",
-      "aliases": [
-        "國泰投信",
-        "25681952C"
-      ],
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "TW_FUND_25681952D_TWD_AE22_T3727B",
-      "name": "國泰豐益債券組合基金-新台幣B(配息)",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIOE6",
-      "fundCode": "DIOE6",
-      "fundTaxId": "25681952D",
-      "issuer": "國泰投信",
-      "fundTypeCode": "AE22",
-      "beneficiaryCertificateCode": "T3727B",
-      "aliases": [
-        "國泰投信",
-        "25681952D"
-      ],
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "TW_FUND_26203542A_TWD_AA2_T3728Y",
       "name": "國泰新興市場基金-新台幣",
       "type": "taiwan_fund",
@@ -37149,52 +35769,6 @@
       "aliases": [
         "國泰投信",
         "26317735A"
-      ],
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "TW_FUND_26331835A_TWD_AC23_T3732A",
-      "name": "國泰新興非投資等級債券基金-新台幣A(不配息)",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIO15",
-      "fundCode": "DIO15",
-      "fundTaxId": "26331835A",
-      "issuer": "國泰投信",
-      "fundTypeCode": "AC23",
-      "beneficiaryCertificateCode": "T3732A",
-      "aliases": [
-        "國泰投信",
-        "26331835A"
-      ],
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "TW_FUND_26331835B_TWD_AC23_T3732B",
-      "name": "國泰新興非投資等級債券基金-新台幣B(配息)",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIO16",
-      "fundCode": "DIO16",
-      "fundTaxId": "26331835B",
-      "issuer": "國泰投信",
-      "fundTypeCode": "AC23",
-      "beneficiaryCertificateCode": "T3732B",
-      "aliases": [
-        "國泰投信",
-        "26331835B"
       ],
       "dataQuality": "generated"
     },
@@ -38253,75 +36827,6 @@
       "aliases": [
         "國泰投信",
         "75968002"
-      ],
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "TW_FUND_76312518A_TWD_AE24_T3779A",
-      "name": "國泰泰享退系列2029目標日期組合基金-新台幣A",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIOA3",
-      "fundCode": "DIOA3",
-      "fundTaxId": "76312518A",
-      "issuer": "國泰投信",
-      "fundTypeCode": "AE24",
-      "beneficiaryCertificateCode": "T3779A",
-      "aliases": [
-        "國泰投信",
-        "76312518A"
-      ],
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "TW_FUND_76312518C_TWD_AE24_T3779C",
-      "name": "國泰泰享退系列2029目標日期組合基金-新台幣P",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIOA5",
-      "fundCode": "DIOA5",
-      "fundTaxId": "76312518C",
-      "issuer": "國泰投信",
-      "fundTypeCode": "AE24",
-      "beneficiaryCertificateCode": "T3779C",
-      "aliases": [
-        "國泰投信",
-        "76312518C"
-      ],
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "TW_FUND_76312518D_TWD_AE24_T3779D",
-      "name": "國泰泰享退系列2029目標日期組合基金-新台幣R",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIOD8",
-      "fundCode": "DIOD8",
-      "fundTaxId": "76312518D",
-      "issuer": "國泰投信",
-      "fundTypeCode": "AE24",
-      "beneficiaryCertificateCode": "T3779D",
-      "aliases": [
-        "國泰投信",
-        "76312518D"
       ],
       "dataQuality": "generated"
     },
@@ -43938,6 +42443,29 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "TW_FUND_00740938_TWD_AH21_009837",
+      "name": "台新日本AI機器人ETF基金",
+      "type": "taiwan_fund",
+      "market": "TW",
+      "currency": "TWD",
+      "unitLabel": "單位",
+      "priceSource": "fund_nav_tw",
+      "exchange": "SITCA",
+      "marketSegment": "fund",
+      "source": "sitca-nav",
+      "sourceSymbol": "DIE86",
+      "fundCode": "DIE86",
+      "fundTaxId": "00740938",
+      "issuer": "台新投信",
+      "fundTypeCode": "AH21",
+      "beneficiaryCertificateCode": "009837",
+      "aliases": [
+        "台新投信",
+        "00740938"
+      ],
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "TW_FUND_00974241A_TWD_AA1_T1411Y",
       "name": "台新台灣富貴基金",
       "type": "taiwan_fund",
@@ -44398,52 +42926,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "TW_FUND_42384458A_TWD_AB2_T1433A",
-      "name": "台新美國豐收平衡基金(A累積)新臺幣",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIOU3",
-      "fundCode": "DIOU3",
-      "fundTaxId": "42384458A",
-      "issuer": "台新投信",
-      "fundTypeCode": "AB2",
-      "beneficiaryCertificateCode": "T1433A",
-      "aliases": [
-        "台新投信",
-        "42384458A"
-      ],
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "TW_FUND_42384458B_TWD_AB2_T1433B",
-      "name": "台新美國豐收平衡基金(B配息)新臺幣",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIOU4",
-      "fundCode": "DIOU4",
-      "fundTaxId": "42384458B",
-      "issuer": "台新投信",
-      "fundTypeCode": "AB2",
-      "beneficiaryCertificateCode": "T1433B",
-      "aliases": [
-        "台新投信",
-        "42384458B"
-      ],
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "TW_FUND_42385490A_TWD_AE23_T4753A",
       "name": "台新全球多元資產組合基金(累積型)-新臺幣",
       "type": "taiwan_fund",
@@ -44486,75 +42968,6 @@
       "aliases": [
         "台新投信",
         "42385490B"
-      ],
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "TW_FUND_42443463A_TWD_AC21_T1434A",
-      "name": "台新全球債券基金(A累積)新臺幣",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIOR8",
-      "fundCode": "DIOR8",
-      "fundTaxId": "42443463A",
-      "issuer": "台新投信",
-      "fundTypeCode": "AC21",
-      "beneficiaryCertificateCode": "T1434A",
-      "aliases": [
-        "台新投信",
-        "42443463A"
-      ],
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "TW_FUND_42443463B_TWD_AC21_T1434B",
-      "name": "台新全球債券基金(B配息)新臺幣",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIOR9",
-      "fundCode": "DIOR9",
-      "fundTaxId": "42443463B",
-      "issuer": "台新投信",
-      "fundTypeCode": "AC21",
-      "beneficiaryCertificateCode": "T1434B",
-      "aliases": [
-        "台新投信",
-        "42443463B"
-      ],
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "TW_FUND_42443463G_TWD_AC21_T1434G",
-      "name": "台新全球債券基金(R類型)新台幣",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIOS4",
-      "fundCode": "DIOS4",
-      "fundTaxId": "42443463G",
-      "issuer": "台新投信",
-      "fundTypeCode": "AC21",
-      "beneficiaryCertificateCode": "T1434G",
-      "aliases": [
-        "台新投信",
-        "42443463G"
       ],
       "dataQuality": "generated"
     },
@@ -44996,29 +43409,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "TW_FUND_76301054_TWD_AH22_00842B",
-      "name": "台新息收傘型基金之台新美元銀行債券15年期以上ETF基金",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIE76",
-      "fundCode": "DIE76",
-      "fundTaxId": "76301054",
-      "issuer": "台新投信",
-      "fundTypeCode": "AH22",
-      "beneficiaryCertificateCode": "00842B",
-      "aliases": [
-        "台新投信",
-        "76301054"
-      ],
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "TW_FUND_76307395_TWD_AH22_00844B",
       "name": "台新首選收益傘型基金之台新15年期(以上)美元金融債券ETF基金",
       "type": "taiwan_fund",
@@ -45084,52 +43474,6 @@
       "aliases": [
         "台新投信",
         "76492552"
-      ],
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "TW_FUND_76861627A_TWD_AC21_T1444A",
-      "name": "台新新興富域國家債券基金(A累)臺幣",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIOU9",
-      "fundCode": "DIOU9",
-      "fundTaxId": "76861627A",
-      "issuer": "台新投信",
-      "fundTypeCode": "AC21",
-      "beneficiaryCertificateCode": "T1444A",
-      "aliases": [
-        "台新投信",
-        "76861627A"
-      ],
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "TW_FUND_76861627B_TWD_AC21_T1444B",
-      "name": "台新新興富域國家債券基金(B配)臺幣",
-      "type": "taiwan_fund",
-      "market": "TW",
-      "currency": "TWD",
-      "unitLabel": "單位",
-      "priceSource": "fund_nav_tw",
-      "exchange": "SITCA",
-      "marketSegment": "fund",
-      "source": "sitca-nav",
-      "sourceSymbol": "DIOV0",
-      "fundCode": "DIOV0",
-      "fundTaxId": "76861627B",
-      "issuer": "台新投信",
-      "fundTypeCode": "AC21",
-      "beneficiaryCertificateCode": "T1444B",
-      "aliases": [
-        "台新投信",
-        "76861627B"
       ],
       "dataQuality": "generated"
     },
