@@ -2,11 +2,11 @@
   "version": 1,
   "market": "US",
   "source": "nasdaqtrader-symbol-directory",
-  "generatedAt": "2026-12-28T20:21:35.681510Z",
+  "generatedAt": "2026-12-29T17:34:07.190106Z",
   "count": 11390,
-  "stockCount": 5559,
-  "etfCount": 5831,
-  "skippedCount": 1911,
+  "stockCount": 5557,
+  "etfCount": 5833,
+  "skippedCount": 1910,
   "sourceFiles": [
     "nasdaqlisted.txt",
     "otherlisted.txt"
@@ -8001,6 +8001,24 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "AMBQ",
       "stooqSymbol": "ambq.us",
+      "isETF": false,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "AMBX",
+      "name": "Ambros Therapeutics, Inc. - Common Stock",
+      "type": "us_stock",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Ambros Therapeutics, Inc."
+      ],
+      "exchange": "NASDAQ",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "AMBX",
+      "stooqSymbol": "ambx.us",
       "isETF": false,
       "dataQuality": "generated"
     },
@@ -30718,6 +30736,24 @@
       "sourceSymbol": "CBFV",
       "stooqSymbol": "cbfv.us",
       "isETF": false,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "CBIF",
+      "name": "Manning & Napier Callodine BDC Income ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Manning & Napier Callodine BDC Income ETF"
+      ],
+      "exchange": "NYSEARCA",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "CBIF",
+      "stooqSymbol": "cbif.us",
+      "isETF": true,
       "dataQuality": "generated"
     },
     {
@@ -55039,6 +55075,24 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "EIGQ",
+      "name": "EigenQ Holdings, Inc. - Common Stock",
+      "type": "us_stock",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "EigenQ Holdings, Inc."
+      ],
+      "exchange": "NASDAQ",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "EIGQ",
+      "stooqSymbol": "eigq.us",
+      "isETF": false,
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "EIKN",
       "name": "Eikon Therapeutics, Inc. - Common Stock",
       "type": "us_stock",
@@ -62631,24 +62685,6 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "FBLA",
       "stooqSymbol": "fbla.us",
-      "isETF": false,
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "FBLG",
-      "name": "FibroBiologics, Inc. - Common Stock",
-      "type": "us_stock",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "FibroBiologics, Inc."
-      ],
-      "exchange": "NASDAQ",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "FBLG",
-      "stooqSymbol": "fblg.us",
       "isETF": false,
       "dataQuality": "generated"
     },
@@ -77197,6 +77233,24 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "GLTK",
+      "name": "GlobalTech Corporation - Common Stock",
+      "type": "us_stock",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "GlobalTech Corporation"
+      ],
+      "exchange": "NASDAQ",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "GLTK",
+      "stooqSymbol": "gltk.us",
+      "isETF": false,
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "GLTR",
       "name": "abrdn Physical Precious Metals Basket Shares ETF",
       "type": "us_etf",
@@ -85279,24 +85333,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "HOWL",
-      "name": "Werewolf Therapeutics, Inc. - Common Stock",
-      "type": "us_stock",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Werewolf Therapeutics, Inc."
-      ],
-      "exchange": "NASDAQ",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "HOWL",
-      "stooqSymbol": "howl.us",
-      "isETF": false,
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "HOYY",
       "name": "GraniteShares YieldBOOST HOOD ETF",
       "type": "us_etf",
@@ -86053,24 +86089,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "HTCO",
-      "name": "High-Trend International Group - Class A Ordinary Shares",
-      "type": "us_stock",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "High-Trend International Group - Class A Ordinary Shares"
-      ],
-      "exchange": "NASDAQ",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "HTCO",
-      "stooqSymbol": "htco.us",
-      "isETF": false,
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "HTCR",
       "name": "Heartcore Enterprises, Inc. - Common Stock",
       "type": "us_stock",
@@ -86175,6 +86193,24 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "HTH",
       "stooqSymbol": "hth.us",
+      "isETF": false,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "HTI",
+      "name": "High-Trend International Group - Class A Ordinary Shares",
+      "type": "us_stock",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "High-Trend International Group - Class A Ordinary Shares"
+      ],
+      "exchange": "NASDAQ",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "HTI",
+      "stooqSymbol": "hti.us",
       "isETF": false,
       "dataQuality": "generated"
     },
@@ -156235,24 +156271,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "RTAI",
-      "name": "Rareview Tax Advantaged Income ETF",
-      "type": "us_etf",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Rareview Tax Advantaged Income ETF"
-      ],
-      "exchange": "BATS",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "RTAI",
-      "stooqSymbol": "rtai.us",
-      "isETF": true,
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "RTB",
       "name": "RTB Digital, Inc. - Common Stock",
       "type": "us_stock",
@@ -164228,14 +164246,14 @@
     },
     {
       "symbol": "SLBT",
-      "name": "SL Science Holding Limited - Ordinary Shares",
+      "name": "SL Science Holding Limited - Class A Ordinary Shares",
       "type": "us_stock",
       "market": "US",
       "currency": "USD",
       "unitLabel": "股",
       "priceSource": "us_static",
       "aliases": [
-        "SL Science Holding Limited - Ordinary Shares"
+        "SL Science Holding Limited - Class A Ordinary Shares"
       ],
       "exchange": "NASDAQ",
       "source": "nasdaqtrader-symbol-directory",
@@ -166042,24 +166060,6 @@
       "sourceSymbol": "SMTH",
       "stooqSymbol": "smth.us",
       "isETF": true,
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "SMTI",
-      "name": "Sanara MedTech Inc. - Common Stock",
-      "type": "us_stock",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Sanara MedTech Inc."
-      ],
-      "exchange": "NASDAQ",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "SMTI",
-      "stooqSymbol": "smti.us",
-      "isETF": false,
       "dataQuality": "generated"
     },
     {
@@ -168133,6 +168133,24 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "SPDI",
+      "name": "SP Funds Equity Income ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "SP Funds Equity Income ETF"
+      ],
+      "exchange": "NYSEARCA",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "SPDI",
+      "stooqSymbol": "spdi.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "SPDN",
       "name": "Direxion Daily S&P 500 Bear 1X ETF",
       "type": "us_etf",
@@ -169173,6 +169191,24 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "SPUC",
       "stooqSymbol": "spuc.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "SPUR",
+      "name": "SP Funds S&P U.S. Small Cap ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "SP Funds S&P U.S. Small Cap ETF"
+      ],
+      "exchange": "NYSEARCA",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "SPUR",
+      "stooqSymbol": "spur.us",
       "isETF": true,
       "dataQuality": "generated"
     },
@@ -172504,24 +172540,6 @@
       "sourceSymbol": "SVAL",
       "stooqSymbol": "sval.us",
       "isETF": true,
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "SVAQ",
-      "name": "Silicon Valley Acquisition Corp. - Class A Ordinary Shares",
-      "type": "us_stock",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Silicon Valley Acquisition Corp. - Class A Ordinary Shares"
-      ],
-      "exchange": "NASDAQ",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "SVAQ",
-      "stooqSymbol": "svaq.us",
-      "isETF": false,
       "dataQuality": "generated"
     },
     {
@@ -192303,24 +192321,6 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "VRM",
       "stooqSymbol": "vrm.us",
-      "isETF": false,
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "VRNS",
-      "name": "Varonis Systems, Inc. - Common Stock",
-      "type": "us_stock",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Varonis Systems, Inc."
-      ],
-      "exchange": "NASDAQ",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "VRNS",
-      "stooqSymbol": "vrns.us",
       "isETF": false,
       "dataQuality": "generated"
     },
