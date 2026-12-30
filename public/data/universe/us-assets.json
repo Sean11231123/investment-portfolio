@@ -2,11 +2,11 @@
   "version": 1,
   "market": "US",
   "source": "nasdaqtrader-symbol-directory",
-  "generatedAt": "2026-12-29T17:34:07.190106Z",
+  "generatedAt": "2026-12-30T17:29:38.604564Z",
   "count": 11390,
-  "stockCount": 5557,
-  "etfCount": 5833,
-  "skippedCount": 1910,
+  "stockCount": 5556,
+  "etfCount": 5834,
+  "skippedCount": 1905,
   "sourceFiles": [
     "nasdaqlisted.txt",
     "otherlisted.txt"
@@ -6598,24 +6598,6 @@
       "sourceSymbol": "AKA",
       "stooqSymbol": "aka.us",
       "isETF": false,
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "AKAF",
-      "name": "The Frontier Economic Fund",
-      "type": "us_etf",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "The Frontier Economic Fund"
-      ],
-      "exchange": "NYSE",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "AKAF",
-      "stooqSymbol": "akaf.us",
-      "isETF": true,
       "dataQuality": "generated"
     },
     {
@@ -109399,24 +109381,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "LOCL",
-      "name": "Local Bounti Corporation Common Stock",
-      "type": "us_stock",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Local Bounti Corporation Common Stock"
-      ],
-      "exchange": "NYSE",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "LOCL",
-      "stooqSymbol": "locl.us",
-      "isETF": false,
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "LOCO",
       "name": "El Pollo Loco Holdings, Inc. - Common Stock",
       "type": "us_stock",
@@ -128008,6 +127972,24 @@
       "sourceSymbol": "NTCT",
       "stooqSymbol": "ntct.us",
       "isETF": false,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "NTEN",
+      "name": "ALPS N10 Growth Momentum & Profitability ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "ALPS N10 Growth Momentum & Profitability ETF"
+      ],
+      "exchange": "NYSEARCA",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "NTEN",
+      "stooqSymbol": "nten.us",
+      "isETF": true,
       "dataQuality": "generated"
     },
     {
@@ -174249,6 +174231,24 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "TBF",
       "stooqSymbol": "tbf.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "TBFB",
+      "name": "The Brinsmere Fund - Balanced ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "The Brinsmere Fund - Balanced ETF"
+      ],
+      "exchange": "NYSEARCA",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "TBFB",
+      "stooqSymbol": "tbfb.us",
       "isETF": true,
       "dataQuality": "generated"
     },
