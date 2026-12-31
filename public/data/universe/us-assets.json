@@ -2,7 +2,7 @@
   "version": 1,
   "market": "US",
   "source": "nasdaqtrader-symbol-directory",
-  "generatedAt": "2026-12-30T17:29:38.604564Z",
+  "generatedAt": "2026-12-31T17:31:23.324525Z",
   "count": 11390,
   "stockCount": 5556,
   "etfCount": 5834,
@@ -5535,6 +5535,24 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "AICH",
       "stooqSymbol": "aich.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "AIDI",
+      "name": "Vident International Equity Strategy ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Vident International Equity Strategy ETF"
+      ],
+      "exchange": "NYSEARCA",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "AIDI",
+      "stooqSymbol": "aidi.us",
       "isETF": true,
       "dataQuality": "generated"
     },
@@ -11821,6 +11839,24 @@
       "dataQuality": "generated"
     },
     {
+      "symbol": "ARKH",
+      "name": "ARK Biotech Innovation ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "ARK Biotech Innovation ETF"
+      ],
+      "exchange": "BATS",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "ARKH",
+      "stooqSymbol": "arkh.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
       "symbol": "ARKI",
       "name": "ARK DIET Q2 Buffer ETF",
       "type": "us_etf",
@@ -14518,6 +14554,42 @@
       "sourceSymbol": "AURE",
       "stooqSymbol": "aure.us",
       "isETF": false,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "AUSB",
+      "name": "Vident U.S. Bond Strategy ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Vident U.S. Bond Strategy ETF"
+      ],
+      "exchange": "NYSEARCA",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "AUSB",
+      "stooqSymbol": "ausb.us",
+      "isETF": true,
+      "dataQuality": "generated"
+    },
+    {
+      "symbol": "AUSE",
+      "name": "Vident U.S. Equity Strategy ETF",
+      "type": "us_etf",
+      "market": "US",
+      "currency": "USD",
+      "unitLabel": "股",
+      "priceSource": "us_static",
+      "aliases": [
+        "Vident U.S. Equity Strategy ETF"
+      ],
+      "exchange": "NYSEARCA",
+      "source": "nasdaqtrader-symbol-directory",
+      "sourceSymbol": "AUSE",
+      "stooqSymbol": "ause.us",
+      "isETF": true,
       "dataQuality": "generated"
     },
     {
@@ -107708,16 +107780,16 @@
     },
     {
       "symbol": "LGCY",
-      "name": "Legacy Education Inc. Common Stock",
+      "name": "Legacy Education Inc. - Common Stock",
       "type": "us_stock",
       "market": "US",
       "currency": "USD",
       "unitLabel": "股",
       "priceSource": "us_static",
       "aliases": [
-        "Legacy Education Inc. Common Stock"
+        "Legacy Education Inc."
       ],
-      "exchange": "NYSEAMERICAN",
+      "exchange": "NASDAQ",
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "LGCY",
       "stooqSymbol": "lgcy.us",
@@ -127972,24 +128044,6 @@
       "sourceSymbol": "NTCT",
       "stooqSymbol": "ntct.us",
       "isETF": false,
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "NTEN",
-      "name": "ALPS N10 Growth Momentum & Profitability ETF",
-      "type": "us_etf",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "ALPS N10 Growth Momentum & Profitability ETF"
-      ],
-      "exchange": "NYSEARCA",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "NTEN",
-      "stooqSymbol": "nten.us",
-      "isETF": true,
       "dataQuality": "generated"
     },
     {
@@ -164372,14 +164426,14 @@
     },
     {
       "symbol": "SLGL",
-      "name": "Sol-Gel Technologies Ltd. - Ordinary Shares",
+      "name": "Sol-Gel Therapeutics Ltd. - Ordinary Shares",
       "type": "us_stock",
       "market": "US",
       "currency": "USD",
       "unitLabel": "股",
       "priceSource": "us_static",
       "aliases": [
-        "Sol-Gel Technologies Ltd. - Ordinary Shares"
+        "Sol-Gel Therapeutics Ltd. - Ordinary Shares"
       ],
       "exchange": "NASDAQ",
       "source": "nasdaqtrader-symbol-directory",
@@ -188923,24 +188977,6 @@
       "dataQuality": "generated"
     },
     {
-      "symbol": "VBND",
-      "name": "Vident U.S. Bond Strategy ETF",
-      "type": "us_etf",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Vident U.S. Bond Strategy ETF"
-      ],
-      "exchange": "NYSEARCA",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "VBND",
-      "stooqSymbol": "vbnd.us",
-      "isETF": true,
-      "dataQuality": "generated"
-    },
-    {
       "symbol": "VBR",
       "name": "Vanguard Morningstar Small-Cap Value ETF",
       "type": "us_etf",
@@ -190576,24 +190612,6 @@
       "sourceSymbol": "VIDA",
       "stooqSymbol": "vida.us",
       "isETF": false,
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "VIDI",
-      "name": "Vident International Equity Strategy ETF",
-      "type": "us_etf",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Vident International Equity Strategy ETF"
-      ],
-      "exchange": "NYSEARCA",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "VIDI",
-      "stooqSymbol": "vidi.us",
-      "isETF": true,
       "dataQuality": "generated"
     },
     {
@@ -193365,24 +193383,6 @@
       "source": "nasdaqtrader-symbol-directory",
       "sourceSymbol": "VUSB",
       "stooqSymbol": "vusb.us",
-      "isETF": true,
-      "dataQuality": "generated"
-    },
-    {
-      "symbol": "VUSE",
-      "name": "Vident U.S. Equity Strategy ETF",
-      "type": "us_etf",
-      "market": "US",
-      "currency": "USD",
-      "unitLabel": "股",
-      "priceSource": "us_static",
-      "aliases": [
-        "Vident U.S. Equity Strategy ETF"
-      ],
-      "exchange": "NYSEARCA",
-      "source": "nasdaqtrader-symbol-directory",
-      "sourceSymbol": "VUSE",
-      "stooqSymbol": "vuse.us",
       "isETF": true,
       "dataQuality": "generated"
     },
