@@ -2,11 +2,11 @@
   "version": 1,
   "market": "CRYPTO",
   "source": "binance-exchangeinfo-coingecko-list",
-  "generatedAt": "2026-12-24T17:16:45.392011Z",
+  "generatedAt": "2026-12-31T17:54:58.146011Z",
   "count": 530,
   "binanceCount": 530,
-  "coingeckoMatchedCount": 363,
-  "ambiguousCount": 162,
+  "coingeckoMatchedCount": 362,
+  "ambiguousCount": 163,
   "skippedCount": 3246,
   "assets": [
     {
@@ -9100,20 +9100,19 @@
     },
     {
       "symbol": "YB",
-      "name": "Yield Basis",
+      "name": "YB",
       "type": "crypto",
       "market": "CRYPTO",
       "currency": "USDT",
       "unitLabel": "顆",
-      "priceSource": "coingecko",
+      "priceSource": "manual",
       "aliases": [
-        "Yield Basis"
+        "YB"
       ],
       "exchange": "BINANCE",
       "source": "binance-exchangeinfo",
       "sourceSymbol": "YBUSDT",
       "binanceSymbol": "YBUSDT",
-      "coingeckoId": "yield-basis",
       "dataQuality": "generated"
     },
     {
